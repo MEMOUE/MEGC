@@ -1,0 +1,43 @@
+# ==============================================================
+# .gitignore pour MANAGE-CIV (modèle CGE GAMS MANAGE)
+# ==============================================================
+
+# --- JRE embarqué (≈92 Mo, rt.jar de 60 Mo) ---
+# À installer séparément ou à récupérer depuis la distribution MANAGE-WB.
+jre-8.0.212.03-hotspot/
+
+# --- Fichiers temporaires et sorties GAMS ---
+# Répertoires de travail temporaires (225a/, 225b/, ...)
+225*/
+# Listings, logs et fichiers d'index de listing
+*.lst
+*.log
+*.lxi
+*.lxl
+# Fichiers de reprise/sauvegarde (save/restart) et copies temporaires
+*.g00
+*.gch
+*.~*
+*.put
+*.dmp
+*.scr
+# Fichiers de référence GAMS générés par la GUI (option rf=)
+*.ref
+
+# --- Fichiers temporaires Office / sauvegardes ---
+*.xlk
+~$*
+*.bak
+*.tmp
+
+# --- Fichiers système ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------------------------------------------------
+# NB : les fichiers .gdx ne sont PAS exclus. Les données d'entrée
+# (dat/, reg/, sav/) et les résultats (res/, expRefDir/) restent
+# suivis. Pour ne plus versionner les résultats, décommenter :
+# res/
+# --------------------------------------------------------------

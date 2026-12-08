@@ -1,0 +1,79 @@
+     1 INPUT       0     0        0        1    15308  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\run.gms
+     2 IF EXIST    0     1       23       23       23  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\fromGuiToRun.gms
+     3 INCLUDE     1     1       23       23      554  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\fromGuiToRun.gms
+     4 INCLUDE     1     1       27      558      875  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\opt.inc
+     5 IF DEXIST   1     4      155      671      671  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\html\
+     6 CALL        1     4      155      671      671  mkdir .\htlm
+     7 IF DEXIST   1     4      156      672      672  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\
+     8 IF DEXIST   1     4      157      673      673  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\res\
+     9 IF DEXIST   1     4      158      674      674  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\res\CIV\
+    10 CALL        1     4      158      674      674  mkdir .\res\CIV
+    11 IF DEXIST   1     4      159      675      675  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\gui\xml\
+    12 CALL        1     4      159      675      675  mkdir .\gui\xml
+    13 CALL        1     4      263      744      744  GDXXRW i='reg/CIV/BaseBridge_CIV_GTAP_9.xlsx' o='sav/BaseBridge_CIV_GTAP_9.gdx' dSetText=Yes index=Layout!B4 MaxDupeErrors=100
+    14 IF EXIST    1     4      268      749      749  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    15 INCLUDE     1     1       31      879      927  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title_def.inc
+    16 INCLUDE     1     1       36      932     4875  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\model.inc
+    17 INCLUDE     2    16     3639     4528     4861  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\model_def_copy.inc
+    18 BATINCLUDE  1     1       40     4879     6154  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\Base.inc
+    19 GDXIN       1    18      160     5039     5039  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    20 GDXIN       1    18      248     5127     5127  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    21 GDXIN       1    18      308     5187     5187  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    22 GDXIN       1    18      377     5254     5254  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    23 GDXIN       1    18      435     5312     5312  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    24 GDXIN       1    18      707     5579     5579  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\unPop.gdx
+    25 GDXIN       1    18      800     5672     5672  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    26 GDXIN       1    18      972     5844     5844  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    27 GDXIN       1    18      999     5871     5871  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\GTAPData9.gdx
+    28 GDXIN       1    18     1032     5901     5901  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    29 IF EXIST    1    18     1187     6036     6036  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\addData_CIV.gdx
+    30 IF EXIST    1    18     1194     6036     6036  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\GTAPData9.gdx
+    31 GDXIN       1    18     1384     6074     6074  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    32 IF EXIST    1    18     1418     6108     6108  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\load_base.inc
+    33 BATINCLUDE  1     1       44     6158     6176  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\RSCCDamages.inc
+    34 EXIT        1    33       18     6176     6176  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\RSCCDamages.inc
+    35 INCLUDE     1     1       48     6180     8904  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\cal\inical.inc
+    36 BATINCLUDE  2    35       22     6202     6231  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    37 INCLUDE     2    35      107     6287     6915  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\cal\iniEmis.inc
+    38 IF EXIST    2    37       23     6310     6310  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\GTAPData9.gdx
+    39 GDXIN       2    37       28     6315     6315  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\GHG.gdx
+    40 GDXIN       2    37       40     6327     6327  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    41 GDXIN       2    37       42     6329     6329  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\sav\BaseBridge_CIV_GTAP_9.gdx
+    42 GDXIN       2    37       80     6367     6367  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\GTAPData9.gdx
+    43 INCLUDE     2    35     1533     8281     8509  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\cal\calCDE.inc
+    44 BATINCLUDE  3    43      138     8419     8448  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    45 INCLUDE     1     1       52     8908     9071  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\output\reportDecl.inc
+    46 BATINCLUDE  1     1       65     9081     9140  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\sim\BalGrowth.inc
+    47 BATINCLUDE  1     1      115     9173     9202  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    48 INCLUDE     1     1      119     9206    11101  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\prepSolve.inc
+    49 BATINCLUDE  2    48       98     9258    11072  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\iterloop.inc
+    50 INCLUDE     3    49      170     9303     9780  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\resLastYear.inc
+    51 INCLUDE     3    49      175     9785    10262  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\resLastYear.inc
+    52 INCLUDE     3    49      184    10271    10748  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\resLastYear.inc
+    53 BATINCLUDE  1     1      123    11105    11123  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\RSCCDamages.inc
+    54 EXIT        1    53       18    11123    11123  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\RSCCDamages.inc
+    55 BATINCLUDE  1     1      128    11128    11199  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\sim\BalGrowth.inc
+    56 BATINCLUDE  1     1      142    11207    11333  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\iterloop.inc
+    57 IF EXIST    0     1      148    11339    11339  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\release.inc
+    58 BATINCLUDE  1     1      156    11347    11443  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\iterloop.inc
+    59 BATINCLUDE  2    58      669    11381    11422  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\iniVars.inc
+    60 BATINCLUDE  1     1      190    11477    11506  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    61 INCLUDE     1     1      207    11513    11604  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\setBoundsForCns.inc
+    62 INCLUDE     1     1      227    11622    12099  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\resLastYear.inc
+    63 BATINCLUDE  1     1      228    12100    12196  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\iterloop.inc
+    64 BATINCLUDE  2    63      669    12134    12175  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\iniVars.inc
+    65 INCLUDE     1     1      232    12200    12331  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\resetNegatives.inc
+    66 INCLUDE     1     1      241    12340    12471  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\resetNegatives.inc
+    67 INCLUDE     1     1      330    12543    12887  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\checkModelSolution.inc
+    68 INCLUDE     2    67       57    12600    12684  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\checkInfes.inc
+    69 BATINCLUDE  2    67       64    12691    12720  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    70 INCLUDE     2    67       69    12725    12866  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\cal\rescale.inc
+    71 INCLUDE     1     1      347    12904    13188  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\kill_equ.inc
+    72 INCLUDE     2    71       22    12926    13168  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\equs.gms
+    73 INCLUDE     1     1      362    13203    13487  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\solve\kill_equ.inc
+    74 INCLUDE     2    73       22    13225    13467  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\equs.gms
+    75 INCLUDE     1     1      366    13491    13632  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\cal\rescale.inc
+    76 INCLUDE     1     1      411    13663    15224  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\output\toGui.inc
+    77 BATINCLUDE  2    76       19    13682    13711  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    78 INCLUDE     1     1      471    15251    15295  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\output\generate_set_gdx.gms
+    79 INCLUDE     2    78       39    15290    15291  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\sets.txt

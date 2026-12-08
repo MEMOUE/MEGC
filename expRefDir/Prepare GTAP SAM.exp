@@ -1,0 +1,33 @@
+     1 INPUT       0     0        0        1     2281  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\gtapSAMV6.gms
+     2 INCLUDE     1     1       27       27      368  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\fromGuiToRun.gms
+     3 INCLUDE     1     1       28      369      417  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title_def.inc
+     4 BATINCLUDE  1     1       32      421      450  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+     5 GDXIN       0     1       44      462      462  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\gtapData9.gdx
+     6 IF DEXIST   0     1      364      763      763  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\
+     7 CALL        0     1      364      763      763  mkdir  reg\CIV
+     8 GDXIN       0     1      394      778      778  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\unPop.gdx
+     9 BATINCLUDE  1     1      738      790      819  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    10 GDXIN       0     1     1157     1011     1011  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\debtData.gdx
+    11 BATINCLUDE  1     1     1407     1224     1253  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    12 BATINCLUDE  1     1     1472     1316     1345  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    13 CALL        0     1     1586     1452     1452  gdxxrw.exe input="dat/Bridgefile_GTAP_9_template.xlsx" output="C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\fromTemplate.gdx" @C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\/howToRead.txt
+    14 GDXIN       0     1     1591     1457     1457  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\fromTemplate.gdx
+    15 CALL        0     1     1610     1470     1470  cp "dat\SAM_GTAP_STD_template.xlsx" "reg\CIV\SAM_CIV_GTAP.xlsx"
+    16 CALL        0     1     1611     1471     1471  cp "dat\Bridgefile_GTAP_9_template.xlsx" "reg\CIV\BaseBridge_CIV_GTAP_9.xlsx"
+    17 BATINCLUDE  1     1     1614     1474     1503  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    18 BATINCLUDE  1     1     1618     1507     1536  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    19 CALL        0     1     1619     1537     1537  gdxxrw.exe input="reg/CIV/SAM_CIV_GTAP.xlsx" par=Macro rng=macro!A6   rDim=1       output="C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\macro.gdx"
+    20 GDXIN       0     1     1622     1540     1540  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\macro.gdx
+    21 BATINCLUDE  1     1     1649     1567     1596  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    22 BATINCLUDE  1     1     1686     1633     1662  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    23 GDXIN       0     1     1688     1664     1664  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\dat\mfmodGdp.gdx
+    24 BATINCLUDE  1     1     1696     1672     1701  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    25 GDXIN       0     1     1926     1908     1908  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\fromTemplate.gdx
+    26 GDXIN       0     1     2213     2158     2158  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\225a\fromTemplate.gdx
+    27 BATINCLUDE  1     1     2244     2189     2218  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    28 BATINCLUDE  1     1     2259     2233     2262  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\inc\title.inc
+    29 IF DEXIST   0     1     2269     2272     2272  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\sim\
+    30 CALL        0     1     2270     2273     2273  mkdir "reg\CIV\sim"
+    31 IF EXIST    0     1     2272     2275     2275  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\sim\none.inc
+    32 CALL        0     1     2273     2276     2276  cp   inc\shockfiles\*.inc  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\sim
+    33 CALL        0     1     2274     2277     2277  copy inc\shockfiles\*.inc  C:\Users\wb562950\Downloads\MEGC-CIV\MANAGE-CIV\reg\CIV\sim

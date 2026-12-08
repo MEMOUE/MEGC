@@ -1,0 +1,3861 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?><generated>
+<product>
+   <key>tot</key>
+   <itemName>Sum</itemName>
+   <sel>tot</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>htot</key>
+   <itemName>all households</itemName>
+   <sel>h,htot,inst</sel>
+</product>
+<product>
+   <key>stb</key>
+   <itemName>Stock changes</itemName>
+   <sel>stb</sel>
+</product>
+<product>
+   <key>c-sum</key>
+   <itemName>All products and services</itemName>
+   <sel>all,prod</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>c-agr</key>
+   <itemName>Agricultural products</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>c-pdr</key>
+   <itemName>Paddy rice</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-wht</key>
+   <itemName>Wheat</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-gro</key>
+   <itemName>Coarse grains</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-v_f</key>
+   <itemName>Fruits and vegetables</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-osd</key>
+   <itemName>Oilseeds</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-c_b</key>
+   <itemName>Sugar cane and beet</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-pfb</key>
+   <itemName>Plant base fibres</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ocr</key>
+   <itemName>Other crops</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ctl</key>
+   <itemName>Cattle for meat</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ctlRais</key>
+   <itemName>Cattle raising</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-oap</key>
+   <itemName>Other animal products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-rmk</key>
+   <itemName>Raw milk</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-wol</key>
+   <itemName>Wool</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-frs</key>
+   <itemName>Forestry products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-fsh</key>
+   <itemName>Fishery products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-man</key>
+   <itemName>Manufacturing products</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>c-coa</key>
+   <itemName>Coal</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-oil</key>
+   <itemName>Oil</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-gas</key>
+   <itemName>Gas</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-omn</key>
+   <itemName>Other extracted products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-cmt</key>
+   <itemName>Cattle meat</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-omt</key>
+   <itemName>Other meat</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-vol</key>
+   <itemName>Vegetable oils and cakes</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-mil</key>
+   <itemName>Dairy products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-pcr</key>
+   <itemName>Processed rice</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-sgr</key>
+   <itemName>Sugar</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ofd</key>
+   <itemName>Other food products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-b_t</key>
+   <itemName>Beverages and tobacco</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-tex</key>
+   <itemName>Textiles</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-wap</key>
+   <itemName>Wearing apparel</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-lea</key>
+   <itemName>Leather</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-lum</key>
+   <itemName>Wood products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ppp</key>
+   <itemName>Paper and publishing</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-p_c</key>
+   <itemName>Petroleum and coke</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-crp</key>
+   <itemName>Chemicals, rubber, plastics</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-nmm</key>
+   <itemName>Non-metal minerals</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-i_s</key>
+   <itemName>Iron and steel</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-nfm</key>
+   <itemName>Other metals</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-fmp</key>
+   <itemName>Metal products</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ele</key>
+   <itemName>Electrical equipment</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ome</key>
+   <itemName>Other machinery</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-mvh</key>
+   <itemName>Motor vehicles</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-otn</key>
+   <itemName>Other transport equipment</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-omf</key>
+   <itemName>Other manufactues</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ely</key>
+   <itemName>Electricity and heat</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-gdt</key>
+   <itemName>Gas distribution</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-wtr</key>
+   <itemName>Water and waste treatment</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-cns</key>
+   <itemName>Construction</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-srv</key>
+   <itemName>Service ouputs</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>c-trd</key>
+   <itemName>Wholesale and retail trade</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-otp</key>
+   <itemName>Other transport services</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-wtp</key>
+   <itemName>Water transport services</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-atp</key>
+   <itemName>Air transport services</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-cmn</key>
+   <itemName>Communication and information</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ofi</key>
+   <itemName>Other financial services</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-isr</key>
+   <itemName>Insurance</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-obs</key>
+   <itemName>Other busines services</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-ros</key>
+   <itemName>Recreation services</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-osg</key>
+   <itemName>Public adminstration</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-dwe</key>
+   <itemName>Imputed rents</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-macc</key>
+   <itemName>Marginal abatement</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>c-careEcon</key>
+   <itemName>Care economy</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>c-care</key>
+   <itemName>Care economy</itemName>
+   <sel>all,prod</sel>
+</product>
+<product>
+   <key>a-sum</key>
+   <itemName>All sectors</itemName>
+   <sel>all,act,actSum</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>a-agr</key>
+   <itemName>Agriculture</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>a-pdr</key>
+   <itemName>Paddy rice production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-wht</key>
+   <itemName>Wheat production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-gro</key>
+   <itemName>Coarse grains production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-v_f</key>
+   <itemName>Fruits and vegetable production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-osd</key>
+   <itemName>Oilseeds production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-c_b</key>
+   <itemName>Sugar cane and beet production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-pfb</key>
+   <itemName>Production of plant based fibres</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ocr</key>
+   <itemName>Production of other crops</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ctl</key>
+   <itemName>Ruminants for meat</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ctlRais</key>
+   <itemName>Cattle raising</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-oap</key>
+   <itemName>Other animal production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-rmk</key>
+   <itemName>Raw milk production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-wol</key>
+   <itemName>Wool production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-frs</key>
+   <itemName>Forestry production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-fsh</key>
+   <itemName>Fisheries</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-man</key>
+   <itemName>Manufacturing</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>a-coa</key>
+   <itemName>Coal extraction</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-oil</key>
+   <itemName>Oil extraction</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-gas</key>
+   <itemName>Gas extraction</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-omn</key>
+   <itemName>Other extraction</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-cmt</key>
+   <itemName>Cattle meat production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-omt</key>
+   <itemName>Other meat production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-vol</key>
+   <itemName>Vegetable oil and cake production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-mil</key>
+   <itemName>Dairies</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-pcr</key>
+   <itemName>Rice processing</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-sgr</key>
+   <itemName>Sugar processing</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ofd</key>
+   <itemName>Other food industries</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-b_t</key>
+   <itemName>Beverages and tobacco production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-tex</key>
+   <itemName>Textile production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-wap</key>
+   <itemName>Production of wearing apparel</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-lea</key>
+   <itemName>Production of leather</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-lum</key>
+   <itemName>Production of wood products</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ppp</key>
+   <itemName>Paper and publishing industries</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-p_c</key>
+   <itemName>Raffineries</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-crp</key>
+   <itemName>Chemical industries</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-nmm</key>
+   <itemName>Non-metal mineral industries</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-i_s</key>
+   <itemName>Produciton of iron and steel</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-nfm</key>
+   <itemName>Production of other metals</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-fmp</key>
+   <itemName>Metal products</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ele</key>
+   <itemName>Computer, electronic and optical production</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ome</key>
+   <itemName>Production of other equipment</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-mvh</key>
+   <itemName>Production of motor vehicles</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-otn</key>
+   <itemName>Produciton of other transport equipment</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-omf</key>
+   <itemName>Other manufacturing</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ely</key>
+   <itemName>Electricity</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-gdt</key>
+   <itemName>Gas distribution industry</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-wtr</key>
+   <itemName>Water and waste treatment industry</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-cns</key>
+   <itemName>Construction services</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-srv</key>
+   <itemName>Services</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>a-trd</key>
+   <itemName>Wholesale and retail trade</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-otp</key>
+   <itemName>Other transport industry standard</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-otpEle</key>
+   <itemName>Other transport industry standard, electrified</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-wtp</key>
+   <itemName>Water transport industry</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-atp</key>
+   <itemName>Air transport industry</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-cmn</key>
+   <itemName>Communication and information services</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ofi</key>
+   <itemName>Other financial services</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-isr</key>
+   <itemName>Insurance services</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-obs</key>
+   <itemName>Other busines services</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-ros</key>
+   <itemName>Recreation services</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-osg</key>
+   <itemName>Public adminstration</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-dwe</key>
+   <itemName>Imputed rents</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-macc</key>
+   <itemName>Marginal abatement</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>a-careEcon</key>
+   <itemName>Care economy</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>a-care</key>
+   <itemName>Care economy</itemName>
+   <sel>all,act,aa</sel>
+</product>
+<product>
+   <key>va-agg</key>
+   <sel>all,actFp,va,prod</sel>
+   <itemName>Value added</itemName>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>f-Land</key>
+   <itemName>Land</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ1</key>
+   <itemName>Land in AEZ1</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ2</key>
+   <itemName>Land in AEZ2</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ3</key>
+   <itemName>Land in AEZ3</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ4</key>
+   <itemName>Land in AEZ4</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ5</key>
+   <itemName>Land in AEZ5</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ6</key>
+   <itemName>Land in AEZ6</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ7</key>
+   <itemName>Land in AEZ7</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ8</key>
+   <itemName>Land in AEZ8</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ9</key>
+   <itemName>Land in AEZ9</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ10</key>
+   <itemName>Land in AEZ10</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ11</key>
+   <itemName>Land in AEZ11</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ12</key>
+   <itemName>Land in AEZ12</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ13</key>
+   <itemName>Land in AEZ13</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ14</key>
+   <itemName>Land in AEZ14</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ15</key>
+   <itemName>Land in AEZ15</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ16</key>
+   <itemName>Land in AEZ16</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ17</key>
+   <itemName>Land in AEZ17</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-AEZ18</key>
+   <itemName>Land in AEZ18</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-water</key>
+   <itemName>Water as primary factor</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-tech_aspros</key>
+   <itemName>Technicians and associate professionals</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-clerks</key>
+   <itemName>Clerks</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-service_shop</key>
+   <itemName>Service and shop workers</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-off_mgr_pros</key>
+   <itemName>Senior officials and managers, professionals</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-ag_othlowsk</key>
+   <itemName>Agricultural and other low skiled labor</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_tech_aspros</key>
+   <itemName>Technicians and associate professionals, male</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_clerks</key>
+   <itemName>Clerks, male</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_service_shop</key>
+   <itemName>Service and shop workers, male</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_off_mgr_pros</key>
+   <itemName>Senior officials and managers, professionals, male</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_ag_othlowsk</key>
+   <itemName>Agricultural and other low skiled labor, male</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_tech_aspros</key>
+   <itemName>Technicians and associate professionals, female</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_clerks</key>
+   <itemName>Clerks, female</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_service_shop</key>
+   <itemName>Service and shop workers, female</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_off_mgr_pros</key>
+   <itemName>Senior officials and managers, professionals, female</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_ag_othlowsk</key>
+   <itemName>Agricultural and other low skiled labor, female</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_skl</key>
+   <itemName>Male skilled labor</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_skl</key>
+   <itemName>Female skilled labor</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-m_nsk</key>
+   <itemName>Male low skilled labor</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-f_nsk</key>
+   <itemName>Female low skilled labor</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-Capital</key>
+   <itemName>Capital</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>f-NatlRes</key>
+   <itemName>Natural ressources</itemName>
+   <sel>all,fp</sel></product>
+<product>
+   <key>sumTx</key>
+   <sel>sumTx</sel>   <itemName>Taxes</itemName>
+   <aggreg>yes</aggreg>
+</product>
+<product>
+   <key>t-tech_aspros</key>
+   <itemName>Labor taxes, Technicians and associate professionals</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-clerks</key>
+   <itemName>Labor taxes, clerks</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-service_shop</key>
+   <itemName>Labor taxes, Service and shop workers</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-off_mgr_pros</key>
+   <itemName>Labor taxes,  Senior officials and managers, professionals</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-ag_othlowsk</key>
+   <itemName>Labor taxes, agriculture and other low skilled</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-m_tech_aspros</key>
+   <itemName>Labor taxes, Technicians and associate professionals, male</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-m_clerks</key>
+   <itemName>Labor taxes, Clerks, male</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-m_service_shop</key>
+   <itemName>Labor taxes, Service and shop workers, male</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-m_off_mgr_pros</key>
+   <itemName>Labor taxes, Senior officials and managers, professionals, male</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-m_ag_othlowsk</key>
+   <itemName>Labor taxes, Agricultural and other low skiled labor, male</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-f_tech_aspros</key>
+   <itemName>Labor taxes, Technicians and associate professionals, female</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-f_clerks</key>
+   <itemName>Labor taxes, Clerks, female</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-f_service_shop</key>
+   <itemName>Labor taxes, Service and shop workers, female</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-f_off_mgr_pros</key>
+   <itemName>Labor taxes, Senior officials and managers, professionals, female</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-f_ag_othlowsk</key>
+   <itemName>Labor taxes, Agricultural and other low skiled labor, female</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-F_skl</key>
+   <itemName>Labor taxes, female skilled</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-M_skl</key>
+   <itemName>Labor taxes, male skilled</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-F_nsk</key>
+   <itemName>Labor taxes, female low skilled</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-M_nsk</key>
+   <itemName>Labor taxes, male low skilled</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-Capital</key>
+   <itemName>Capital taxes</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-Land</key>
+   <itemName>Land taxes</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ1</key>
+   <itemName>Land taxes in AEZ1</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ2</key>
+   <itemName>Land taxes in AEZ2</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ3</key>
+   <itemName>Land taxes in AEZ3</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ4</key>
+   <itemName>Land taxes in AEZ4</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ5</key>
+   <itemName>Land taxes in AEZ5</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ6</key>
+   <itemName>Land taxes in AEZ6</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ7</key>
+   <itemName>Land taxes in AEZ7</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ8</key>
+   <itemName>Land taxes in AEZ8</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ9</key>
+   <itemName>Land taxes in AEZ9</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ10</key>
+   <itemName>Land taxes in AEZ10</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ11</key>
+   <itemName>Land taxes in AEZ11</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ12</key>
+   <itemName>Land taxes in AEZ12</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ13</key>
+   <itemName>Land taxes in AEZ13</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ14</key>
+   <itemName>Land taxes in AEZ14</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ15</key>
+   <itemName>Land taxes in AEZ15</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ16</key>
+   <itemName>Land taxes in AEZ16</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ17</key>
+   <itemName>Land taxes in AEZ17</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-AEZ18</key>
+   <itemName>Land taxes in AEZ18</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-water</key>
+   <itemName>Water factor taxes</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-NatlRes</key>
+   <itemName>Natural ressource taxes</itemName>
+<sel>all,ftx,tax</sel>
+</product>
+<product>
+   <key>t-PRODTAX</key>
+   <itemName>Production taxes</itemName>
+<sel>all,ptx,tax</sel>
+</product>
+<product>
+   <key>sumInst</key>
+   <itemName>sumInst</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>GHGs</key>
+   <itemName>GHGs</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>PMTF</key>
+   <itemName>PMTF</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>cropLand</key>
+   <itemName>cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>m-otp</key>
+   <itemName>Other transport margin</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>m-wtp</key>
+   <itemName>Water transport margin</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>m-atp</key>
+   <itemName>Air transport margin</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>h-hhold</key>
+   <itemName>Households</itemName>
+   <sel>all,aa,h,fd</sel>
+</product>
+<product>
+   <key>g-govt</key>
+   <itemName>Government</itemName>
+   <sel>all,aa,fd,gov,inst</sel>
+</product>
+<product>
+   <key>e-ent</key>
+   <itemName>Enterprises</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>debt</key>
+   <itemName>Debt</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>i-ginv</key>
+   <itemName>Government investment</itemName>
+   <sel>all,aa,fd</sel>
+</product>
+<product>
+   <key>t-exp</key>
+   <itemName>Export taxes</itemName>
+   <sel>all,etx,tax</sel>
+</product>
+<product>
+   <key>t-imp</key>
+   <itemName>Import taxes</itemName>
+   <sel>all,mtx,tax</sel>
+</product>
+<product>
+   <key>t-PRODTAX</key>
+   <itemName>Production taxes</itemName>
+   <sel>all,ptx,tax</sel>
+</product>
+<product>
+   <key>t-DIRTAX</key>
+   <itemName>Direct taxes</itemName>
+   <sel>all,dtx,tax</sel>
+</product>
+<product>
+   <key>i-CGDS</key>
+   <itemName>Savings/Investments</itemName>
+   <sel>all,aa,fd,inv,inst</sel>
+</product>
+<product>
+   <key>w-ww_world</key>
+   <itemName>Rest-of-the-World</itemName>
+   <sel>all,row</sel>
+</product>
+<product>
+   <key>labus</key>
+   <itemName>labus</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>labsk</key>
+   <itemName>labsk</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>cap_natlres</key>
+   <itemName>Capital-natural resources bundle</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>cap_labsk</key>
+   <itemName>cap_labsk</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>ener</key>
+   <itemName>ener</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>ener_gasoil</key>
+   <itemName>ener_gasoil</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>ener_fossil</key>
+   <itemName>ener_fossil</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>cap_ener</key>
+   <itemName>Capital-energy bundle</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>wtr_land</key>
+   <itemName>wtr_land</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>va</key>
+   <itemName>va</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>crops</key>
+   <itemName>crops</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>anim_meat</key>
+   <itemName>anim_meat</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>nd</key>
+   <itemName>nd</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-top</key>
+   <itemName>f-top</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>na</key>
+   <itemName>na</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>Acid</key>
+   <itemName>Acid</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>TOFP</key>
+   <itemName>TOFP</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>PMTn</key>
+   <itemName>PMTn</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AirT</key>
+   <itemName>AirT</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>labsk_labus</key>
+   <itemName>labsk_labus</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>cap_labsk_ener</key>
+   <itemName>cap_labsk_ener</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>ely_tnd</key>
+   <itemName>ely_tnd</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>gas_gdt</key>
+   <itemName>gas_gdt</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>aez_land</key>
+   <itemName>aez_land</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>nd_wtr_land</key>
+   <itemName>nd_wtr_land</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>crops_land</key>
+   <itemName>crops_land</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>co2EqCarbTax</key>
+   <itemName>co2EqCarbTax</itemName>
+   <sel>all,ctx,tax</sel>
+</product>
+<product>
+   <key>grasLand</key>
+   <itemName>grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>agrLand</key>
+   <itemName>agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>agrLab</key>
+   <itemName>agrLab</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>manuLab</key>
+   <itemName>manuLab</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>restLab</key>
+   <itemName>restLab</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_tech_aspros_rest</key>
+   <itemName>f-f_tech_aspros_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_service_shop_rest</key>
+   <itemName>f-f_service_shop_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_off_mgr_pros_rest</key>
+   <itemName>f-f_off_mgr_pros_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_ag_othlowsk_rest</key>
+   <itemName>f-f_ag_othlowsk_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_clerks_rest</key>
+   <itemName>f-f_clerks_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_skl_rest</key>
+   <itemName>f-f_skl_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_nsk_rest</key>
+   <itemName>f-f_nsk_rest</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_tech_aspros_care</key>
+   <itemName>f-f_tech_aspros_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_service_shop_care</key>
+   <itemName>f-f_service_shop_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_off_mgr_pros_care</key>
+   <itemName>f-f_off_mgr_pros_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_ag_othlowsk_care</key>
+   <itemName>f-f_ag_othlowsk_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_clerks_care</key>
+   <itemName>f-f_clerks_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_skl_care</key>
+   <itemName>f-f_skl_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>f-f_nsk_care</key>
+   <itemName>f-f_nsk_care</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ1_cropLand</key>
+   <itemName>AEZ1_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ2_cropLand</key>
+   <itemName>AEZ2_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ3_cropLand</key>
+   <itemName>AEZ3_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ4_cropLand</key>
+   <itemName>AEZ4_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ5_cropLand</key>
+   <itemName>AEZ5_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ6_cropLand</key>
+   <itemName>AEZ6_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ7_cropLand</key>
+   <itemName>AEZ7_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ8_cropLand</key>
+   <itemName>AEZ8_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ9_cropLand</key>
+   <itemName>AEZ9_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ10_cropLand</key>
+   <itemName>AEZ10_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ11_cropLand</key>
+   <itemName>AEZ11_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ12_cropLand</key>
+   <itemName>AEZ12_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ13_cropLand</key>
+   <itemName>AEZ13_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ14_cropLand</key>
+   <itemName>AEZ14_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ15_cropLand</key>
+   <itemName>AEZ15_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ16_cropLand</key>
+   <itemName>AEZ16_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ17_cropLand</key>
+   <itemName>AEZ17_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ18_cropLand</key>
+   <itemName>AEZ18_cropLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ1_grasLand</key>
+   <itemName>AEZ1_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ2_grasLand</key>
+   <itemName>AEZ2_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ3_grasLand</key>
+   <itemName>AEZ3_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ4_grasLand</key>
+   <itemName>AEZ4_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ5_grasLand</key>
+   <itemName>AEZ5_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ6_grasLand</key>
+   <itemName>AEZ6_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ7_grasLand</key>
+   <itemName>AEZ7_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ8_grasLand</key>
+   <itemName>AEZ8_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ9_grasLand</key>
+   <itemName>AEZ9_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ10_grasLand</key>
+   <itemName>AEZ10_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ11_grasLand</key>
+   <itemName>AEZ11_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ12_grasLand</key>
+   <itemName>AEZ12_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ13_grasLand</key>
+   <itemName>AEZ13_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ14_grasLand</key>
+   <itemName>AEZ14_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ15_grasLand</key>
+   <itemName>AEZ15_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ16_grasLand</key>
+   <itemName>AEZ16_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ17_grasLand</key>
+   <itemName>AEZ17_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ18_grasLand</key>
+   <itemName>AEZ18_grasLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ1_agrLand</key>
+   <itemName>AEZ1_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ2_agrLand</key>
+   <itemName>AEZ2_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ3_agrLand</key>
+   <itemName>AEZ3_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ4_agrLand</key>
+   <itemName>AEZ4_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ5_agrLand</key>
+   <itemName>AEZ5_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ6_agrLand</key>
+   <itemName>AEZ6_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ7_agrLand</key>
+   <itemName>AEZ7_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ8_agrLand</key>
+   <itemName>AEZ8_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ9_agrLand</key>
+   <itemName>AEZ9_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ10_agrLand</key>
+   <itemName>AEZ10_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ11_agrLand</key>
+   <itemName>AEZ11_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ12_agrLand</key>
+   <itemName>AEZ12_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ13_agrLand</key>
+   <itemName>AEZ13_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ14_agrLand</key>
+   <itemName>AEZ14_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ15_agrLand</key>
+   <itemName>AEZ15_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ16_agrLand</key>
+   <itemName>AEZ16_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ17_agrLand</key>
+   <itemName>AEZ17_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>AEZ18_agrLand</key>
+   <itemName>AEZ18_agrLand</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>va-agg</key>
+   <itemName>va-agg</itemName>
+   <sel>all</sel>
+</product>
+<product>
+   <key>labus</key>
+   <itemName>labus</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>labsk</key>
+   <itemName>labsk</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>cap_labsk</key>
+   <itemName>cap_labsk</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>ener</key>
+   <itemName>ener</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>ener_gasoil</key>
+   <itemName>ener_gasoil</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>ener_fossil</key>
+   <itemName>ener_fossil</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>wtr_land</key>
+   <itemName>wtr_land</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>va</key>
+   <itemName>va</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>crops</key>
+   <itemName>crops</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>anim_meat</key>
+   <itemName>anim_meat</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>nd</key>
+   <itemName>nd</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>f-top</key>
+   <itemName>f-top</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>labsk_labus</key>
+   <itemName>labsk_labus</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>cap_labsk_ener</key>
+   <itemName>cap_labsk_ener</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>ely_tnd</key>
+   <itemName>ely_tnd</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>gas_gdt</key>
+   <itemName>gas_gdt</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>aez_land</key>
+   <itemName>aez_land</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>nd_wtr_land</key>
+   <itemName>nd_wtr_land</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>crops_land</key>
+   <itemName>crops_land</itemName>
+   <sel>fppar</sel>
+</product>
+<product>
+   <key>Tot</key>
+   <itemName>Sum</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>Act</key>
+   <itemName>Sum from activity</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>phn</key>
+   <itemName>Phantom tax</itemName>
+   <sel>phn</sel></product>
+<product>
+   <key>LUCF</key>
+   <itemName>Land Use Change</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>c-coa</key>
+   <itemName>c-coa</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>c-oil</key>
+   <itemName>c-oil</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>c-gas</key>
+   <itemName>c-gas</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>c-p_c</key>
+   <itemName>c-p_c</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>c-crp</key>
+   <itemName>c-crp</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>c-gdt</key>
+   <itemName>c-gdt</itemName>
+   <sel>emsrc</sel></product>
+<product>
+   <key>GHGs</key>
+   <itemName>GHGs</itemName>
+   <sel>pollType</sel></product>
+<product>
+   <key>PMTF</key>
+   <itemName>PMTF</itemName>
+   <sel>pollType</sel></product>
+<product>
+   <key>Acid</key>
+   <itemName>Acid</itemName>
+   <sel>pollType</sel></product>
+<product>
+   <key>TOFP</key>
+   <itemName>TOFP</itemName>
+   <sel>pollType</sel></product>
+<product>
+   <key>PMTn</key>
+   <itemName>PMTn</itemName>
+   <sel>pollType</sel></product>
+<product>
+   <key>AirT</key>
+   <itemName>AirT</itemName>
+   <sel>pollType</sel></product>
+<product>
+   <key>agri</key>
+   <itemName>Agriculture</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>Trans</key>
+   <itemName>Transportation</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>ElecHeat</key>
+   <itemName>Electricity/Heat</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>Build</key>
+   <itemName>Building</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>ManuCons</key>
+   <itemName>Manufacturing/Construction</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>Fugi</key>
+   <itemName>Fugitive Emissions</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>Indu</key>
+   <itemName>Industrial Processes</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>Waste</key>
+   <itemName>Waste</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>LULUCF</key>
+   <itemName>Land use, Land-Use Change and Forestry</itemName>
+   <sel>ghgInvUsr</sel></product>
+<product>
+   <key>P1564</key>
+   <itemName>Age 15-64</itemName>
+   <sel>cohorts</sel></product>
+<product>
+   <key>pTotl</key>
+   <itemName>All ages</itemName>
+   <sel>cohorts</sel></product>
+<product>
+   <key>PLT15</key>
+   <itemName>Age lt 15</itemName>
+   <sel>cohorts</sel></product>
+<product>
+   <key>P65UP</key>
+   <itemName>Age gt 64</itemName>
+   <sel>cohorts</sel></product>
+<product>
+   <key>BuiltUpLand</key>
+   <itemName>Builtupland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>cropLand</key>
+   <itemName>Cropland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>pastureLand</key>
+   <itemName>Pastureland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>forest</key>
+   <itemName>forest</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>Forestland</key>
+   <itemName>Forestland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>SavnGrasland</key>
+   <itemName>Savanna, grassland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>Shrubland</key>
+   <itemName>Shrubland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>Otherland</key>
+   <itemName>Otherland</itemName>
+   <sel>lCov</sel></product>
+<product>
+   <key>unManagedForest</key>
+   <itemName>unManagedForest</itemName>
+   <sel>lCov</sel></product>
+<activity>
+   <key>tot</key>
+   <itemName>Sum</itemName>
+   <sel>tot</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>htot</key>
+   <itemName>all households</itemName>
+   <sel>h,htot,inst</sel>
+</activity>
+<activity>
+   <key>stb</key>
+   <itemName>Stock changes</itemName>
+   <sel>stb</sel>
+</activity>
+<activity>
+   <key>c-sum</key>
+   <itemName>All products and services</itemName>
+   <sel>all,prod</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>c-agr</key>
+   <itemName>Agricultural products</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>c-pdr</key>
+   <itemName>Paddy rice</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-wht</key>
+   <itemName>Wheat</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-gro</key>
+   <itemName>Coarse grains</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-v_f</key>
+   <itemName>Fruits and vegetables</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-osd</key>
+   <itemName>Oilseeds</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-c_b</key>
+   <itemName>Sugar cane and beet</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-pfb</key>
+   <itemName>Plant base fibres</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ocr</key>
+   <itemName>Other crops</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ctl</key>
+   <itemName>Cattle for meat</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ctlRais</key>
+   <itemName>Cattle raising</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-oap</key>
+   <itemName>Other animal products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-rmk</key>
+   <itemName>Raw milk</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-wol</key>
+   <itemName>Wool</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-frs</key>
+   <itemName>Forestry products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-fsh</key>
+   <itemName>Fishery products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-man</key>
+   <itemName>Manufacturing products</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>c-coa</key>
+   <itemName>Coal</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-oil</key>
+   <itemName>Oil</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-gas</key>
+   <itemName>Gas</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-omn</key>
+   <itemName>Other extracted products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-cmt</key>
+   <itemName>Cattle meat</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-omt</key>
+   <itemName>Other meat</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-vol</key>
+   <itemName>Vegetable oils and cakes</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-mil</key>
+   <itemName>Dairy products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-pcr</key>
+   <itemName>Processed rice</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-sgr</key>
+   <itemName>Sugar</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ofd</key>
+   <itemName>Other food products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-b_t</key>
+   <itemName>Beverages and tobacco</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-tex</key>
+   <itemName>Textiles</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-wap</key>
+   <itemName>Wearing apparel</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-lea</key>
+   <itemName>Leather</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-lum</key>
+   <itemName>Wood products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ppp</key>
+   <itemName>Paper and publishing</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-p_c</key>
+   <itemName>Petroleum and coke</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-crp</key>
+   <itemName>Chemicals, rubber, plastics</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-nmm</key>
+   <itemName>Non-metal minerals</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-i_s</key>
+   <itemName>Iron and steel</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-nfm</key>
+   <itemName>Other metals</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-fmp</key>
+   <itemName>Metal products</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ele</key>
+   <itemName>Electrical equipment</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ome</key>
+   <itemName>Other machinery</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-mvh</key>
+   <itemName>Motor vehicles</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-otn</key>
+   <itemName>Other transport equipment</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-omf</key>
+   <itemName>Other manufactues</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ely</key>
+   <itemName>Electricity and heat</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-gdt</key>
+   <itemName>Gas distribution</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-wtr</key>
+   <itemName>Water and waste treatment</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-cns</key>
+   <itemName>Construction</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-srv</key>
+   <itemName>Service ouputs</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>c-trd</key>
+   <itemName>Wholesale and retail trade</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-otp</key>
+   <itemName>Other transport services</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-wtp</key>
+   <itemName>Water transport services</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-atp</key>
+   <itemName>Air transport services</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-cmn</key>
+   <itemName>Communication and information</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ofi</key>
+   <itemName>Other financial services</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-isr</key>
+   <itemName>Insurance</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-obs</key>
+   <itemName>Other busines services</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-ros</key>
+   <itemName>Recreation services</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-osg</key>
+   <itemName>Public adminstration</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-dwe</key>
+   <itemName>Imputed rents</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-macc</key>
+   <itemName>Marginal abatement</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>c-careEcon</key>
+   <itemName>Care economy</itemName>
+   <sel>all,prod,prodAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>c-care</key>
+   <itemName>Care economy</itemName>
+   <sel>all,prod</sel>
+</activity>
+<activity>
+   <key>a-sum</key>
+   <itemName>All sectors</itemName>
+   <sel>all,act,actSum</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>a-agr</key>
+   <itemName>Agriculture</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>a-pdr</key>
+   <itemName>Paddy rice production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-wht</key>
+   <itemName>Wheat production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-gro</key>
+   <itemName>Coarse grains production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-v_f</key>
+   <itemName>Fruits and vegetable production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-osd</key>
+   <itemName>Oilseeds production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-c_b</key>
+   <itemName>Sugar cane and beet production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-pfb</key>
+   <itemName>Production of plant based fibres</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ocr</key>
+   <itemName>Production of other crops</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ctl</key>
+   <itemName>Ruminants for meat</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ctlRais</key>
+   <itemName>Cattle raising</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-oap</key>
+   <itemName>Other animal production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-rmk</key>
+   <itemName>Raw milk production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-wol</key>
+   <itemName>Wool production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-frs</key>
+   <itemName>Forestry production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-fsh</key>
+   <itemName>Fisheries</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-man</key>
+   <itemName>Manufacturing</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>a-coa</key>
+   <itemName>Coal extraction</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-oil</key>
+   <itemName>Oil extraction</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-gas</key>
+   <itemName>Gas extraction</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-omn</key>
+   <itemName>Other extraction</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-cmt</key>
+   <itemName>Cattle meat production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-omt</key>
+   <itemName>Other meat production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-vol</key>
+   <itemName>Vegetable oil and cake production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-mil</key>
+   <itemName>Dairies</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-pcr</key>
+   <itemName>Rice processing</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-sgr</key>
+   <itemName>Sugar processing</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ofd</key>
+   <itemName>Other food industries</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-b_t</key>
+   <itemName>Beverages and tobacco production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-tex</key>
+   <itemName>Textile production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-wap</key>
+   <itemName>Production of wearing apparel</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-lea</key>
+   <itemName>Production of leather</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-lum</key>
+   <itemName>Production of wood products</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ppp</key>
+   <itemName>Paper and publishing industries</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-p_c</key>
+   <itemName>Raffineries</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-crp</key>
+   <itemName>Chemical industries</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-nmm</key>
+   <itemName>Non-metal mineral industries</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-i_s</key>
+   <itemName>Produciton of iron and steel</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-nfm</key>
+   <itemName>Production of other metals</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-fmp</key>
+   <itemName>Metal products</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ele</key>
+   <itemName>Computer, electronic and optical production</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ome</key>
+   <itemName>Production of other equipment</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-mvh</key>
+   <itemName>Production of motor vehicles</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-otn</key>
+   <itemName>Produciton of other transport equipment</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-omf</key>
+   <itemName>Other manufacturing</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ely</key>
+   <itemName>Electricity</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-gdt</key>
+   <itemName>Gas distribution industry</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-wtr</key>
+   <itemName>Water and waste treatment industry</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-cns</key>
+   <itemName>Construction services</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-srv</key>
+   <itemName>Services</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>a-trd</key>
+   <itemName>Wholesale and retail trade</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-otp</key>
+   <itemName>Other transport industry standard</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-otpEle</key>
+   <itemName>Other transport industry standard, electrified</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-wtp</key>
+   <itemName>Water transport industry</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-atp</key>
+   <itemName>Air transport industry</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-cmn</key>
+   <itemName>Communication and information services</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ofi</key>
+   <itemName>Other financial services</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-isr</key>
+   <itemName>Insurance services</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-obs</key>
+   <itemName>Other busines services</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-ros</key>
+   <itemName>Recreation services</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-osg</key>
+   <itemName>Public adminstration</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-dwe</key>
+   <itemName>Imputed rents</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-macc</key>
+   <itemName>Marginal abatement</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>a-careEcon</key>
+   <itemName>Care economy</itemName>
+   <sel>all,act,actSum,actAgg</sel>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>a-care</key>
+   <itemName>Care economy</itemName>
+   <sel>all,act,aa</sel>
+</activity>
+<activity>
+   <key>va-agg</key>
+   <sel>all,actFp,va,prod</sel>
+   <itemName>Value added</itemName>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>f-Land</key>
+   <itemName>Land</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ1</key>
+   <itemName>Land in AEZ1</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ2</key>
+   <itemName>Land in AEZ2</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ3</key>
+   <itemName>Land in AEZ3</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ4</key>
+   <itemName>Land in AEZ4</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ5</key>
+   <itemName>Land in AEZ5</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ6</key>
+   <itemName>Land in AEZ6</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ7</key>
+   <itemName>Land in AEZ7</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ8</key>
+   <itemName>Land in AEZ8</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ9</key>
+   <itemName>Land in AEZ9</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ10</key>
+   <itemName>Land in AEZ10</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ11</key>
+   <itemName>Land in AEZ11</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ12</key>
+   <itemName>Land in AEZ12</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ13</key>
+   <itemName>Land in AEZ13</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ14</key>
+   <itemName>Land in AEZ14</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ15</key>
+   <itemName>Land in AEZ15</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ16</key>
+   <itemName>Land in AEZ16</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ17</key>
+   <itemName>Land in AEZ17</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-AEZ18</key>
+   <itemName>Land in AEZ18</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-water</key>
+   <itemName>Water as primary factor</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-tech_aspros</key>
+   <itemName>Technicians and associate professionals</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-clerks</key>
+   <itemName>Clerks</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-service_shop</key>
+   <itemName>Service and shop workers</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-off_mgr_pros</key>
+   <itemName>Senior officials and managers, professionals</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-ag_othlowsk</key>
+   <itemName>Agricultural and other low skiled labor</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_tech_aspros</key>
+   <itemName>Technicians and associate professionals, male</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_clerks</key>
+   <itemName>Clerks, male</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_service_shop</key>
+   <itemName>Service and shop workers, male</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_off_mgr_pros</key>
+   <itemName>Senior officials and managers, professionals, male</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_ag_othlowsk</key>
+   <itemName>Agricultural and other low skiled labor, male</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_tech_aspros</key>
+   <itemName>Technicians and associate professionals, female</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_clerks</key>
+   <itemName>Clerks, female</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_service_shop</key>
+   <itemName>Service and shop workers, female</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_off_mgr_pros</key>
+   <itemName>Senior officials and managers, professionals, female</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_ag_othlowsk</key>
+   <itemName>Agricultural and other low skiled labor, female</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_skl</key>
+   <itemName>Male skilled labor</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_skl</key>
+   <itemName>Female skilled labor</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-m_nsk</key>
+   <itemName>Male low skilled labor</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-f_nsk</key>
+   <itemName>Female low skilled labor</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-Capital</key>
+   <itemName>Capital</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>f-NatlRes</key>
+   <itemName>Natural ressources</itemName>
+   <sel>all,fp</sel></activity>
+<activity>
+   <key>sumTx</key>
+   <sel>sumTx</sel>   <itemName>Taxes</itemName>
+   <aggreg>yes</aggreg>
+</activity>
+<activity>
+   <key>t-tech_aspros</key>
+   <itemName>Labor taxes, Technicians and associate professionals</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-clerks</key>
+   <itemName>Labor taxes, clerks</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-service_shop</key>
+   <itemName>Labor taxes, Service and shop workers</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-off_mgr_pros</key>
+   <itemName>Labor taxes,  Senior officials and managers, professionals</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-ag_othlowsk</key>
+   <itemName>Labor taxes, agriculture and other low skilled</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-m_tech_aspros</key>
+   <itemName>Labor taxes, Technicians and associate professionals, male</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-m_clerks</key>
+   <itemName>Labor taxes, Clerks, male</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-m_service_shop</key>
+   <itemName>Labor taxes, Service and shop workers, male</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-m_off_mgr_pros</key>
+   <itemName>Labor taxes, Senior officials and managers, professionals, male</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-m_ag_othlowsk</key>
+   <itemName>Labor taxes, Agricultural and other low skiled labor, male</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-f_tech_aspros</key>
+   <itemName>Labor taxes, Technicians and associate professionals, female</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-f_clerks</key>
+   <itemName>Labor taxes, Clerks, female</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-f_service_shop</key>
+   <itemName>Labor taxes, Service and shop workers, female</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-f_off_mgr_pros</key>
+   <itemName>Labor taxes, Senior officials and managers, professionals, female</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-f_ag_othlowsk</key>
+   <itemName>Labor taxes, Agricultural and other low skiled labor, female</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-F_skl</key>
+   <itemName>Labor taxes, female skilled</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-M_skl</key>
+   <itemName>Labor taxes, male skilled</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-F_nsk</key>
+   <itemName>Labor taxes, female low skilled</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-M_nsk</key>
+   <itemName>Labor taxes, male low skilled</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-Capital</key>
+   <itemName>Capital taxes</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-Land</key>
+   <itemName>Land taxes</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ1</key>
+   <itemName>Land taxes in AEZ1</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ2</key>
+   <itemName>Land taxes in AEZ2</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ3</key>
+   <itemName>Land taxes in AEZ3</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ4</key>
+   <itemName>Land taxes in AEZ4</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ5</key>
+   <itemName>Land taxes in AEZ5</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ6</key>
+   <itemName>Land taxes in AEZ6</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ7</key>
+   <itemName>Land taxes in AEZ7</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ8</key>
+   <itemName>Land taxes in AEZ8</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ9</key>
+   <itemName>Land taxes in AEZ9</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ10</key>
+   <itemName>Land taxes in AEZ10</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ11</key>
+   <itemName>Land taxes in AEZ11</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ12</key>
+   <itemName>Land taxes in AEZ12</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ13</key>
+   <itemName>Land taxes in AEZ13</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ14</key>
+   <itemName>Land taxes in AEZ14</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ15</key>
+   <itemName>Land taxes in AEZ15</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ16</key>
+   <itemName>Land taxes in AEZ16</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ17</key>
+   <itemName>Land taxes in AEZ17</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-AEZ18</key>
+   <itemName>Land taxes in AEZ18</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-water</key>
+   <itemName>Water factor taxes</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-NatlRes</key>
+   <itemName>Natural ressource taxes</itemName>
+<sel>all,ftx,tax</sel>
+</activity>
+<activity>
+   <key>t-PRODTAX</key>
+   <itemName>Production taxes</itemName>
+<sel>all,ptx,tax</sel>
+</activity>
+<activity>
+   <key>sumInst</key>
+   <itemName>sumInst</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>GHGs</key>
+   <itemName>GHGs</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>PMTF</key>
+   <itemName>PMTF</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>cropLand</key>
+   <itemName>cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>m-otp</key>
+   <itemName>Other transport margin</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>m-wtp</key>
+   <itemName>Water transport margin</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>m-atp</key>
+   <itemName>Air transport margin</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>h-hhold</key>
+   <itemName>Households</itemName>
+   <sel>all,aa,h,fd</sel>
+</activity>
+<activity>
+   <key>g-govt</key>
+   <itemName>Government</itemName>
+   <sel>all,aa,fd,gov,inst</sel>
+</activity>
+<activity>
+   <key>e-ent</key>
+   <itemName>Enterprises</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>debt</key>
+   <itemName>Debt</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>i-ginv</key>
+   <itemName>Government investment</itemName>
+   <sel>all,aa,fd</sel>
+</activity>
+<activity>
+   <key>t-exp</key>
+   <itemName>Export taxes</itemName>
+   <sel>all,etx,tax</sel>
+</activity>
+<activity>
+   <key>t-imp</key>
+   <itemName>Import taxes</itemName>
+   <sel>all,mtx,tax</sel>
+</activity>
+<activity>
+   <key>t-PRODTAX</key>
+   <itemName>Production taxes</itemName>
+   <sel>all,ptx,tax</sel>
+</activity>
+<activity>
+   <key>t-DIRTAX</key>
+   <itemName>Direct taxes</itemName>
+   <sel>all,dtx,tax</sel>
+</activity>
+<activity>
+   <key>i-CGDS</key>
+   <itemName>Savings/Investments</itemName>
+   <sel>all,aa,fd,inv,inst</sel>
+</activity>
+<activity>
+   <key>w-ww_world</key>
+   <itemName>Rest-of-the-World</itemName>
+   <sel>all,row</sel>
+</activity>
+<activity>
+   <key>labus</key>
+   <itemName>labus</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>labsk</key>
+   <itemName>labsk</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>cap_natlres</key>
+   <itemName>Capital-natural resources bundle</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>cap_labsk</key>
+   <itemName>cap_labsk</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>ener</key>
+   <itemName>ener</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>ener_gasoil</key>
+   <itemName>ener_gasoil</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>ener_fossil</key>
+   <itemName>ener_fossil</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>cap_ener</key>
+   <itemName>Capital-energy bundle</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>wtr_land</key>
+   <itemName>wtr_land</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>va</key>
+   <itemName>va</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>crops</key>
+   <itemName>crops</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>anim_meat</key>
+   <itemName>anim_meat</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>nd</key>
+   <itemName>nd</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-top</key>
+   <itemName>f-top</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>na</key>
+   <itemName>na</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>Acid</key>
+   <itemName>Acid</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>TOFP</key>
+   <itemName>TOFP</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>PMTn</key>
+   <itemName>PMTn</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AirT</key>
+   <itemName>AirT</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>labsk_labus</key>
+   <itemName>labsk_labus</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>cap_labsk_ener</key>
+   <itemName>cap_labsk_ener</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>ely_tnd</key>
+   <itemName>ely_tnd</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>gas_gdt</key>
+   <itemName>gas_gdt</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>aez_land</key>
+   <itemName>aez_land</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>nd_wtr_land</key>
+   <itemName>nd_wtr_land</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>crops_land</key>
+   <itemName>crops_land</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>co2EqCarbTax</key>
+   <itemName>co2EqCarbTax</itemName>
+   <sel>all,ctx,tax</sel>
+</activity>
+<activity>
+   <key>grasLand</key>
+   <itemName>grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>agrLand</key>
+   <itemName>agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>agrLab</key>
+   <itemName>agrLab</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>manuLab</key>
+   <itemName>manuLab</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>restLab</key>
+   <itemName>restLab</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_tech_aspros_rest</key>
+   <itemName>f-f_tech_aspros_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_service_shop_rest</key>
+   <itemName>f-f_service_shop_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_off_mgr_pros_rest</key>
+   <itemName>f-f_off_mgr_pros_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_ag_othlowsk_rest</key>
+   <itemName>f-f_ag_othlowsk_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_clerks_rest</key>
+   <itemName>f-f_clerks_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_skl_rest</key>
+   <itemName>f-f_skl_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_nsk_rest</key>
+   <itemName>f-f_nsk_rest</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_tech_aspros_care</key>
+   <itemName>f-f_tech_aspros_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_service_shop_care</key>
+   <itemName>f-f_service_shop_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_off_mgr_pros_care</key>
+   <itemName>f-f_off_mgr_pros_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_ag_othlowsk_care</key>
+   <itemName>f-f_ag_othlowsk_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_clerks_care</key>
+   <itemName>f-f_clerks_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_skl_care</key>
+   <itemName>f-f_skl_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>f-f_nsk_care</key>
+   <itemName>f-f_nsk_care</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ1_cropLand</key>
+   <itemName>AEZ1_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ2_cropLand</key>
+   <itemName>AEZ2_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ3_cropLand</key>
+   <itemName>AEZ3_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ4_cropLand</key>
+   <itemName>AEZ4_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ5_cropLand</key>
+   <itemName>AEZ5_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ6_cropLand</key>
+   <itemName>AEZ6_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ7_cropLand</key>
+   <itemName>AEZ7_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ8_cropLand</key>
+   <itemName>AEZ8_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ9_cropLand</key>
+   <itemName>AEZ9_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ10_cropLand</key>
+   <itemName>AEZ10_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ11_cropLand</key>
+   <itemName>AEZ11_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ12_cropLand</key>
+   <itemName>AEZ12_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ13_cropLand</key>
+   <itemName>AEZ13_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ14_cropLand</key>
+   <itemName>AEZ14_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ15_cropLand</key>
+   <itemName>AEZ15_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ16_cropLand</key>
+   <itemName>AEZ16_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ17_cropLand</key>
+   <itemName>AEZ17_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ18_cropLand</key>
+   <itemName>AEZ18_cropLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ1_grasLand</key>
+   <itemName>AEZ1_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ2_grasLand</key>
+   <itemName>AEZ2_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ3_grasLand</key>
+   <itemName>AEZ3_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ4_grasLand</key>
+   <itemName>AEZ4_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ5_grasLand</key>
+   <itemName>AEZ5_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ6_grasLand</key>
+   <itemName>AEZ6_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ7_grasLand</key>
+   <itemName>AEZ7_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ8_grasLand</key>
+   <itemName>AEZ8_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ9_grasLand</key>
+   <itemName>AEZ9_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ10_grasLand</key>
+   <itemName>AEZ10_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ11_grasLand</key>
+   <itemName>AEZ11_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ12_grasLand</key>
+   <itemName>AEZ12_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ13_grasLand</key>
+   <itemName>AEZ13_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ14_grasLand</key>
+   <itemName>AEZ14_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ15_grasLand</key>
+   <itemName>AEZ15_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ16_grasLand</key>
+   <itemName>AEZ16_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ17_grasLand</key>
+   <itemName>AEZ17_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ18_grasLand</key>
+   <itemName>AEZ18_grasLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ1_agrLand</key>
+   <itemName>AEZ1_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ2_agrLand</key>
+   <itemName>AEZ2_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ3_agrLand</key>
+   <itemName>AEZ3_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ4_agrLand</key>
+   <itemName>AEZ4_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ5_agrLand</key>
+   <itemName>AEZ5_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ6_agrLand</key>
+   <itemName>AEZ6_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ7_agrLand</key>
+   <itemName>AEZ7_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ8_agrLand</key>
+   <itemName>AEZ8_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ9_agrLand</key>
+   <itemName>AEZ9_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ10_agrLand</key>
+   <itemName>AEZ10_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ11_agrLand</key>
+   <itemName>AEZ11_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ12_agrLand</key>
+   <itemName>AEZ12_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ13_agrLand</key>
+   <itemName>AEZ13_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ14_agrLand</key>
+   <itemName>AEZ14_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ15_agrLand</key>
+   <itemName>AEZ15_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ16_agrLand</key>
+   <itemName>AEZ16_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ17_agrLand</key>
+   <itemName>AEZ17_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>AEZ18_agrLand</key>
+   <itemName>AEZ18_agrLand</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>va-agg</key>
+   <itemName>va-agg</itemName>
+   <sel>all</sel>
+</activity>
+<activity>
+   <key>Int</key>
+   <itemName>Itensity per GDP</itemName>
+   <sel>int</sel></activity>
+<activity>
+   <key>tot</key>
+   <itemName>Sum</itemName>
+   <sel>tot</sel></activity>
+<dim5>
+   <key>V</key>
+   <itemName>Value</itemName>
+   <sel>V,VQP,VQPTG,all</sel></dim5>
+<dim5>
+   <key>Q</key>
+   <itemName>Quantity</itemName>
+   <sel>Q,VQP,VQPTG,all</sel></dim5>
+<dim5>
+   <key>P</key>
+   <itemName>Price</itemName>
+   <sel>P,VQP,VQPTG,all</sel></dim5>
+<dim5>
+   <key>G</key>
+   <itemName>Tax income</itemName>
+   <sel>G,VQPTG,all</sel></dim5>
+<dim5>
+   <key>T</key>
+   <itemName>Tax rate</itemName>
+   <sel>T,VQPTG,all</sel></dim5>
+<dim5>
+   <key>S</key>
+   <itemName>Tech shifter</itemName>
+   <sel>S,VQPTGS,all</sel></dim5>
+<dim5>
+   <key>co2</key>
+   <itemName>CO2 emissions</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>n2o</key>
+   <itemName>N2O emissions</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>ch4</key>
+   <itemName>Methane emissions</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>f-Gas</key>
+   <itemName>Emissions of fluoridated gases</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>BC</key>
+   <itemName>Black carbon</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>CO</key>
+   <itemName>Carbon monoxide</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>NH3</key>
+   <itemName>Ammonia</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>NMVOC</key>
+   <itemName>Non-methane volatile organic compounds</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>noX</key>
+   <itemName>Nitrogen oxides</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>OC</key>
+   <itemName>Organic carbon</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>PM10</key>
+   <itemName>Particulate matter 10</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>PM2_5</key>
+   <itemName>Particulate matter 2.5</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>SO2</key>
+   <itemName>Sulfur dioxide</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>GHGs</key>
+   <itemName>GHGs</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>PMTF</key>
+   <itemName>PMTF</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>Acid</key>
+   <itemName>Acid</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>TOFP</key>
+   <itemName>TOFP</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>PMTn</key>
+   <itemName>PMTn</itemName>
+   <sel>em</sel></dim5>
+<dim5>
+   <key>AirT</key>
+   <itemName>AirT</itemName>
+   <sel>em</sel></dim5>
+<product>
+   <key>top</key>
+   <itemName>top</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>crops</key>
+   <itemName>crops</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>Manu</key>
+   <itemName>Manu</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>Serv</key>
+   <itemName>Serv</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>MeatDairy</key>
+   <itemName>MeatDairy</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>FoodOther</key>
+   <itemName>FoodOther</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>Clothing</key>
+   <itemName>Clothing</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>Hot_Trad</key>
+   <itemName>Hot_Trad</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>Trans</key>
+   <itemName>Trans</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>HousEner</key>
+   <itemName>HousEner</itemName>
+   <sel>k</sel></product>
+<product>
+   <key>cal</key>
+   <itemName>cal</itemName>
+   <sel>nutr</sel></product>
+<product>
+   <key>prot</key>
+   <itemName>prot</itemName>
+   <sel>nutr</sel></product>
+<product>
+   <key>fat</key>
+   <itemName>fat</itemName>
+   <sel>nutr</sel></product>
+<activity>
+   <key>Manu</key>
+   <itemName>Manu</itemName>
+   <sel>aagr</sel>
+</activity>
+<activity>
+   <key>Serv</key>
+   <itemName>Serv</itemName>
+   <sel>aagr</sel>
+</activity>
+<activity>
+   <key>agri</key>
+   <itemName>agri</itemName>
+   <sel>aagr</sel>
+</activity>
+<activity>
+   <key>mine</key>
+   <itemName>mine</itemName>
+   <sel>aagr</sel>
+</activity>
+<activity>
+   <key>cons</key>
+   <itemName>cons</itemName>
+   <sel>aagr</sel>
+</activity>
+<activity>
+   <key>hema</key>
+   <itemName>hema</itemName>
+   <sel>aagr</sel>
+</activity>
+<activity>
+   <key>bot</key>
+   <itemName>BOT</itemName>
+   <sel>inst</sel>
+</activity>
+<region>
+   <key>CIV</key>
+   <itemName>CIV</itemName>
+   <sel>all</sel>
+</region>
+<region>
+   <key>CIV-1</key>
+   <itemName>CIV-1</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-2</key>
+   <itemName>CIV-2</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-3</key>
+   <itemName>CIV-3</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-4</key>
+   <itemName>CIV-4</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-5</key>
+   <itemName>CIV-5</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-6</key>
+   <itemName>CIV-6</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-7</key>
+   <itemName>CIV-7</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-8</key>
+   <itemName>CIV-8</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-9</key>
+   <itemName>CIV-9</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-10</key>
+   <itemName>CIV-10</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-11</key>
+   <itemName>CIV-11</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-12</key>
+   <itemName>CIV-12</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-13</key>
+   <itemName>CIV-13</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-14</key>
+   <itemName>CIV-14</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-15</key>
+   <itemName>CIV-15</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-16</key>
+   <itemName>CIV-16</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-17</key>
+   <itemName>CIV-17</itemName>
+   <sel>raez</sel>
+</region>
+<region>
+   <key>CIV-18</key>
+   <itemName>CIV-18</itemName>
+   <sel>raez</sel>
+</region>
+</generated>
