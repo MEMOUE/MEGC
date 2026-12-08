@@ -70,25 +70,25 @@
          <control>
                 <type>fileChooser</type>
                 <options>*.zip</options>
-                <title>Fichier zip des données de base GTAP</title>
+                <title>Zip file with GTAP Base Data</title>
                 <gamsName>GTAPZip</gamsName>
                 <tasks>Load GTAP data</tasks>
-                <style>width:500</style>
+                <style>width:500,title:Fichier zip des données de base GTAP</style>
          </control>
          <control>
                 <type>fileChooser</type>
                 <options>*.zip</options>
-                <title>Fichier zip des données AEZ GTAP</title>
+                <title>Zip file with GTAP AEZ Data</title>
                 <gamsName>AEZZip</gamsName>
                 <tasks>Load GTAP data</tasks>
-                <style>width:500</style>
+                <style>width:500,title:Fichier zip des données AEZ GTAP</style>
          </control>
          <control>
                 <type>text</type>
-                <title>Suffixe des données GTAP</title>
+                <title>Suffix to GTAP data</title>
                 <gamsName>gtapDataSuffix</gamsName>
                 <option>12Pow</option>
-                <style>width:75</style>
+                <style>width:75,title:Suffixe des données GTAP</style>
                 <tasks>Load GTAP data</tasks>
          </control>
 
@@ -102,30 +102,33 @@
          <!-- task build GTAP SAM -->
          <control>
                 <type>fileSel</type>
-                <title>Base de données GTAP en entrée</title>
+                <title>GTAP data base input</title>
+                <style>title:Base de données GTAP en entrée</style>
                 <options>%datDir%/gtapData*.gdx</options>
                 <gamsName>Version</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Calculer les parts de coûts mondiales</title>
+                <title>Calculate global cost shares</title>
+                <style>title:Calculer les parts de coûts mondiales</style>
                 <value>false</value>
                 <gamsName>calcGblCostShares</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>text</type>
-                <title>Région(s)</title>
+                <title>Region(s)</title>
                 <gamsName>regName</gamsName>
-                <style>width:75</style>
+                <style>width:75,title:Région(s)</style>
                 <tooltip>Laisser vide pour générer les MCS de toutes les régions GTAP.</tooltip>
                 <tasks>Prepare GTAP SAM</tasks>
-                <dependsOn>Calculer les parts de coûts mondiales:false</dependsOn>
+                <dependsOn>Calculate global cost shares:false</dependsOn>
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Valeur de production minimale E-</title>
+                <title>Minimum production value E-</title>
+                <style>title:Valeur de production minimale E-</style>
                 <value>3</value>
                 <range>1,10,1</range>
                 <options>int</options>
@@ -134,7 +137,8 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Part de coût minimale E-</title>
+                <title>Minimum cost share E-</title>
+                <style>title:Part de coût minimale E-</style>
                 <value>4</value>
                 <range>3,10,1</range>
                 <options>int</options>
@@ -143,18 +147,20 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Utiliser un fichier de correction de la MCS</title>
+                <title>Use SAM correction file</title>
+                <style>title:Utiliser un fichier de correction de la MCS</style>
                 <value>false</value>
                 <gamsName>useSamCorrFile</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Fichier de correction de la MCS (inc)</title>
+                <title>SAM correction file (inc)</title>
+                <style>title:Fichier de correction de la MCS (inc)</style>
                 <value>empty</value>
-                <options>%regDir%/%%task%.Région(s)%/samCorr*.inc</options>
+                <options>%regDir%/%%task%.Region(s)%/samCorr*.inc</options>
                 <gamsName>samCorrFile</gamsName>
-                <dependsOn>Utiliser un fichier de correction de la MCS:true</dependsOn>
+                <dependsOn>Use SAM correction file:true</dependsOn>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
 
@@ -167,35 +173,40 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Charger les données AEZ</title>
+                <title>Load AEZ data</title>
+                <style>title:Charger les données AEZ</style>
                 <value>true</value>
                 <gamsName>useAez</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Construire une MCS différenciée par sexe</title>
+                <title>Build gender differentiated SAM</title>
+                <style>title:Construire une MCS différenciée par sexe</style>
                 <value>false</value>
                 <gamsName>buildGender</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Nouveau compte MCS – élevage bovin</title>
+                <title>New SAM account cattle raising</title>
+                <style>title:Nouveau compte MCS – élevage bovin</style>
                 <value>false</value>
                 <gamsName>ctlRais</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Nouveau compte MCS – autres transports électrifiés</title>
+                <title>New SAM account electrified other transport</title>
+                <style>title:Nouveau compte MCS – autres transports électrifiés</style>
                 <value>false</value>
                 <gamsName>otpEle</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Nouveau compte MCS – économie des soins</title>
+                <title>New SAM account care economy</title>
+                <style>title:Nouveau compte MCS – économie des soins</style>
                 <value>false</value>
                 <gamsName>careEcon</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
@@ -203,7 +214,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Séparation eau-terre</title>
+                <title>Water-Land split</title>
+                <style>title:Séparation eau-terre</style>
                 <value>false</value>
                 <gamsName>waterSplit</gamsName>
                 <tasks>Prepare GTAP SAM</tasks>
@@ -215,7 +227,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Encours de dette intérieure rapporté à la conso. publique</title>
+                   <title>Domestic debt stock relative to gov consumption</title>
+                <style>title:Encours de dette intérieure rapporté à la conso. publique</style>
                    <value>0.5</value>
                    <range>0,3,0.001</range>
                    <gamsName>debtStckD</gamsName>
@@ -223,7 +236,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Taux d’intérêt de la dette intérieure</title>
+                   <title>Interest rate on domestic debt</title>
+                <style>title:Taux d’intérêt de la dette intérieure</style>
                    <value>5</value>
                    <range>0,10,0.1</range>
                    <gamsName>debtIntD</gamsName>
@@ -231,7 +245,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Taux de remboursement du principal</title>
+                   <title>Principal rate on debt</title>
+                <style>title:Taux de remboursement du principal</style>
                    <value>2</value>
                    <range>0,100,0.1</range>
                    <gamsName>debtPrinciple</gamsName>
@@ -239,7 +254,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Nouvelle dette rapportée à la conso. publique</title>
+                   <title>New debt stock relative to gov consumption</title>
+                <style>title:Nouvelle dette rapportée à la conso. publique</style>
                    <value>0.05</value>
                    <range>0,1,0.001</range>
                    <gamsName>newDebtToGovConsumption</gamsName>
@@ -247,7 +263,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Part des revenus du travail étrangers [%]</title>
+                   <title>Share of foreign labor income [%]</title>
+                <style>title:Part des revenus du travail étrangers [%]</style>
                    <value>0.1</value>
                    <range>0,100,0.1</range>
                    <gamsName>shareForeignLab</gamsName>
@@ -255,7 +272,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Part des revenus du capital étrangers [%]</title>
+                   <title>Share of foreign capital income [%]</title>
+                <style>title:Part des revenus du capital étrangers [%]</style>
                    <value>0.1</value>
                    <range>0,100,0.1</range>
                    <gamsName>shareForeignCap</gamsName>
@@ -270,38 +288,43 @@
          <control>
                 <type>dirSel</type>
                 <options>%regDir%/*.</options>
-                <title>Dossier de la région en entrée</title>
+                <title>Region input dir</title>
+                <style>title:Dossier de la région en entrée</style>
                 <gamsName>RegGtapName</gamsName>
                 <tasks>Match to macro SAM</tasks>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>MCS en entrée (xlsx)</title>
-                <options>%regDir%/%%task%.Dossier de la région en entrée%/SAM_*.xlsx</options>
+                <title>SAM input (xlsx)</title>
+                <style>title:MCS en entrée (xlsx)</style>
+                <options>%regDir%/%%task%.Region input dir%/SAM_*.xlsx</options>
                 <gamsName>SAMXLS</gamsName>
-                <dependsOn>Dossier de la région en entrée</dependsOn>
+                <dependsOn>Region input dir</dependsOn>
                 <tasks>Build proto-SAM,Match to macro SAM</tasks>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Données GTAP</title>
+                <title>GTAP data</title>
+                <style>title:Données GTAP</style>
                 <options>%datDir%/gtap*.gdx</options>
                 <gamsName>gtapDataFile</gamsName>
                 <tasks>Build proto-SAM,Match to macro SAM</tasks>
          </control>
          <control>
                    <type>checkBox</type>
-                   <title>Écrire la nouvelle MCS dans le fichier passerelle</title>
+                   <title>Write new SAM to bridge file</title>
+                <style>title:Écrire la nouvelle MCS dans le fichier passerelle</style>
                    <value>false</value>
                    <gamsName>writeSAM</gamsName>
                    <tasks>Match to macro SAM</tasks>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Fichier passerelle à écrire</title>
-                <options>%regDir%/%%task%.Dossier de la région en entrée%/BaseBridge_*.xlsx</options>
+                <title>Choose the Bridge file to write</title>
+                <style>title:Fichier passerelle à écrire</style>
+                <options>%regDir%/%%task%.Region input dir%/BaseBridge_*.xlsx</options>
                 <gamsName>bridgeFileToWrite</gamsName>
-                <dependsOnAll>Écrire la nouvelle MCS dans le fichier passerelle:true/Dossier de la région en entrée</dependsOnAll>
+                <dependsOnAll>Write new SAM to bridge file:true/Region input dir</dependsOnAll>
                 <tasks>Match to macro SAM</tasks>
                 <tooltip>Sélectionne le fichier xlsx dans lequel écrire la MCS.</tooltip>
          </control>
@@ -313,14 +336,16 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Filtre</title>
+                <title>Filter</title>
+                <style>title:Filtre</style>
                 <value>true</value>
                 <gamsName>filter</gamsName>
                 <tasks>Match to macro SAM</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Bornes utilisateur</title>
+                <title>User bounds</title>
+                <style>title:Bornes utilisateur</style>
                 <value>true</value>
                 <gamsName>Bounds</gamsName>
                 <tasks>Match to macro SAM</tasks>
@@ -333,7 +358,8 @@
          </control>
          <control>
                    <type>singleList</type>
-                   <title>Contrôle macroéconomique</title>
+                   <title>Macro control</title>
+                <style>title:Contrôle macroéconomique</style>
                    <value>Macro SAM</value>
                    <options>Macro SAM,Macro totals</options>
                    <gamsName>MacroControl</gamsName>
@@ -341,22 +367,25 @@
          </control>
          <control>
                    <type>checkBox</type>
-                   <title>Utiliser MFMOD pour les totaux macroéconomiques</title>
+                   <title>Use MFMOD for macro totals</title>
+                <style>title:Utiliser MFMOD pour les totaux macroéconomiques</style>
                    <value>false</value>
                    <gamsName>useMFMod</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <dependsOn>Contrôle macroéconomique:Macro totals</dependsOn>
+                   <dependsOn>Macro control:Macro totals</dependsOn>
          </control>
          <control>
                    <type>checkBox</type>
-                   <title>Cibles des sommes des colonnes et des lignes</title>
+                   <title>Column/row sum targets</title>
+                <style>title:Cibles des sommes des colonnes et des lignes</style>
                    <value>false</value>
                    <gamsName>sumTargets</gamsName>
                    <tasks>Match to macro SAM</tasks>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Poids des coefficients</title>
+                   <title>Weights for coefficients</title>
+                <style>title:Poids des coefficients</style>
                    <value>0.5</value>
                    <range>0,1,0.01</range>
                    <gamsName>wgtCoeff</gamsName>
@@ -364,7 +393,8 @@
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Facteur d’échelle de la MCS</title>
+                   <title>Scaling factor for SAM</title>
+                <style>title:Facteur d’échelle de la MCS</style>
                    <value>1</value>
                    <range>1,10000,10</range>
                    <options>int</options>
@@ -373,7 +403,8 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Seuil des petites cellules de la MCS 1.E</title>
+                   <title>Cutoff value for small SAM cells 1.E</title>
+                <style>title:Seuil des petites cellules de la MCS 1.E</style>
                    <value>-10</value>
                    <range>-10,0,1</range>
                    <options>int</options>
@@ -388,16 +419,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. de la matrice de production</title>
+                   <title>Lower bound for make matrix entries</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundMakeMatrix</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for make matrix entries</style>
+                   <style>Bounds for make matrix entries,title:Borne inf. de la matrice de production</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. de la matrice de production</title>
+                   <title>Upper bound for make matrix entries</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundMakeMatrix</gamsName>
@@ -406,16 +437,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. de la demande de facteurs</title>
+                   <title>Lower bound for factor demand</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundFacDemand</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for factor demand</style>
+                   <style>Bounds for factor demand,title:Borne inf. de la demande de facteurs</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. de la demande de facteurs</title>
+                   <title>Upper bound for factor demand</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundFacDemand</gamsName>
@@ -424,16 +455,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. de la demande intermédiaire</title>
+                   <title>Lower bound for intermediate demand</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundIntDemand</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for intermediate demand</style>
+                   <style>Bounds for intermediate demand,title:Borne inf. de la demande intermédiaire</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. de la demande intermédiaire</title>
+                   <title>Upper bound for intermediate demand</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundIntDemand</gamsName>
@@ -442,16 +473,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. des impôts indirects des entreprises</title>
+                   <title>Lower bound for indirect firm taxes</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundIndFirmTaxes</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for indirect taxes</style>
+                   <style>Bounds for indirect taxes,title:Borne inf. des impôts indirects des entreprises</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. des impôts indirects des entreprises</title>
+                   <title>Upper bound for indirect firm taxes</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundIndFirmTaxes</gamsName>
@@ -466,16 +497,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. de la demande finale</title>
+                   <title>Lower bound for final demand</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundFinDemand</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for final demand</style>
+                   <style>Bounds for final demand,title:Borne inf. de la demande finale</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. de la demande finale</title>
+                   <title>Upper bound for final demand</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundFinDemand</gamsName>
@@ -484,16 +515,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. des échanges</title>
+                   <title>Lower bound for trade</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundTrade</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for trade</style>
+                   <style>Bounds for trade,title:Borne inf. des échanges</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. des échanges</title>
+                   <title>Upper bound for trade</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundTrade</gamsName>
@@ -502,16 +533,16 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne inf. des taxes indirectes sur les produits</title>
+                   <title>Lower bound for indirect product taxes</title>
                    <value>0</value>
                    <range>0,1,0.01</range>
                    <gamsName>LowBoundIndProdTaxes</gamsName>
                    <tasks>Match to macro SAM</tasks>
-                   <style>Bounds for indirect product taxes</style>
+                   <style>Bounds for indirect product taxes,title:Borne inf. des taxes indirectes sur les produits</style>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Borne sup. des taxes indirectes sur les produits</title>
+                   <title>Upper bound for indirect product taxes</title>
                    <value>100</value>
                    <range>0,100,0.01</range>
                    <gamsName>UppBoundIndProdTaxes</gamsName>
@@ -527,32 +558,36 @@
          <control>
                 <type>dirSel</type>
                 <options>%regDir%/*.</options>
-                <title>Dossier de la région</title>
+                <title>Region dir</title>
+                <style>title:Dossier de la région</style>
                 <gamsName>RegGtapName</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
                 <tooltip>Répertoire du projet ; les trois premiers caractères définissent le nom des régions GTAP</tooltip>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>MCS en entrée (xlsx)</title>
-                <options>%regDir%/%%task%.Dossier de la région%/BaseBridge_*.xlsx</options>
+                <title>SAM input (xlsx)</title>
+                <style>title:MCS en entrée (xlsx)</style>
+                <options>%regDir%/%%task%.Region dir%/BaseBridge_*.xlsx</options>
                 <gamsName>bridgeFile</gamsName>
-                <dependsOn>Dossier de la région</dependsOn>
+                <dependsOn>Region dir</dependsOn>
                 <tasks>Baseline</tasks>
                 <tooltip>Sélectionne le fichier xlsx contenant la MCS, les ensembles et les données macroéconomiques.</tooltip>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Fichier de référence BaU (gdx)</title>
-                <options>%resDir%/%%task%.Dossier de la région%/*BaU*.gdx</options>
+                <title>BAU file (gdx)</title>
+                <style>title:Fichier de référence BaU (gdx)</style>
+                <options>%resDir%/%%task%.Region dir%/*BaU*.gdx</options>
                 <gamsName>bauFile</gamsName>
-                <dependsOn>Dossier de la région</dependsOn>
+                <dependsOn>Region dir</dependsOn>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation</tasks>
                 <tooltip>Sélectionne les fichiers GDX contenant les résultats du scénario de référence.</tooltip>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Utiliser les résultats comme référence</title>
+                <title>Use results as baseline</title>
+                <style>title:Utiliser les résultats comme référence</style>
                 <value>false</value>
                 <gamsName>usedAsBaU</gamsName>
                 <tasks>Simulation</tasks>
@@ -561,7 +596,8 @@
          </control>
          <control>
                 <type>singleList</type>
-                <title>Dernière année</title>
+                <title>Last year</title>
+                <style>title:Dernière année</style>
                 <options>2011*2100</options>
                 <value>2100</value>
                 <gamsName>lastYear</gamsName>
@@ -570,7 +606,8 @@
          </control>
          <control>
                 <type>singleList</type>
-                <title>Dernière année de simulation</title>
+                <title>Last year of simulation</title>
+                <style>title:Dernière année de simulation</style>
                 <options>2011*2100</options>
                 <value>2050</value>
                 <gamsName>lastSimYear</gamsName>
@@ -579,7 +616,8 @@
          </control>
          <control>
                 <type>singleList</type>
-                <title>Exécutions stochastiques</title>
+                <title>Stochastic runs</title>
+                <style>title:Exécutions stochastiques</style>
                 <options>2*100</options>
                 <value>10</value>
                 <gamsName>nDraws</gamsName>
@@ -588,7 +626,8 @@
          </control>
          <control>
                 <type>singleList</type>
-                <title>Tirages stochastiques à résumer</title>
+                <title>Stochastic draws to summarize</title>
+                <style>title:Tirages stochastiques à résumer</style>
                 <options>1*1000</options>
                 <value>100</value>
                 <gamsName>nStochDraws</gamsName>
@@ -597,7 +636,8 @@
          </control>
          <control>
                 <type>singleList</type>
-                <title>Processus parallèles max.</title>
+                <title>Max parallel processes</title>
+                <style>title:Processus parallèles max.</style>
                 <options>1*32</options>
                 <value>4</value>
                 <gamsName>parallelThreads</gamsName>
@@ -612,23 +652,24 @@
          </control>
          <control>
                 <type>text</type>
-                <title>Nom de la simulation</title>
+                <title>Simulation name</title>
                 <gamsName>SimName</gamsName>
-                <style>width:75</style>
+                <style>width:75,title:Nom de la simulation</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Remplace le comportement par défaut, qui utilise le nom du fichier de choc pour nommer le fichier de résultats.</tooltip>
          </control>
          <control>
                 <type>text</type>
-                <title>Suffixe</title>
+                <title>Postfix</title>
                 <gamsName>SimNamePostFix</gamsName>
-                <style>width:75,sameLine:true</style>
+                <style>width:75,sameLine:true,title:Suffixe</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Ajoute un texte supplémentaire au nom du fichier de choc</tooltip>
          </control>
          <control>
               <type>singlelist</type>
-              <title>Type de fichier de choc</title>
+              <title>Shock file type</title>
+                <style>title:Type de fichier de choc</style>
               <value>GAMS</value>
               <options>GAMS,EXCEL</options>
               <gamsName>ShockFileType</gamsName>
@@ -637,66 +678,68 @@
 
          <control>
                 <type>fileSel</type>
-                <title>Fichier de choc (inc)</title>
-                <options>%regDir%/%%task%.Dossier de la région%/sim/*.inc</options>
+                <title>Shock File (inc)</title>
+                <style>title:Fichier de choc (inc)</style>
+                <options>%regDir%/%%task%.Region dir%/sim/*.inc</options>
                 <gamsName>shk_file</gamsName>
-                <dependsOnAll>Dossier de la région/Type de fichier de choc:GAMS</dependsOnAll>
+                <dependsOnAll>Region dir/Shock file type:GAMS</dependsOnAll>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Fichier de choc (xlsx)</title>
-                <options>%resDir%/%%task%.Dossier de la région%/%%task%.Dossier de la région%_*.xlsx</options>
+                <title>Shock File (xslx)</title>
+                <style>title:Fichier de choc (xlsx)</style>
+                <options>%resDir%/%%task%.Region dir%/%%task%.Region dir%_*.xlsx</options>
                 <gamsName>shk_file_xslx</gamsName>
-                <dependsOnAll>Dossier de la région/Type de fichier de choc:EXCEL</dependsOnAll>
+                <dependsOnAll>Region dir/Shock file type:EXCEL</dependsOnAll>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
          </control>
 
          <control>
                 <type>text</type>
-                <title>Moteur de scénario 1</title>
+                <title>Scen driver 1</title>
                 <gamsName>$</gamsName>
-                <style>width:150</style>
+                <style>width:150,title:Moteur de scénario 1</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
          </control>
          <control>
                 <type>text</type>
-                <title>Moteur de scénario 2</title>
+                <title>Scen driver 2</title>
                 <gamsName>$</gamsName>
-                <style>width:150</style>
+                <style>width:150,title:Moteur de scénario 2</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
          </control>
          <control>
                 <type>text</type>
-                <title>Moteur de scénario 3</title>
+                <title>Scen driver 3</title>
                 <gamsName>$</gamsName>
-                <style>width:150</style>
+                <style>width:150,title:Moteur de scénario 3</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
          </control>
          <control>
                 <type>text</type>
-                <title>Moteur de scénario 4</title>
+                <title>Scen driver 4</title>
                 <gamsName>$</gamsName>
-                <style>width:150</style>
+                <style>width:150,title:Moteur de scénario 4</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
          </control>
          <control>
                 <type>text</type>
-                <title>Moteur de scénario 5</title>
+                <title>Scen driver 5</title>
                 <gamsName>$</gamsName>
-                <style>width:150</style>
+                <style>width:150,title:Moteur de scénario 5</style>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
          </control>
          <control>
                 <type>text</type>
-                <title>Moteur de scénario 6</title>
+                <title>Scen driver 6</title>
                 <gamsName>$</gamsName>
-                <style>width:150</style>
+                <style>width:150,title:Moteur de scénario 6</style>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip>Permet de définir un texte transmis à GAMS, par exemple $setglobal myChange 0.5</tooltip>
@@ -710,7 +753,8 @@
 
          <control>
                 <type>Checkbox</type>
-                <title>Dommages du changement climatique</title>
+                <title>Climate change damagages</title>
+                <style>title:Dommages du changement climatique</style>
                 <value>false</value>
                 <gamsName>CCDamages</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -718,7 +762,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Lien avec INVEST</title>
+                <title>Invest link</title>
+                <style>title:Lien avec INVEST</style>
                 <value>false</value>
                 <gamsName>InvestLink</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -727,7 +772,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Dommages de la pollution de l’air</title>
+                <title>Air Pollution damages</title>
+                <style>title:Dommages de la pollution de l’air</style>
                 <value>false</value>
                 <gamsName>ifAirPollDmg</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -735,7 +781,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Responsabilité budgétaire</title>
+                <title>Fiscal Responsibility</title>
+                <style>title:Responsabilité budgétaire</style>
                 <value>false</value>
                 <gamsName>FiscalResp</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -743,41 +790,44 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Cible dette sur PIB (%), plafond</title>
+                   <title>Debt/GDP Target (%), up</title>
+                <style>title:Plafond dette sur PIB (%)</style>
                    <value>100</value>
                    <range>0,150,10</range>
                    <options>int</options>
                    <gamsName>DebtGDPTgtUp</gamsName>
-                   <dependsOn>Responsabilité budgétaire:true</dependsOn>
+                   <dependsOn>Fiscal Responsibility:true</dependsOn>
                    <tasks>Baseline,Simulation</tasks>
                    <tooltip>Cible du ratio dette/PIB maximal pour la responsabilité budgétaire. Pour 25 %, saisir 25. Mettre zéro pour utiliser les données du fichier passerelle.</tooltip>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Cible dette sur PIB (%), plancher</title>
+                   <title>Debt/GDP Target (%), low</title>
+                <style>title:Plancher dette sur PIB (%)</style>
                    <value>0</value>
                    <range>0,150,10</range>
                    <options>int</options>
                    <gamsName>DebtGDPTgtLo</gamsName>
-                   <dependsOn>Responsabilité budgétaire:true</dependsOn>
+                   <dependsOn>Fiscal Responsibility:true</dependsOn>
                    <tasks>Baseline,Simulation</tasks>
                    <tooltip>Cible du ratio dette/PIB minimal pour la responsabilité budgétaire. Pour 25 %, saisir 25. Mettre zéro pour désactiver</tooltip>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Variation des dépenses rapportée à celle des impôts (%)</title>
+                   <title>Expenditure delta relative to tax delta (%)</title>
                    <value>100</value>
                    <range>0,150,10</range>
                    <options>int</options>
                    <gamsName>relExpInc</gamsName>
-                   <dependsOn>Responsabilité budgétaire:true</dependsOn>
-                   <style>title:Expenditure delta\nrelative to tax delta (%)</style>
+                   <dependsOn>Fiscal Responsibility:true</dependsOn>
+                   <style>title:Variation des dépenses\nrapportée à celle des impôts (%)</style>
                    <tasks>Baseline,Simulation</tasks>
                    <tooltip>Baisse des dépenses par rapport à la hausse des recettes fiscales. Pour 25 %, saisir 25. Valeur par défaut : 100 %</tooltip>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Chocs de court terme</title>
+                <title>Short run shocks</title>
+                <style>title:Chocs de court terme</style>
                 <value>false</value>
                 <gamsName>shortRunShock</gamsName>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -791,34 +841,37 @@
          </control>
          <control>
                 <type>text</type>
-                <title>Scénario de (composition du) PIB</title>
+                <title>GDP (composition) scenario</title>
                 <value>bas</value>
                 <gamsName>GDPCompScen</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <style>width:80</style>
+                <style>width:80,title:Scénario de (composition du) PIB</style>
                 <tooltip>Nom du scénario de PIB tel qu'enregistré dans le fichier passerelle</tooltip>
          </control>
          <control>
                 <type>singleList</type>
-                <title>Consommation publique</title>
+                <title>Government consumption</title>
+                <style>title:Consommation publique</style>
                 <value>no change real</value>
                 <options>no change real,nominal,real</options>
                 <gamsName>GDPCompGovCons</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOn>Responsabilité budgétaire:false</dependsOn>
+                <dependsOn>Fiscal Responsibility:false</dependsOn>
          </control>
          <control>
                 <type>singleList</type>
-                <title>Investissement public</title>
+                <title>Government investment</title>
+                <style>title:Investissement public</style>
                 <value>no change real</value>
                 <options>no change real,nominal,real</options>
                 <gamsName>GDPCompGovInv</gamsName>
                 <tasks>Baseline</tasks>
-                   <dependsOn>Responsabilité budgétaire:false</dependsOn>
+                   <dependsOn>Fiscal Responsibility:false</dependsOn>
          </control>
          <control>
                 <type>singleList</type>
-                <title>Exportations nettes</title>
+                <title>Net exports</title>
+                <style>title:Exportations nettes</style>
                 <value>closure rule</value>
                 <options>closure rule,nominal</options>
                 <gamsName>GDPCompNetExports</gamsName>
@@ -826,7 +879,8 @@
          </control>
          <control>
                 <type>singleList</type>
-                <title>Épargne étrangère</title>
+                <title>Foreign savings</title>
+                <style>title:Épargne étrangère</style>
                 <value>closure rule</value>
                 <options>closure rule,nominal</options>
                 <gamsName>GDPCompSavf</gamsName>
@@ -834,7 +888,8 @@
          </control>
          <control>
                 <type>checkbox</type>
-                <title>Parts sectorielles agrégées dans la VA</title>
+                <title>Aggregate sector shares on VA</title>
+                <style>title:Parts sectorielles agrégées dans la VA</style>
                 <value>false</value>
                 <gamsName>sectorShareTargets</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -853,7 +908,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Contrôle de croissance équilibrée</title>
+                <title>Balanced growth check</title>
+                <style>title:Contrôle de croissance équilibrée</style>
                 <value>false</value>
                 <gamsName>BGCheck</gamsName>
                 <tasks>Baseline</tasks>
@@ -862,7 +918,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Contrôle de l’année de base</title>
+                <title>Benchmark check</title>
+                <style>title:Contrôle de l’année de base</style>
                 <value>false</value>
                 <gamsName>benchmarkCheck</gamsName>
                 <tasks>Baseline</tasks>
@@ -871,7 +928,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Ignorer le calcul des émissions GTAP</title>
+                <title>Skip GTAP emission calculations</title>
+                <style>title:Ignorer le calcul des émissions GTAP</style>
                 <value>false</value>
                 <gamsName>skipGTAPEmis</gamsName>
                 <tasks>Baseline</tasks>
@@ -887,7 +945,8 @@
 
          <control>
                 <type>Checkbox</type>
-                <title>Anticipations prospectives</title>
+                <title>Forward looking</title>
+                <style>title:Anticipations prospectives</style>
                 <value>false</value>
                 <gamsName>ForwardLooking</gamsName>
                 <tasks>Baseline</tasks>
@@ -896,27 +955,29 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Années futures</title>
+                <title>Future years</title>
+                <style>title:Années futures</style>
                 <value>4</value>
                 <range>1,10,1</range>
                 <gamsName>futureYears</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOn>Anticipations prospectives:true</dependsOn>
+                <dependsOn>Forward looking:true</dependsOn>
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Baisse du poids</title>
+                <title>Weight decrease</title>
                 <value>0.1</value>
                 <range>0.01,0.5,0.01</range>
                 <gamsName>expWeight</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOn>Anticipations prospectives:true</dependsOn>
-                <style>sameline:true</style>
+                <dependsOn>Forward looking:true</dependsOn>
+                <style>sameline:true,title:Baisse du poids</style>
                 <tooltip>Baisse annuelle du poids des années futures dans la formation des anticipations</tooltip>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Générations de travail</title>
+                <title>Labor vintages</title>
+                <style>title:Générations de travail</style>
                 <value>false</value>
                 <gamsName>labVintages</gamsName>
                 <tasks>Baseline</tasks>
@@ -925,7 +986,8 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Rigidité salariale</title>
+                <title>Sticky wage</title>
+                <style>title:Rigidité salariale</style>
                 <value>0</value>
                 <range>0,0.99,0.01</range>
                 <gamsName>stickyWage</gamsName>
@@ -935,7 +997,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Générations de capital</title>
+                <title>Vintages</title>
+                <style>title:Générations de capital</style>
                 <value>false</value>
                 <gamsName>vintages</gamsName>
                 <tasks>Baseline</tasks>
@@ -944,27 +1007,30 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Mettre à jour les paramètres de parts</title>
+                <title>Update share parameters</title>
+                <style>title:Mettre à jour les paramètres de parts</style>
                 <value>true</value>
                 <gamsName>updateOldVintage</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOn>Générations de capital:true</dependsOn>
+                <dependsOn>Vintages:true</dependsOn>
                 <userLevls>developer</userLevls>
                 <tooltip>Les paramètres de parts de l'ancienne génération en t reflètent une moyenne pondérée des parts de coûts des anciennes et nouvelles générations en t-1</tooltip>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Progrès technique endogène</title>
+                <title>Endogenous technical progress</title>
+                <style>title:Progrès technique endogène</style>
                 <value>false</value>
                 <gamsName>endoTech</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOn>Générations de capital:true</dependsOn>
+                <dependsOn>Vintages:true</dependsOn>
          </control>
          <control>
                 <type>singlelist</type>
-                <title>Compte courant</title>
+                <title>Current Account</title>
+                <style>title:Compte courant</style>
                 <value>Fixed as nominal GDP Share</value>
-                <options>Fixed as nominal GDP share"Foreign saving fixed relative to nominal GDP"
+                <options>Fixed as nominal GDP share"Épargne étrangère fixée en part du PIB nominal"
                          Endogenous with exchange rate and GDP price index fixed"Both GDP price index and exchange rate are fixed"
                          Endogenous driven by expected return to capital and debt to GDP"as in GTEM"
                          Endogenous driven by expected return"Global bank approach from GTAP Standard model"
@@ -972,11 +1038,12 @@
                 <gamsName>CapAccClosure</gamsName>
                 <!--     Endogenous as in USAGE"Equilibrium capital growth determines private investment supply of investible funds determined by an inverse logistic function"-->
                 <tasks>Baseline</tasks>
-                <dependsOn>Épargne étrangère:closure rule</dependsOn>
+                <dependsOn>Foreign savings:closure rule</dependsOn>
          </control>
          <control>
                 <type>SingleList</type>
-                <title>Transferts du reste du monde</title>
+                <title>Transfers from ROW</title>
+                <style>title:Transferts du reste du monde</style>
                 <value>Driven by population growth</value>
                 <options>Driven by population growth
                          Driven by GDP growth
@@ -987,23 +1054,25 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Investissements propres aux secteurs</title>
+                <title>Sector specific investments</title>
+                <style>title:Investissements propres aux secteurs</style>
                 <value>false</value>
                 <gamsName>sectSpecInv</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOn>Générations de capital:true:visible:false</dependsOn>
+                <dependsOn>Vintages:true:visible:false</dependsOn>
                 <userLevls>developer</userLevls>
                 <tooltip>La composition de la demande d'investissement est propre à chaque secteur, de sorte que la composition de la demande
                 de l'ensemble de l'économie évolue avec la composition sectorielle</tooltip>
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Part du capital ancien dans la demande d’investissement</title>
+                <title>Share of old capital in investment demand</title>
+                <style>title:Part du capital ancien dans la demande d’investissement</style>
                 <value>0.025</value>
                 <range>0.01,0.20,0.005</range>
                 <gamsName>oldCapInvShare</gamsName>
                 <tasks>Baseline</tasks>
-                <dependsOnAll>Générations de capital:true:visible:0.025/Investissements propres aux secteurs:true:visible:0.025</dependsOnAll>
+                <dependsOnAll>Vintages:true:visible:0.025/Sector specific investments:true:visible:0.025</dependsOnAll>
                 <tooltip>![CDATA[Outre le capital neuf, une part du capital ancien sert de pondération pour définir la
                 composition moyenne de la demande d'investissement]]</tooltip>
                 <userLevls>developer,adminstrator</userLevls>
@@ -1011,7 +1080,8 @@
 
          <control>
                 <type>Checkbox</type>
-                <title>Paramètres CDE fonction du revenu</title>
+                <title>Income dependent CDE parameters</title>
+                <style>title:Paramètres CDE fonction du revenu</style>
                 <value>false</value>
                 <gamsName>IncomeDepCDE</gamsName>
                 <tasks>Baseline</tasks>
@@ -1022,7 +1092,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Parts du revenu du capital fonction de l’épargne</title>
+                <title>Capital income shares depend on saving</title>
+                <style>title:Parts du revenu du capital fonction de l’épargne</style>
                 <value>false</value>
                 <gamsName>chicFacCap</gamsName>
                 <tasks>Baseline</tasks>
@@ -1039,7 +1110,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Productivité du travail différenciée</title>
+                <title>Differentiated labor productivity</title>
+                <style>title:Productivité du travail différenciée</style>
                 <value>false</value>
                 <gamsName>DiffLabProd</gamsName>
                 <tasks>Baseline</tasks>
@@ -1048,7 +1120,8 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Productivité de la terre liée au travail</title>
+                <title>Land productivity follows labor</title>
+                <style>title:Productivité de la terre liée au travail</style>
                 <value>0</value>
                 <range>0,2,0.01</range>
                 <gamsName>LandProdAsLabor</gamsName>
@@ -1057,7 +1130,8 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Productivité des ressources naturelles liée au travail</title>
+                <title>Natural ressource productivity follows labor</title>
+                <style>title:Productivité des ressources naturelles liée au travail</style>
                 <value>0</value>
                 <range>0,2,0.01</range>
                 <gamsName>NatresProdAsLabor</gamsName>
@@ -1066,7 +1140,8 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Productivité du capital liée au travail</title>
+                <title>Capital productivity follows labor</title>
+                <style>title:Productivité du capital liée au travail</style>
                 <value>0</value>
                 <range>0,2,0.01</range>
                 <gamsName>capProdAsLabor</gamsName>
@@ -1077,19 +1152,21 @@
          <control>
                    <type>Tab</type>
                    <title>Options des dommages</title>
-                   <dependsOn>Dommages du changement climatique:true</dependsOn>
+                   <dependsOn>Climate change damagages:true</dependsOn>
          </control>
 
          <control>
                    <type>Spinner</type>
-                   <title>Écart de température année de base (Roson et Sartori)</title>
+                   <title>Temperature delta base year for Roson and Sartori</title>
+                <style>title:Écart de température année de base (Roson et Sartori)</style>
                    <value>0.5</value>
                    <range>0,2,0.1</range>
                    <gamsName>tempIncreaseBaseYear</gamsName>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Écart de température dernière année (Roson et Sartori)</title>
+                   <title>Temperature delta last simulation year for Roson and Sartori</title>
+                <style>title:Écart de température dernière année (Roson et Sartori)</style>
                    <value>2.0</value>
                    <range>0,4,0.1</range>
                    <gamsName>tempIncreaseSimYear</gamsName>
@@ -1097,94 +1174,105 @@
 
    <control>
                 <type>Checkbox</type>
-                <title>Roson et Sartori – productivité du travail</title>
+                <title>Roson and Sartori for labor productivity</title>
+                <style>title:Roson et Sartori – productivité du travail</style>
                 <value>true</value>
                 <gamsName>useRosonSartoriLabProd</gamsName>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Roson et Sartori – stock de terres</title>
+                <title>Roson and Sartori for land stock</title>
+                <style>title:Roson et Sartori – stock de terres</style>
                 <value>true</value>
                 <gamsName>useRosonSartoriLandStock</gamsName>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Roson et Sartori – demande d’énergie</title>
+                <title>Roson and Sartori for energy demand</title>
+                <style>title:Roson et Sartori – demande d’énergie</style>
                 <value>true</value>
                 <gamsName>useRosonSartoriEnergyDemand</gamsName>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Roson et Sartori – tourisme</title>
+                <title>Roson and Sartori for tourism</title>
+                <style>title:Roson et Sartori – tourisme</style>
                 <value>true</value>
                 <gamsName>useRosonSartoriTourism</gamsName>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Roson et Sartori – rendements des cultures</title>
+                <title>Roson and Sartori for crop yields</title>
+                <style>title:Roson et Sartori – rendements des cultures</style>
                 <value>true</value>
                 <gamsName>useRosonSartoriCropYields</gamsName>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Roson et Sartori – santé</title>
+                <title>Roson and Sartori for health</title>
+                <style>title:Roson et Sartori – santé</style>
                 <value>true</value>
                 <gamsName>useRosonSartoriHealth</gamsName>
-                <dependsOn>Dommages du changement climatique:true</dependsOn>
+                <dependsOn>Climate change damagages:true</dependsOn>
          </control>
 
 
          <control>
                    <type>Tab</type>
                    <title>Choc CCDR</title>
-                   <dependsOn>Fichier de choc (inc):ccdr</dependsOn>
+                   <dependsOn>Shock File (inc):ccdr</dependsOn>
          </control>
          <control>
                    <type>Separator</type>
                    <title>Conception du scénario</title>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOn>Fichier de choc (inc):ccdr</dependsOn>
+                   <dependsOn>Shock File (inc):ccdr</dependsOn>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Atténuation des GES</title>
+                <title>GHG Mitigation</title>
+                <style>title:Atténuation des GES</style>
                 <value>false</value>
                 <gamsName>GHGMitigation</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOn>Fichier de choc (inc):ccdr</dependsOn>
+                <dependsOn>Shock File (inc):ccdr</dependsOn>
                 <tooltip><![CDATA[Ajoute des options de taxation du carbone]]></tooltip>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Fixer le mix électrique</title>
+                <title>Fix power mix</title>
+                <style>title:Fixer le mix électrique</style>
                 <value>false</value>
                 <gamsName>fixPowerMix</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOn>Fichier de choc (inc):ccdr</dependsOn>
+                <dependsOn>Shock File (inc):ccdr</dependsOn>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Dommages climatiques IEC</title>
+                <title>CC Damages from IEC</title>
+                <style>title:Dommages climatiques IEC</style>
                 <value>false</value>
                 <gamsName>CCDamagesIEC</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOn>Fichier de choc (inc):ccdr</dependsOn>
+                <dependsOn>Shock File (inc):ccdr</dependsOn>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Projections énergétiques</title>
+                <title>Energy projections</title>
+                <style>title:Projections énergétiques</style>
                 <value>false</value>
                 <gamsName>CCEnergy</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOn>Fichier de choc (inc):ccdr</dependsOn>
+                <dependsOn>Shock File (inc):ccdr</dependsOn>
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Fichier de choc supplémentaire (inc)</title>
+                <title>Additional shock File (inc)</title>
+                <style>title:Fichier de choc supplémentaire (inc)</style>
                 <value>empty</value>
-                <options>%regDir%/%%task%.Dossier de la région%/sim/*.inc</options>
+                <options>%regDir%/%%task%.Region dir%/sim/*.inc</options>
                 <gamsName>add_shk_file</gamsName>
-                <dependsOnAll>Dossier de la région/Type de fichier de choc:GAMS/Fichier de choc (inc):ccdr</dependsOnAll>
+                <dependsOnAll>Region dir/Shock file type:GAMS/Shock File (inc):ccdr</dependsOnAll>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <tooltip><![CDATA[Fichier de choc à exécuter en plus de CCDR.inc]]></tooltip>
          </control>
@@ -1193,174 +1281,186 @@
                    <type>Separator</type>
                    <title>Mix électrique</title>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Fixer le mix électrique:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/Fix power mix:true</dependsOnAll>
          </control>
          <control>
                 <type>text</type>
-                <title>Scénario de mix électrique</title>
+                <title>Power mix scenario</title>
                 <value>bas</value>
                 <gamsName>PowerScen</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Fixer le mix électrique:true</dependsOnAll>
-                <style>width:80</style>
+                <dependsOnAll>Shock File (inc):ccdr/Fix power mix:true</dependsOnAll>
+                <style>width:80,title:Scénario de mix électrique</style>
          </control>
          <control>
                 <type>checkBox</type>
-                <title>Fixer le prix de l’électricité</title>
+                <title>Fix electricity price</title>
                 <value>false</value>
                 <gamsName>fixElecPrice</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Fixer le mix électrique:true</dependsOnAll>
-                <style>width:100</style>
+                <dependsOnAll>Shock File (inc):ccdr/Fix power mix:true</dependsOnAll>
+                <style>width:100,title:Fixer le prix de l’électricité</style>
          </control>
          <control>
                    <type>Separator</type>
                    <title>Énergie</title>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
          </control>
          <control>
                 <type>text</type>
-                <title>Scénario énergétique</title>
+                <title>Energy scenario</title>
                 <value>BAU</value>
                 <gamsName>EnergyScen</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
-                <style>width:80</style>
+                <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
+                <style>width:80,title:Scénario énergétique</style>
          </control>
          <control>
                 <type>singleList</type>
-                <title>Année de début des projections</title>
+                <title>Projection start year</title>
+                <style>title:Année de début des projections</style>
                 <options>2011*2100</options>
                 <value>2018</value>
                 <gamsName>enerProjStartYear</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Projections de la demande totale</title>
+                <title>Total demand projections</title>
+                <style>title:Projections de la demande totale</style>
                 <value>true</value>
                 <gamsName>EnergyDemandProjections</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Projections par activité</title>
+                <title>Activity specific projections</title>
+                <style>title:Projections par activité</style>
                 <value>true</value>
                 <gamsName>EnergyActProjections</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Projections d’efficacité énergétique</title>
+                <title>Energy efficiency projections</title>
+                <style>title:Projections d’efficacité énergétique</style>
                 <value>true</value>
                 <gamsName>EnergyEffProjections</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Projections des prix mondiaux</title>
+                <title>World market price projections</title>
+                <style>title:Projections des prix mondiaux</style>
                 <value>false</value>
                 <gamsName>WorldMarketPriceProjections</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Projections énergétiques:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/Energy projections:true</dependsOnAll>
          </control>
 
          <control>
                    <type>Separator</type>
                    <title>Atténuation des émissions de GES</title>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
          </control>
          <control>
                 <type>text</type>
-                <title>Scénario d’atténuation des GES</title>
+                <title>GHG mitigation scenario</title>
                 <value>BAU</value>
                 <gamsName>GHGMitigationScenario</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
-                <style>width:80</style>
+                <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
+                <style>width:80,title:Scénario d’atténuation des GES</style>
          </control>
          <control>
                    <type>singleList</type>
-                   <title>Instrument de politique</title>
-                   <gamsName>Policy_instrument</gamsName>
+                   <title>Policy instrument</title>
+                <style>title:Instrument de politique</style>
                    <value>Carbon tax</value>
                    <options>Carbon tax,Ceiling to benchmark,Ceiling to baseline,Absolute ceiling</options>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Inclure les variations du stock de carbone</title>
+                <title>Include carbon stock changes</title>
+                <style>title:Inclure les variations du stock de carbone</style>
                 <value>false</value>
                 <gamsName>considerCarbon</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
                 <userLevels>administrator,developer,debugger</userLevels>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Courbes MACC</title>
+                <title>MACCs</title>
+                <style>title:Courbes MACC</style>
                 <value>false</value>
                 <gamsName>MACCS</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
                 <tooltip><![CDATA[Utilise un mécanisme qui réduit les facteurs d'émission des procédés selon les points des<br/>
                 courbes de coût marginal de réduction (MACC) saisies dans le fichier passerelle et le niveau actuel de la taxe carbone.]]></tooltip>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Recyclage – impôts directs</title>
+                   <title>Direct tax recyling</title>
+                <style>title:Recyclage – impôts directs</style>
                    <value>0.1</value>
                    <range>0,1,0.01</range>
                    <gamsName>dirTaxRecl</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
                    <tooltip><![CDATA[Part des recettes de la taxe carbone recyclée pour réduire les impôts directs.]]></tooltip>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Recyclage – taxes sur les facteurs</title>
+                   <title>Factor tax recyling</title>
+                <style>title:Recyclage – taxes sur les facteurs</style>
                    <value>0.1</value>
                    <range>0,1,0.01</range>
                    <gamsName>factTaxRecl</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
                    <tooltip><![CDATA[Part des recettes de la taxe carbone recyclée pour réduire les taxes sur les facteurs.]]></tooltip>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Recyclage – taxes sur les ventes</title>
+                   <title>Sales tax recyling</title>
+                <style>title:Recyclage – taxes sur les ventes</style>
                    <value>0.1</value>
                    <range>0,1,0.01</range>
                    <gamsName>salesTaxRecl</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
                    <tooltip><![CDATA[Part des recettes de la taxe carbone recyclée pour réduire les taxes sur les ventes.]]></tooltip>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Recyclage – tous les impôts</title>
+                   <title>All tax recyling</title>
+                <style>title:Recyclage – tous les impôts</style>
                    <value>0.1</value>
                    <range>0,1,0.01</range>
                    <gamsName>allTaxRecl</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
                    <tooltip><![CDATA[Part des recettes de la taxe carbone recyclée pour réduire l'ensemble des impôts et taxes.]]></tooltip>
          </control>
          <control>
                    <type>Spinner</type>
-                   <title>Recyclage – transferts</title>
+                   <title>Transfers recyling</title>
+                <style>title:Recyclage – transferts</style>
                    <value>0.1</value>
                    <range>0,1,0.01</range>
                    <gamsName>transfersRecl</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Atténuation des GES:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/GHG Mitigation:true</dependsOnAll>
                    <tooltip><![CDATA[Part des recettes de la taxe carbone recyclée sous forme de transferts aux institutions nationales.]]></tooltip>
          </control>
 
@@ -1368,50 +1468,53 @@
                    <type>Separator</type>
                    <title>Dommages IEC</title>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Dommages climatiques IEC:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/CC Damages from IEC:true</dependsOnAll>
          </control>
          <control>
                    <type>singleList</type>
-                   <title>Scénario IEC</title>
+                   <title>IEC scenario</title>
+                <style>title:Scénario IEC</style>
                    <value>CG</value>
                    <options>CG,CR,CRM,SR</options>
                    <gamsName>IECScen</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Dommages climatiques IEC:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/CC Damages from IEC:true</dependsOnAll>
          </control>
          <control>
                    <type>singleList</type>
-                   <title>Climat IEC</title>
+                   <title>IEC climate</title>
+                <style>title:Climat IEC</style>
                    <value>Wet/Warm mean</value>
                    <options>Wet/Warm mean,Hot/Dry mean,Dry/Hot mean,SSP1-1.9 mean,SSP3-7.0 mean</options>
                    <gamsName>IECClim</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Dommages climatiques IEC:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/CC Damages from IEC:true</dependsOnAll>
          </control>
          <control>
                    <type>singleList</type>
-                   <title>Type de climat IEC</title>
+                   <title>IEC climate type</title>
+                <style>title:Type de climat IEC</style>
                    <value>Wet/Warm</value>
                    <options>Wet/Warm,Hot/Dry,Ensemble Mean</options>
                    <gamsName>IECClimType</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Dommages climatiques IEC:true</dependsOnAll>
+                   <dependsOnAll>Shock File (inc):ccdr/CC Damages from IEC:true</dependsOnAll>
          </control>
          <control>
                    <type>multiList</type>
-                   <title>Canaux de dommages</title>
+                   <title>Damage channels</title>
                    <options>health,lab,livestock,crops,erosion,urban_flood,hydro,roadBbridge,inland_flood,wash</options>
                    <range>-4</range>
                    <gamsName>IECChnls</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
-                   <dependsOnAll>Fichier de choc (inc):ccdr/Dommages climatiques IEC:true</dependsOnAll>
-                   <style>longTexts=true</style>
+                   <dependsOnAll>Shock File (inc):ccdr/CC Damages from IEC:true</dependsOnAll>
+                   <style>longTexts=true,title:Canaux de dommages</style>
          </control>
 
          <control>
                    <type>Tab</type>
                    <title>Lien INVEST</title>
-                   <dependsOn>Lien avec INVEST:true</dependsOn>
+                   <dependsOn>Invest link:true</dependsOn>
                    <userLevels>administrator,developer,debugger</userLevels>
          </control>
                    <control>
@@ -1423,17 +1526,17 @@
                              <gamsName>investModules</gamsName>
                              <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
                              <userLevels>administrator,developer,debugger</userLevels>
-                             <style>output:globals</style>
+                             <style>output:globals,title:Modules</style>
                    </control>
                    <control>
-                             <title>Rétroactions</title>
+                             <title>Feedback links</title>
                              <type>multiList</type>
                              <options>Crop production,Crop pollination,Erosion</options>
                              <range>-3</range>
                              <gamsName>investFeedbacks</gamsName>
                              <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
                              <userLevels>administrator,developer,debugger</userLevels>
-                             <style>output:globals</style>
+                             <style>output:globals,title:Rétroactions</style>
                    </control>
 
          <control>
@@ -1451,7 +1554,8 @@
 
          <control>
                   <Type>spinner</Type>
-                  <Title>Nombre d’expériences</Title>
+                  <Title>Number of experiments</Title>
+                <style>title:Nombre d’expériences</style>
                   <Value>10</Value>
                   <range>10,1000,10</range>
                   <options>int</options>
@@ -1461,7 +1565,8 @@
          </control>
          <control>
                   <Type>spinner</Type>
-                  <Title>Numéro de départ</Title>
+                  <Title>Start number</Title>
+                <style>title:Numéro de départ</style>
                   <Value>1</Value>
                   <range>1,100000,1</range>
                   <options>int</options>
@@ -1472,7 +1577,8 @@
          </control>
          <control>
                   <Type>singleList</Type>
-                  <Title>Appariement</Title>
+                  <Title>Pairing</Title>
+                <style>title:Appariement</style>
                   <Value>Random</Value>
                   <options>Random,Restricted</options>
                   <gamsName>pairing</gamsName>
@@ -1482,17 +1588,18 @@
          </control>
          <control>
                   <Type>spinner</Type>
-                  <Title>Processus GAMS parallèles max.</Title>
+                  <Title>Maximum parallel GAMS threads</Title>
                   <Value>5</Value>
                   <range>1,20,1</range>
                   <options>int</options>
                   <gamsName>parallelThreads</gamsName>
                   <tasks>Sensitivity analysis</tasks>
-                  <style>title:Maximum parallel\nGAMS threads</style>
+                  <style>title:Processus GAMS\nparallèles max.</style>
          </control>
          <control>
                 <type>checkBox</type>
-                <title>Générer uniquement les tirages</title>
+                <title>Only generate draws</title>
+                <style>title:Générer uniquement les tirages</style>
                 <value>false</value>
                 <gamsName>onlyGenerateDraws</gamsName>
                 <tasks>Sensitivity analysis</tasks>
@@ -1509,14 +1616,14 @@
                <type>text</type>
                <title>Name_1</title>
                <value>p_sigmaM</value>
-               <style>width:150,title:Symbol,titlePos:onTop</style>
+               <style>width:150,title:Symbole,titlePos:onTop</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
                <type>text</type>
                <title>set1_1</title>
                <value>i</value>
-               <style>sameLine:true,width:80,title:1. set,titlePos:onTop,output:globals</style>
+               <style>sameLine:true,width:80,title:1er ensemble,titlePos:onTop,output:globals</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1531,7 +1638,7 @@
                <type>text</type>
                <title>set1_2</title>
                <value></value>
-               <style>sameLine:true,width:80,title:2. Set,titlePos:onTop,output:globals</style>
+               <style>sameLine:true,width:80,title:2e ensemble,titlePos:onTop,output:globals</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1545,7 +1652,7 @@
          <control>
                <type>text</type>
                <title>set1_3</title>
-               <style>sameLine:true,width:80,title:3. Set,titlePos:onTop,output:globals</style>
+               <style>sameLine:true,width:80,title:3e ensemble,titlePos:onTop,output:globals</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1567,7 +1674,7 @@
                <value>mult</value>
                <options>Mult,Add,Set</options>
                <title>applMode_1</title>
-               <style>sameLine:true,title:Distribution,titlePos:onTop,Title:Apply</style>
+               <style>sameLine:true,title:Distribution,titlePos:onTop,Title:Application</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1575,7 +1682,7 @@
                <value>0.5</value>
                <range>-10.0,10.0,0.05</range>
                <title>lo_1</title>
-               <style>sameLine:true,title:Lo,titlePos:onTop,width:50</style>
+               <style>sameLine:true,title:Min,titlePos:onTop,width:50</style>
                <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1583,7 +1690,7 @@
                <value>1.5</value>
                <range>-10.0,10.0,0.05</range>
                <title>up_1</title>
-               <style>sameLine:true,title:Up,titlePos:onTop,width:50</style>
+               <style>sameLine:true,title:Max,titlePos:onTop,width:50</style>
                <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1599,14 +1706,14 @@
                <value>0.1</value>
                <range>-1.0,1.0,0.05</range>
                <title>stdDev_1</title>
-               <style>sameLine:true,title:Std.Dev,titlePos:onTop,width:50</style>
+               <style>sameLine:true,title:Écart-type,titlePos:onTop,width:50</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
 
          <control>
                <type>text</type>
                <title>Name_2</title>
-               <style>width:150,title:Symbol,title:none,noBorder:true</style>
+               <style>width:150,title:Symbole,title:none,noBorder:true</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1699,7 +1806,7 @@
          <control>
                <type>text</type>
                <title>Name_3</title>
-               <style>width:150,title:Symbol,title:none,noBorder:true</style>
+               <style>width:150,title:Symbole,title:none,noBorder:true</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1791,7 +1898,7 @@
          <control>
                <type>text</type>
                <title>Name_4</title>
-               <style>width:150,title:Symbol,title:none,noBorder:true</style>
+               <style>width:150,title:Symbole,title:none,noBorder:true</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
          <control>
@@ -1883,7 +1990,7 @@
          <control>
                <type>text</type>
                <title>Name_5</title>
-               <style>width:150,title:Symbol,title:none,noBorder:true</style>
+               <style>width:150,title:Symbole,title:none,noBorder:true</style>
                <style>title:none,noBorder:true</style>
                 <tasks>Sensitivity analysis</tasks>
          </control>
@@ -1981,7 +2088,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Sorties pour l’outil de restitution</title>
+                <title>Output for reporting back-end</title>
+                <style>title:Sorties pour l’outil de restitution</style>
                 <value>true</value>
                 <gamsName>outputGUI</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -1990,10 +2098,11 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Sorties réduites pour l’outil de restitution</title>
+                <title>Reduced output for back-end</title>
+                <style>title:Sorties réduites pour l’outil de restitution</style>
                 <value>false</value>
                 <gamsName>reducedOutput</gamsName>
-                <dependsOn>Sorties pour l’outil de restitution:true</dependsOn>
+                <dependsOn>Output for reporting back-end:true</dependsOn>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
                 <userLevels>administrator,developer,debugger</userLevels>
                 <tooltip><![CDATA[Retire certains détails (comme les facteurs de déplacement de la productivité ou les agrégats de demande) des sorties, pour économiser l'espace disque<br/>
@@ -2001,18 +2110,20 @@
          </control>
          <control>
                 <type>Spinner</type>
-                <title>Fréquence des sorties pour l’outil de restitution</title>
+                <title>Report frequency for back-end</title>
+                <style>title:Fréquence des sorties pour l’outil de restitution</style>
                 <value>1</value>
                 <range>1,50,1</range>
                 <options>int</options>
                 <gamsName>repFreq</gamsName>
-                <dependsOn>Sorties pour l’outil de restitution:true</dependsOn>
+                <dependsOn>Output for reporting back-end:true</dependsOn>
                 <userLevels>administrator,developer,debugger</userLevels>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Générer la MCS</title>
+                <title>Generate SAM</title>
+                <style>title:Générer la MCS</style>
                 <value>false</value>
                 <gamsName>outputSAM</gamsName>
                 <tasks>Baseline,Simulation</tasks>
@@ -2021,7 +2132,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Écrire tous les symboles</title>
+                <title>Output all symbols</title>
+                <style>title:Écrire tous les symboles</style>
                 <value>false</value>
                 <gamsName>outputGDX</gamsName>
                 <tasks>Simulation</tasks>
@@ -2029,7 +2141,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Sorties Excel de type frEnd</title>
+                <title>Output for EXCEL I/O similar to frEnd</title>
+                <style>title:Sorties Excel de type frEnd</style>
                 <value>false</value>
                 <gamsName>outputfrEnd</gamsName>
                 <tasks>Simulation,Baseline</tasks>
@@ -2037,7 +2150,8 @@
          </control>
          <control>
                 <type>Checkbox</type>
-                <title>Fichier de sortie supplémentaire</title>
+                <title>Additional output file</title>
+                <style>title:Fichier de sortie supplémentaire</style>
                 <value>false</value>
                 <gamsName>userOutput</gamsName>
                 <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -2046,11 +2160,12 @@
          </control>
          <control>
                 <type>fileSel</type>
-                <title>Fichier de sortie supplémentaire (inc)</title>
+                <title>Additional output file (inc)</title>
+                <style>title:Fichier de sortie supplémentaire (inc)</style>
                 <value>empty</value>
-                <options>%regDir%/%%task%.Dossier de la région%/sim/output*.inc</options>
+                <options>%regDir%/%%task%.Region dir%/sim/output*.inc</options>
                 <gamsName>add_output_file</gamsName>
-                <dependsOnAll>Fichier de sortie supplémentaire:true</dependsOnAll>
+                <dependsOnAll>Additional output file:true</dependsOnAll>
                 <tasks>Simulation,Sensitivity analysis,Stochastic simulation,Baseline</tasks>
                 <userLevels>administrator,developer,debugger</userLevels>
          </control>
@@ -2069,7 +2184,8 @@
 
          <control>
                    <type>singlelist</type>
-                   <title>Code GAMS dans le listing</title>
+                   <title>Print gams code to listing</title>
+                <style>title:Code GAMS dans le listing</style>
                    <value>offListing</value>
                    <options>onListing,offListing</options>
                    <gamsName>$</gamsName>
@@ -2078,7 +2194,8 @@
 
          <control>
                    <type>singlelist</type>
-                   <title>Liste des symboles</title>
+                   <title>Symbol list</title>
+                <style>title:Liste des symboles</style>
                    <value>offSymList</value>
                    <options>onSymList,offSymList</options>
                    <gamsName>$</gamsName>
@@ -2088,7 +2205,8 @@
 
          <control>
                    <type>singlelist</type>
-                   <title>Références croisées des symboles</title>
+                   <title>Symbol cross references</title>
+                <style>title:Références croisées des symboles</style>
                    <value>offSymxRef</value>
                    <options>onSymxRef,offSymxRef</options>
                    <gamsName>$</gamsName>
@@ -2097,7 +2215,8 @@
          </control>
          <control>
                    <type>singlelist</type>
-                   <title>Profilage</title>
+                   <title>Profile</title>
+                <style>title:Profilage</style>
                    <value>0</value>
                    <options>0,1,2,3,4,5,6,7,8,9,10</options>
                    <gamsName>option profile</gamsName>
@@ -2107,11 +2226,11 @@
          </control>
          <control>
                    <type>singlelist</type>
-                   <title>Seuil de profilage</title>
+                   <title>ProfileTol</title>
                    <value>0.1</value>
                    <options>0.01,0.5,0.1,1,2,3,4,5</options>
                    <gamsName>option profileTol</gamsName>
-                   <style>sameline:true</style>
+                   <style>sameline:true,title:Seuil de profilage</style>
                    <userLevls>developer</userLevls>
                    <tooltip><![CDATA[Temps de calcul minimal, en secondes, à partir duquel le temps d'une instruction est reporté.]]></tooltip>
          </control>
@@ -2123,7 +2242,8 @@
          </control>
          <control>
                    <type>singleList</type>
-                   <title>Point de départ</title>
+                   <title>Start point</title>
+                <style>title:Point de départ</style>
                    <value>Baseline</value>
                    <options>Baseline,Last year's result</options>
                    <gamsName>startPoint</gamsName>
@@ -2133,7 +2253,8 @@
          </control>
          <control>
                    <type>checkbox</type>
-                   <title>Initialisation par défaut</title>
+                   <title>Default initialization</title>
+                <style>title:Initialisation par défaut</style>
                    <value>false</value>
                    <gamsName>iniAddVars</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -2144,7 +2265,8 @@
          </control>
          <control>
                    <type>checkbox</type>
-                   <title>Initialiser les demandes de facteurs</title>
+                   <title>Initialize factor demands</title>
+                <style>title:Initialiser les demandes de facteurs</style>
                    <value>false</value>
                    <gamsName>iniXfac</gamsName>
                    <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation</tasks>
@@ -2160,9 +2282,10 @@
          </control>
          <control>
                    <type>singlelist</type>
-                   <title>Algorithme de résolution</title>
+                   <title>Solve algorithm</title>
+                <style>title:Algorithme de résolution</style>
                    <value>CNS</value>
-                   <options>MCP "Mixed complementary programming",CNS "Square system",DNLP "Non-linear program"</options>
+                   <options>MCP "Programmation en complémentarité mixte",CNS "Système carré",DNLP "Programme non linéaire"</options>
                    <gamsName>solveType</gamsName>
                    <tooltip><![CDATA[L'option recommandée est CNS. Utilisez MCP lorsque des égalités doivent devenir des inégalités si des variables atteignent leurs bornes.<br/>
                    DNLP fait utiliser à CONOPT4 un algorithme généralement plus lent que CNS, mais moins sensible aux problèmes numériques.<br/>
@@ -2172,17 +2295,19 @@
          </control>
          <control>
                    <type>singlelist</type>
-                   <title>Solveur MCP</title>
+                   <title>MCP Solver</title>
+                <style>title:Solveur MCP</style>
                    <value>Path</value>
                    <options>PATH,NLPEC</options>
                    <gamsName>MCPSolver</gamsName>
-                   <dependsOn>Algorithme de résolution:MCP</dependsOn>
+                   <dependsOn>Solve algorithm:MCP</dependsOn>
                    <tasks>Simulation,Baseline,Stochastic simulation,Sensitivity analysis</tasks>
                    <tooltip>NLPEC utilise CONOPT4 après avoir construit une version MCP du modèle</tooltip>
          </control>
          <control>
                    <type>singlelist</type>
-                   <title>Solveur QCP</title>
+                   <title>QCP Solver</title>
+                <style>title:Solveur QCP</style>
                    <value>CONOPT4</value>
                    <options>CONOPT4,CPLEX</options>
                    <gamsName>QCPSolver</gamsName>
@@ -2191,19 +2316,21 @@
          </control>
          <control>
                    <type>checkBox</type>
-                   <title>Version appariée</title>
+                   <title>Paired</title>
+                <style>title:Version appariée</style>
                    <value>false</value>
                    <gamsName>paired</gamsName>
                    <tooltip><![CDATA[Utilise une version du modèle où équations et variables sont appariées.<br/>
                    Utiliser la version appariée avec des changements de règles de bouclage dans le fichier de choc nécessite des redirections (instructions model supplémentaires)<br/>
                    La version appariée aide à trouver les erreurs lorsqu'un choc aboutit soudain à un modèle où le nombre de variables et d'équations
                    n'est plus égal.]]></tooltip>
-                   <dependsOn>Algorithme de résolution:MCP</dependsOn>
+                   <dependsOn>Solve algorithm:MCP</dependsOn>
                    <userLevls>developer,debugger,runner:hide</userLevls>
          </control>
          <control>
                    <type>checkBox</type>
-                   <title>Mise à l’échelle du modèle</title>
+                   <title>Scale model</title>
+                <style>title:Mise à l’échelle du modèle</style>
                    <value>true</value>
                    <gamsName>scaleModel</gamsName>
                    <userLevls>developer</userLevls>
@@ -2213,7 +2340,8 @@
          </control>
          <control>
                    <type>checkBox</type>
-                   <title>Mise à l’échelle automatique de la MCS</title>
+                   <title>Automated scaling of SAM</title>
+                <style>title:Mise à l’échelle automatique de la MCS</style>
                    <value>true</value>
                    <gamsName>scaleSAM</gamsName>
                    <tasks>Simulation,Baseline,Stochastic simulation,Sensitivity analysis</tasks>
@@ -2223,7 +2351,8 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Base de mise à l’échelle 1E+</title>
+                   <title>Base for auto-scale 1E+</title>
+                <style>title:Base de mise à l’échelle 1E+</style>
                    <value>5</value>
                    <range>3,8,1</range>
                    <options>int</options>
@@ -2233,17 +2362,19 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Fichier d’options</title>
+                   <title>Optfile</title>
+                <style>title:Fichier d’options</style>
                    <value>2</value>
                    <range>0,4,1</range>
                    <options>int</options>
                    <gamsName>optfile</gamsName>
-                   <dependsOn>Algorithme de résolution:MCP</dependsOn>
+                   <dependsOn>Solve algorithm:MCP</dependsOn>
                    <tasks>Simulation,Baseline,Stochastic simulation,Sensitivity analysis</tasks>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Itérations max. (iterlim)</title>
+                   <title>Iterlim</title>
+                <style>title:Itérations max. (iterlim)</style>
                    <value>200</value>
                    <range>0,100000,1</range>
                    <options>int</options>
@@ -2252,7 +2383,8 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Temps max. (reslim)</title>
+                   <title>Reslim</title>
+                <style>title:Temps max. (reslim)</style>
                    <value>30</value>
                    <range>0,180,1</range>
                    <options>int</options>
@@ -2261,18 +2393,20 @@
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Temps max. 1re résolution CNS</title>
+                   <title>Reslim first solve CNS</title>
+                <style>title:Temps max. 1re résolution CNS</style>
                    <value>5</value>
                    <range>0,180,1</range>
                    <options>int</options>
                    <gamsName>reslimFirstSolve</gamsName>
-                   <dependsOn>Algorithme de résolution:CNS</dependsOn>
+                   <dependsOn>Solve algorithm:CNS</dependsOn>
                    <tasks>Simulation,Baseline,Stochastic simulation,Sensitivity analysis</tasks>
                    <tooltip>Nombre maximal de secondes autorisé pour la première résolution par le solveur en mode CNS.</tooltip>
          </control>
          <control>
                    <type>spinner</type>
-                   <title>Nombre max. de résolutions répétées</title>
+                   <title>Maximum of repeated solves</title>
+                <style>title:Nombre max. de résolutions répétées</style>
                    <value>6</value>
                    <range>1,15,1</range>
                    <options>int</options>
@@ -2291,16 +2425,18 @@
 
          <control>
                    <type>singlelist</type>
-                   <title>Impression de la solution (solprint)</title>
+                   <title>Solprint</title>
+                <style>title:Impression de la solution (solprint)</style>
                    <value>On</value>
-                   <options>On "Full equations and variable listing",Off "Only summary",Silent "No output at all"</options>
+                   <options>On "Listing complet des équations et variables",Off "Résumé uniquement",Silent "Aucune sortie"</options>
                    <gamsName>option solprint</gamsName>
                    <userLevels>administrator,developer,debugger</userLevels>
          </control>
 
          <control>
                    <type>spinner</type>
-                   <title>Lignes listées (limrow)</title>
+                   <title>Limrow</title>
+                <style>title:Lignes listées (limrow)</style>
                    <value>0</value>
                    <range>0,100000,1</range>
                    <options>int</options>
@@ -2311,7 +2447,8 @@
 
          <control>
                    <type>spinner</type>
-                   <title>Colonnes listées (limcol)</title>
+                   <title>Limcol</title>
+                <style>title:Colonnes listées (limcol)</style>
                    <value>0</value>
                    <range>0,100000,1</range>
                    <options>int</options>
@@ -2322,6 +2459,7 @@
 
          <task>
                   <name>Baseline</name>
+                  <tooltip>Scénario de référence</tooltip>
                   <gamsFile>run</gamsFile>
                   <incFile>fromGuiToRun</incFile>
 
@@ -2340,6 +2478,7 @@
          </task>
          <task>
                   <name>Simulation</name>
+                  <tooltip>Simulation</tooltip>
                   <gamsFile>run</gamsFile>
                   <gdxSymbol> </gdxSymbol>
                   <incFile>fromGuiToRun</incFile>
@@ -2358,6 +2497,7 @@
          </task>
          <task>
                   <name>Stochastic simulation</name>
+                  <tooltip>Simulation stochastique</tooltip>
                   <gamsFile>run_stoch</gamsFile>
                   <gdxSymbol> </gdxSymbol>
                   <incFile>fromGuiToRun</incFile>
@@ -2378,6 +2518,7 @@
          </task>
          <task>
                   <name>Sensitivity analysis</name>
+                  <tooltip>Analyse de sensibilité</tooltip>
                   <gamsFile>run_sens</gamsFile>
                   <gdxSymbol> </gdxSymbol>
                   <incFile>fromGuiToRun</incFile>
@@ -2398,17 +2539,20 @@
          </task>
          <task>
                   <name>Load GTAP data</name>
+                  <tooltip>Charger les données GTAP</tooltip>
                   <gamsFile>loadGTAP</gamsFile>
                   <incFile>loadGtap_inc</incFile>
          </task>
          <task>
                   <name>Prepare GTAP SAM</name>
+                  <tooltip>Préparer la MCS GTAP</tooltip>
                   <gamsFile>gtapSAMV6</gamsFile>
                   <gdxSymbol> </gdxSymbol>
                   <incFile>fromGuiToRun</incFile>
          </task>
          <task>
                   <name>Match to macro SAM</name>
+                  <tooltip>Ajuster à la MCS macroéconomique</tooltip>
                   <gamsFile>samEst</gamsFile>
                   <incFile>fromGuiToRun</incFile>
                   <userLevls>developer</userLevls>
@@ -2424,11 +2568,13 @@
 
          <workstep>
             <name>Build data base</name>
+                  <tooltip>Construire la base de données</tooltip>
             <tasks>Load GTAP data,Prepare GTAP SAM,Match to macro SAM</tasks>
             <userLevls>developer,runner</userLevls>
          </workstep>
          <workstep>
             <name>Simulation</name>
+                  <tooltip>Simulation</tooltip>
             <tasks>Baseline,Simulation,Sensitivity analysis,Stochastic simulation,Sensitivity analysis</tasks>
          </workstep>
 
