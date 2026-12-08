@@ -1,11 +1,11 @@
-# This CITATION.cff file describes how to cite MANAGE-WB and its
-# accompanying model documentation.
-# Visit https://bit.ly/cffinit to generate or validate your own.
+# Ce fichier CITATION.cff indique comment citer MANAGE-WB et la
+# documentation du modèle qui l'accompagne.
+# Voir https://bit.ly/cffinit pour générer ou valider votre propre fichier.
 cff-version: 1.2.0
 title: MANAGE-WB
 message: >-
-  If you use this software, please cite it using the
-  metadata from this file.
+  Si vous utilisez ce logiciel, merci de le citer à l'aide
+  des métadonnées de ce fichier.
 type: software
 authors:
   - given-names: Lulit Mitik
@@ -25,8 +25,8 @@ authors:
     email: rgalindev@worldbank.org
     affiliation: World Bank
 repository-code: 'https://github.com/worldbank/MANAGE-WB'
-# version: ''          # fill in the release tag/version you want cited
-# date-released: ''    # fill in the release date, e.g. '2026-06-22'
+# version: ''          # indiquez l'étiquette/la version publiée à citer
+# date-released: ''    # indiquez la date de publication, p. ex. '2026-06-22'
 license: MIT
 preferred-citation:
   type: report

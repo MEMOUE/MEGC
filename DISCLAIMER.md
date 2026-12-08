@@ -1,3 +1,3 @@
-# Disclaimer of Results
+# Avertissement concernant les résultats
 
-The World Bank Group (WBG) provides this software as a modeling tool for research and policy analysis purposes. Inappropriate use, miscalibration, or modification of MANAGE-WB may lead to implausible or otherwise faulty results. The WBG has no involvement in, and bears no responsibility for, any study, analysis, or publication produced using this software. Any errors in results, interpretation, or conclusions remain solely with the authors of such work.
+Le Groupe de la Banque mondiale (GBM) fournit ce logiciel en tant qu'outil de modélisation à des fins de recherche et d'analyse des politiques. Une utilisation inappropriée, un mauvais calibrage ou une modification de MANAGE-WB peuvent conduire à des résultats invraisemblables ou erronés. Le GBM n'est associé à aucune étude, analyse ou publication réalisée à l'aide de ce logiciel et n'en assume aucune responsabilité. Toute erreur dans les résultats, leur interprétation ou les conclusions qui en sont tirées relève de la seule responsabilité des auteurs de ces travaux.

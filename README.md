@@ -1,250 +1,254 @@
 # MANAGE-WB
 
-## Overview
+> *Traduction française de la documentation d'origine. Les libellés de l'interface graphique (en **gras**) sont laissés en anglais, tels qu'ils apparaissent à l'écran.*
 
-MANAGE-WB is a recursive dynamic Computable General Equilibrium (CGE) model implemented in GAMS, developed by the World Bank for economy-wide policy analysis across a wide range of country contexts.
+## Présentation
 
-Given a country-specific Social Accounting Matrix (SAM) — built from the GTAP database and optionally refined with national accounts or other macro data sources — MANAGE-WB simulates how external and policy shocks such as trade policy changes, carbon taxes, public investment programs, or climate damages propagate through production, trade, labor markets, and household income over a multi-year horizon, producing year-by-year macroeconomic and sectoral projections relative to a baseline scenario.
+MANAGE-WB est un modèle d'équilibre général calculable (EGC, ou CGE en anglais) dynamique récursif, implémenté en GAMS et développé par la Banque mondiale pour l'analyse des politiques économiques à l'échelle de l'ensemble de l'économie, dans une grande variété de contextes nationaux.
 
-The model is operated through a graphical user interface that guides users through database preparation, baseline calibration, and scenario simulation, with an extensible shock-file architecture that lets new policy scenarios be defined without modifying the core model code.
+À partir d'une matrice de comptabilité sociale (MCS, ou SAM en anglais) propre à un pays, construite à partir de la base de données GTAP et éventuellement affinée avec les comptes nationaux ou d'autres sources de données macroéconomiques, MANAGE-WB simule la manière dont les chocs externes et les chocs de politique, tels que les changements de politique commerciale, les taxes carbone, les programmes d'investissement public ou les dommages climatiques, se propagent à travers la production, les échanges, les marchés du travail et le revenu des ménages sur un horizon pluriannuel. Il produit des projections macroéconomiques et sectorielles année par année, par rapport à un scénario de référence.
+
+Le modèle est piloté par une interface graphique qui guide l'utilisateur dans la préparation de la base de données, le calibrage du scénario de référence et la simulation de scénarios. Son architecture extensible de fichiers de chocs permet de définir de nouveaux scénarios de politique sans modifier le code central du modèle.
 
 ## Documentation
 
-Full documentation is available at [https://www.worldbank.org/en/programs/economicpolicy-macro-modeling/cge](https://www.worldbank.org/en/programs/economicpolicy-macro-modeling/cge).
+La documentation complète est disponible à l'adresse [https://www.worldbank.org/en/programs/economicpolicy-macro-modeling/cge](https://www.worldbank.org/en/programs/economicpolicy-macro-modeling/cge) (en anglais).
 
-## Getting Started
+## Prise en main
 
-### Prerequisites
+### Prérequis
 
-- A computer with a Windows-based operating system
-- A working installation of GAMS, version 39 or higher
+- Un ordinateur fonctionnant sous Windows
+- Une installation fonctionnelle de GAMS, version 39 ou supérieure
 
 ### Installation
 
-- Install [GitHub Desktop](https://desktop.github.com/download/).
-- From [https://github.com/worldbank/MANAGE-WB](https://github.com/worldbank/MANAGE-WB), create a local copy of the repository. One way to do this is as follows:
-  - In GitHub Desktop, select File and then Clone Repository.
-  - Enter the URL `https://github.com/worldbank/MANAGE-WB` and choose a local path (for example, create a new folder).
-  - Select Clone.
-  - Press Fetch origin.
-- Open the folder you created. You should see a subfolder named `MANAGE-WB`.
-- The `MANAGE-WB` folder should contain the following subfolders and files.
+- Installez [GitHub Desktop](https://desktop.github.com/download/).
+- À partir de [https://github.com/worldbank/MANAGE-WB](https://github.com/worldbank/MANAGE-WB), créez une copie locale du dépôt. Voici une façon de procéder :
+  - Dans GitHub Desktop, choisissez File, puis Clone Repository.
+  - Saisissez l'URL `https://github.com/worldbank/MANAGE-WB` et choisissez un chemin local (par exemple, créez un nouveau dossier).
+  - Choisissez Clone.
+  - Appuyez sur Fetch origin.
+- Ouvrez le dossier que vous avez créé. Vous devriez y voir un sous-dossier nommé `MANAGE-WB`.
+- Le dossier `MANAGE-WB` doit contenir les sous-dossiers et fichiers suivants.
 
-![MANAGE-WB repository folder contents](images/01-repo-folder-contents.png)
-*Figure 1: Contents of the cloned MANAGE-WB folder.*
-*Note: The exact layout of the folder shown might depend on your Windows settings.*
+![Contenu du dossier du dépôt MANAGE-WB](images/01-repo-folder-contents.png)
+*Figure 1 : Contenu du dossier MANAGE-WB cloné.*
+*Remarque : la disposition exacte du dossier peut dépendre de vos paramètres Windows.*
 
-### Acronyms used in this manual
+### Sigles utilisés dans ce manuel
 
-- **GUI** – Graphical User Interface
-- **GTAP** – Global Trade Analysis Project (the source database)
-- **SAM** – Social Accounting Matrix
-- **BaU** – Business as Usual (the baseline scenario)
-- **CCDR** – Climate Change and Development Report
-- **AEZ** – Agro-Ecological Zone
-- **GDX** – GAMS Data Exchange (GAMS's native data file format)
-- **CNS** – Constrained Nonlinear System (a GAMS model/solve type)
-- **MCP** – Mixed Complementarity Problem (a GAMS model/solve type)
-- **DNLP** – Nonlinear Program with Discontinuous Derivatives (a GAMS model/solve type)
+- **GUI** : Graphical User Interface (interface graphique utilisateur)
+- **GTAP** : Global Trade Analysis Project (la base de données source)
+- **SAM** : Social Accounting Matrix (matrice de comptabilité sociale, MCS)
+- **BaU** : Business as Usual (le scénario de référence, ou « statu quo »)
+- **CCDR** : Climate Change and Development Report (rapport sur le climat et le développement)
+- **AEZ** : Agro-Ecological Zone (zone agroécologique)
+- **GDX** : GAMS Data Exchange (format natif des fichiers de données GAMS)
+- **CNS** : Constrained Nonlinear System (système non linéaire contraint, un type de modèle/résolution GAMS)
+- **MCP** : Mixed Complementarity Problem (problème de complémentarité mixte, un type de modèle/résolution GAMS)
+- **DNLP** : Nonlinear Program with Discontinuous Derivatives (programme non linéaire à dérivées discontinues, un type de modèle/résolution GAMS)
 
-Throughout this manual, `xxx` denotes the ISO three-letter country code (e.g., GHA for Ghana), and `yyy` denotes the suffix you assign to a GTAP database when loading it (see *Loading GTAP Data*, step 1b) — for example 9, 11c, or 12.
+Dans tout ce manuel, `xxx` désigne le code pays ISO à trois lettres (par exemple GHA pour le Ghana), et `yyy` désigne le suffixe que vous attribuez à une base de données GTAP lors de son chargement (voir *Charger les données GTAP*, étape 1b), par exemple 9, 11c ou 12.
 
-## Usage
+## Utilisation
 
-### Running the Application for the First Time
+### Premier lancement de l'application
 
-- Refer to Section 3, Model Implementation, in *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
-- Run `manage.bat` by double-clicking it. This opens the following window:
+- Reportez-vous à la section 3, Model Implementation, de *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
+- Lancez `manage.bat` en double-cliquant dessus. La fenêtre suivante s'ouvre :
 
-![manage.bat startup window](images/02-manage-bat-window.png)
-*Figure 2: Window that opens when manage.bat is run.*
+![Fenêtre de démarrage de manage.bat](images/02-manage-bat-window.png)
+*Figure 2 : Fenêtre qui s'ouvre au lancement de manage.bat.*
 
-- Selecting OK opens the MANAGE-WB graphical user interface (GUI):
+- Cliquer sur OK ouvre l'interface graphique (GUI) de MANAGE-WB :
 
-![MANAGE-WB main GUI window](images/03-gui-main-window.png)
-*Figure 3: The MANAGE-WB graphical user interface.*
+![Fenêtre principale de l'interface MANAGE-WB](images/03-gui-main-window.png)
+*Figure 3 : L'interface graphique de MANAGE-WB.*
 
-- Refer to the section on the Graphical User Interface in *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
-- The screenshot above shows that there are 2 options under **Manage worksteps**:
-  - Build data base
+- Reportez-vous à la section consacrée à l'interface graphique (Graphical User Interface) dans *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
+- La capture d'écran ci-dessus montre deux options sous **Manage worksteps** (gérer les étapes de travail) :
+  - Build data base (construire la base de données)
   - Simulation
-- Currently, **Build data base** is selected, which has 3 options under **Manage tasks**:
-  - **Load GTAP data**, currently selected in the above screenshot
-  - **Prepare GTAP SAM**
-  - **Match to macro SAM**, not currently visible in the above screenshot
+- **Build data base** est actuellement sélectionné ; il propose trois options sous **Manage tasks** (gérer les tâches) :
+  - **Load GTAP data** (charger les données GTAP), sélectionné dans la capture ci-dessus
+  - **Prepare GTAP SAM** (préparer la MCS GTAP)
+  - **Match to macro SAM** (ajuster à la MCS macroéconomique), non visible dans la capture ci-dessus
 
-### Settings
+### Paramètres
 
-- Select Settings to open the following window:
+- Cliquez sur Settings pour ouvrir la fenêtre suivante :
 
-![Settings window, User Settings tab](images/04-settings-window.png)
-*Figure 4: The Settings window.*
+![Fenêtre Settings, onglet User Settings](images/04-settings-window.png)
+*Figure 4 : La fenêtre Settings (paramètres).*
 
-- Under the **User Settings** tab, you can choose one of five user types:
-  - Exploiter
-  - Runner
-  - Administrator
-  - Developer
-  - Debugger
-- Under the **GAMS** tab, enter the path to `GAMS.exe` if the field is empty.
+- Dans l'onglet **User Settings**, vous pouvez choisir l'un des cinq types d'utilisateur :
+  - Exploiter (exploitation des résultats)
+  - Runner (exécution)
+  - Administrator (administrateur)
+  - Developer (développeur)
+  - Debugger (débogage)
+- Dans l'onglet **GAMS**, saisissez le chemin de `GAMS.exe` si le champ est vide.
 
-![Settings window, GAMS tab](images/05-settings-gams-tab.png)
-*Figure 5: The GAMS tab in Settings.*
+![Fenêtre Settings, onglet GAMS](images/05-settings-gams-tab.png)
+*Figure 5 : L'onglet GAMS dans Settings.*
 
-- Under the **Other options** tab, replace the default text editor (`notepad.exe`) in the Path to Editor field with your preferred editor. In the example below, GAMS Studio is selected.
+- Dans l'onglet **Other options**, remplacez l'éditeur de texte par défaut (`notepad.exe`) du champ Path to Editor par l'éditeur de votre choix. Dans l'exemple ci-dessous, GAMS Studio est sélectionné.
 
-![Settings window, Other options tab](images/06-settings-other-options-tab.png)
-*Figure 6: The Other options tab in Settings, with GAMS Studio selected as the editor.*
+![Fenêtre Settings, onglet Other options](images/06-settings-other-options-tab.png)
+*Figure 6 : L'onglet Other options dans Settings, avec GAMS Studio choisi comme éditeur.*
 
-- These changes, along with any other updates you make in this window, are written to `manage.ini` when you select Save and close the window.
-- You are now ready to load GTAP data and build a country-specific SAM. For more details, refer to *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
+- Ces modifications, ainsi que toutes les autres apportées dans cette fenêtre, sont enregistrées dans `manage.ini` lorsque vous cliquez sur Save et fermez la fenêtre.
+- Vous pouvez maintenant charger les données GTAP et construire une MCS propre au pays. Pour plus de détails, reportez-vous à *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
 
-### Manage worksteps: Build data base
+### Étape de travail « Build data base » (construire la base de données)
 
-#### Load GTAP Data
+#### Charger les données GTAP (Load GTAP data)
 
-- The screenshot below shows that you can load GTAP data, which could be GTAP11, GTAP12, and their other variations like Power.
-- The ZIP files with GTAP Base Data, including AEZ data, can be selected from the stored location and loaded by pressing ![load button](images/07-load-button-icon.png).
-- Fill in the Suffix to GTAP data field, such as 11c or 12. This is the suffix (`yyy`) that will later appear in downstream file names such as `BaseBridge_xxx_GTAP_yyy.xlsx`.
-- By pressing **Start GAMS**, GAMS will create the GTAP database.
+- La capture ci-dessous montre que vous pouvez charger des données GTAP, par exemple GTAP11, GTAP12 et leurs variantes comme Power.
+- Les fichiers ZIP contenant les données de base GTAP (GTAP Base Data), y compris les données AEZ, peuvent être sélectionnés à leur emplacement de stockage puis chargés en appuyant sur ![bouton de chargement](images/07-load-button-icon.png).
+- Renseignez le champ Suffix to GTAP data, par exemple 11c ou 12. C'est le suffixe (`yyy`) qui apparaîtra ensuite dans les noms de fichiers en aval, comme `BaseBridge_xxx_GTAP_yyy.xlsx`.
+- En appuyant sur **Start GAMS**, GAMS crée la base de données GTAP.
 
-![Load GTAP data screen with Start GAMS](images/08-load-gtap-data-start-gams.png)
-*Figure 7: The Load GTAP data screen.*
+![Écran Load GTAP data avec Start GAMS](images/08-load-gtap-data-start-gams.png)
+*Figure 7 : L'écran Load GTAP data.*
 
-- The result will be a GDX file such as `gtapData11c.gdx` or `gtapData12.gdx`.
-- `gtapData9.gdx` is already included in the package.
+- Le résultat est un fichier GDX tel que `gtapData11c.gdx` ou `gtapData12.gdx`.
+- `gtapData9.gdx` est déjà inclus dans le paquet.
 
-#### Prepare GTAP SAM
+#### Préparer la MCS GTAP (Prepare GTAP SAM)
 
-- Now select **Prepare GTAP SAM**. The following screenshot should be seen.
-- Select your database from the dropdown menu under the **GTAP data base input** field — i.e., gtapData12, gtapData11c, or gtapData9.
-- gtapData9 is included in the package, so it is selected as seen.
+- Sélectionnez maintenant **Prepare GTAP SAM**. L'écran suivant doit apparaître.
+- Choisissez votre base de données dans le menu déroulant du champ **GTAP data base input**, c'est-à-dire gtapData12, gtapData11c ou gtapData9.
+- gtapData9 étant inclus dans le paquet, il est sélectionné comme on le voit ci-dessous.
 
-![Prepare GTAP SAM screen with database dropdown](images/09-prepare-gtap-sam-dropdown.png)
-*Figure 8: The Prepare GTAP SAM screen, with gtapData9 selected as the input database.*
+![Écran Prepare GTAP SAM avec le menu déroulant des bases de données](images/09-prepare-gtap-sam-dropdown.png)
+*Figure 8 : L'écran Prepare GTAP SAM, avec gtapData9 choisi comme base de données d'entrée.*
 
-- In the **Region(s)** field, enter the ISO three-letter code for the country of interest, such as GHA for Ghana.
-- You can also review and adjust the other options available in this window.
-- Selecting **Start GAMS** generates the bridge file containing a SAM for the selected country, based on whichever GTAP database you chose above (gtapData9, gtapData11c, or gtapData12).
-- You should then see the following message in the GUI:
+- Dans le champ **Region(s)**, saisissez le code ISO à trois lettres du pays étudié, par exemple GHA pour le Ghana.
+- Vous pouvez aussi examiner et ajuster les autres options disponibles dans cette fenêtre.
+- Cliquer sur **Start GAMS** génère le fichier passerelle (bridge file) contenant une MCS pour le pays choisi, à partir de la base GTAP sélectionnée ci-dessus (gtapData9, gtapData11c ou gtapData12).
+- Le message suivant doit alors s'afficher dans l'interface :
 
-![Normal completion message](images/10-prepare-gtap-sam-completion-message.png)
-*Figure 9: Completion message after Prepare GTAP SAM finishes successfully.*
+![Message de fin normale](images/10-prepare-gtap-sam-completion-message.png)
+*Figure 9 : Message affiché lorsque Prepare GTAP SAM se termine correctement.*
 
-- If this message appears, a folder for the selected country is created in the `…\MANAGE-WB\reg` folder. For example, a GHA folder is created with:
+- Si ce message apparaît, un dossier pour le pays choisi est créé dans le dossier `…\MANAGE-WB\reg`. Par exemple, un dossier GHA est créé avec :
   - `BaseBridge_GHA_GTAP_9.xlsx`
   - `SAM_GHA_GTAP.xlsx`
 
-  both in `…\MANAGE-WB\reg\GHA`. Status: Normal completion.
-- Inside the GHA folder, you should see the following contents:
+  tous deux dans `…\MANAGE-WB\reg\GHA`. Statut : Normal completion (fin normale).
+- Le dossier GHA doit avoir le contenu suivant :
 
-![GHA folder contents](images/11-gha-folder-contents.png)
-*Figure 10: Contents of the country-specific GHA folder.*
+![Contenu du dossier GHA](images/11-gha-folder-contents.png)
+*Figure 10 : Contenu du dossier propre au pays GHA.*
 
-- For the contents of `BaseBridge_xxx_GTAP_yyy.xlsx` and `SAM_xxx_GTAP.xlsx`, refer to *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
+- Pour le contenu de `BaseBridge_xxx_GTAP_yyy.xlsx` et de `SAM_xxx_GTAP.xlsx`, reportez-vous à *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
 
-#### Match to macro SAM
+#### Ajuster à la MCS macroéconomique (Match to macro SAM)
 
-- You can update the SAM by selecting **Match to macro SAM** in the GUI.
-- Make the required changes in `SAM_xxx_GTAP.xlsx` (the file created in the previous step). The options could be:
-  - **Macro SAM** – update the macro SAM to a more recent year, for example.
-  - **SplitShr** – split a sector into multiple sectors, for example. In that case, you will need to update **Sets**.
-  - **Fixes** – fix certain entries in the SAM.
-- Select **Start GAMS** in the GUI. This reads your edits in `SAM_xxx_GTAP.xlsx` and uses them to update and rebalance `BaseBridge_xxx_GTAP_yyy.xlsx`.
+- Vous pouvez mettre à jour la MCS en sélectionnant **Match to macro SAM** dans l'interface.
+- Apportez les modifications nécessaires dans `SAM_xxx_GTAP.xlsx` (le fichier créé à l'étape précédente). Les options possibles sont :
+  - **Macro SAM** : mettre à jour la MCS macroéconomique, par exemple vers une année plus récente.
+  - **SplitShr** : scinder un secteur en plusieurs secteurs, par exemple. Dans ce cas, vous devrez mettre à jour **Sets**.
+  - **Fixes** : fixer certaines cellules de la MCS.
+- Cliquez sur **Start GAMS** dans l'interface. Vos modifications de `SAM_xxx_GTAP.xlsx` sont lues et servent à mettre à jour et rééquilibrer `BaseBridge_xxx_GTAP_yyy.xlsx`.
 
-### Manage worksteps: Simulation
+### Étape de travail « Simulation »
 
-Under the menu **Manage worksteps**, the next option is **Simulation**.
+Dans le menu **Manage worksteps**, l'option suivante est **Simulation**.
 
-![GUI showing the Simulation workstep and Baseline general settings](images/12-simulation-workstep-baseline-general-settings.png)
-*Figure 11: The GUI with the Simulation workstep selected, showing the Manage tasks panel and the General settings tab for Baseline.*
+![Interface montrant l'étape Simulation et les paramètres généraux du Baseline](images/12-simulation-workstep-baseline-general-settings.png)
+*Figure 11 : L'interface avec l'étape Simulation sélectionnée, montrant le panneau Manage tasks et l'onglet General settings du Baseline.*
 
-**Simulation** has 4 options under **Manage tasks**:
+**Simulation** propose quatre options sous **Manage tasks** :
 
-- Baseline
-- Simulation *(not to be confused with the Simulation workstep above — this is a task within it)*
-- Stochastic simulation (only available when User Type is set to Developer under Settings)
-- Sensitivity analysis (only available when User Type is set to Developer under Settings)
+- Baseline (scénario de référence)
+- Simulation *(à ne pas confondre avec l'étape de travail Simulation ci-dessus : il s'agit ici d'une tâche à l'intérieur de cette étape)*
+- Stochastic simulation (simulation stochastique, disponible uniquement lorsque le type d'utilisateur est Developer dans Settings)
+- Sensitivity analysis (analyse de sensibilité, disponible uniquement lorsque le type d'utilisateur est Developer dans Settings)
 
-#### Baseline
+#### Baseline (scénario de référence)
 
-The Baseline screen has the following tabs:
+L'écran Baseline comporte les onglets suivants :
 
-- **Always visible:** General Settings, Baseline, Output, GAMS
-- **Conditionally visible**, depending on choices made under General Settings: Options for damages, CCDR shock, Invest Link
+- **Toujours visibles :** General Settings, Baseline, Output, GAMS
+- **Visibles selon les choix faits dans General Settings :** Options for damages, CCDR shock, Invest Link
 
-The screenshot above (Figure 11) shows the controls for the baseline simulation under the **General Settings** tab:
+La capture ci-dessus (figure 11) montre, dans l'onglet **General Settings**, les commandes de la simulation de référence :
 
-- Country and time
-- Shock
+- Country and time (pays et période)
+- Shock (choc)
 - Options
-- GDP Composition dynamics
+- GDP Composition dynamics (dynamique de la composition du PIB)
 
-Under the **Baseline** tab, you will see the following options for baseline building, as shown in the screenshot below:
+Dans l'onglet **Baseline**, vous trouverez les options suivantes pour construire le scénario de référence, comme le montre la capture ci-dessous :
 
-- Data and checks
-- Model configuration
-- Productivity
+- Data and checks (données et contrôles)
+- Model configuration (configuration du modèle)
+- Productivity (productivité)
 
-![Baseline tab options](images/13-baseline-tab-options.png)
-*Figure 12: The Baseline tab, showing Data and checks, Model configuration, and Productivity options.*
+![Options de l'onglet Baseline](images/13-baseline-tab-options.png)
+*Figure 12 : L'onglet Baseline, avec les options Data and checks, Model configuration et Productivity.*
 
-To activate the **Options for damages** tab, select Climate change damages under Options, under the General Settings tab. You will then see the following:
+Pour activer l'onglet **Options for damages** (options des dommages), cochez Climate change damages sous Options, dans l'onglet General Settings. Vous verrez alors ceci :
 
-![Options for damages tab](images/14-options-for-damages-tab.png)
-*Figure 13: The Options for damages tab.*
+![Onglet Options for damages](images/14-options-for-damages-tab.png)
+*Figure 13 : L'onglet Options for damages.*
 
-To activate the **CCDR shock** tab, select ccdr as a shock file from the Shock File dropdown menu under Shock, under the General Settings tab. You will then see the following. For more information, refer to *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
+Pour activer l'onglet **CCDR shock**, choisissez ccdr comme fichier de choc dans le menu déroulant Shock File, sous Shock, dans l'onglet General Settings. Vous verrez alors ceci. Pour plus d'informations, reportez-vous à *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
 
-![CCDR shock tab](images/15-ccdr-shock-tab.png)
-*Figure 14: The CCDR shock tab.*
+![Onglet CCDR shock](images/15-ccdr-shock-tab.png)
+*Figure 14 : L'onglet CCDR shock.*
 
-To activate the **Invest Link** tab, select Invest Link under Options, under the General Settings tab. You will then see the following. For more information, refer to *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
+Pour activer l'onglet **Invest Link** (lien avec le module d'investissement), cochez Invest Link sous Options, dans l'onglet General Settings. Vous verrez alors ceci. Pour plus d'informations, reportez-vous à *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
 
-![Invest Link tab](images/16-invest-link-tab.png)
-*Figure 15: The Invest Link tab.*
+![Onglet Invest Link](images/16-invest-link-tab.png)
+*Figure 15 : L'onglet Invest Link.*
 
-The **Output** tab has the following information. For more information, refer to *MANAGE-WB Model Documentation*.
+L'onglet **Output** (sorties) contient les informations suivantes. Pour plus d'informations, reportez-vous à *MANAGE-WB Model Documentation*.
 
-![Output tab](images/17-output-tab.png)
-*Figure 16: The Output tab.*
+![Onglet Output](images/17-output-tab.png)
+*Figure 16 : L'onglet Output.*
 
-The **GAMS** tab gives many built-in options related to GAMS, organized into 4 main columns:
+L'onglet **GAMS** propose de nombreuses options intégrées propres à GAMS, réparties en quatre colonnes principales :
 
-- Options for listing
-- Initialization
-- Solver control
-- Options for solve outputs
+- Options for listing (options du listing)
+- Initialization (initialisation)
+- Solver control (contrôle du solveur)
+- Options for solve outputs (options des sorties de résolution)
 
-![GAMS tab options](images/18-gams-tab-options.png)
-*Figure 17: The GAMS tab, showing the four columns of built-in GAMS options.*
+![Options de l'onglet GAMS](images/18-gams-tab-options.png)
+*Figure 17 : L'onglet GAMS, avec les quatre colonnes d'options GAMS intégrées.*
 
-For instance, Solve Algorithm has options including CNS, MCP, and DNLP. For more information, refer to *MANAGE-WB Model Documentation*.
+Par exemple, Solve Algorithm propose notamment les options CNS, MCP et DNLP. Pour plus d'informations, reportez-vous à *MANAGE-WB Model Documentation*.
 
-After making your choices across these tabs, press **Start GAMS**. The result will be produced in `…\MANAGE-WB\res\xxx` as a GDX file — e.g., `…\MANAGE-WB\res\GHA\GHA_BaU.gdx`.
+Une fois vos choix faits dans ces onglets, appuyez sur **Start GAMS**. Le résultat est produit dans `…\MANAGE-WB\res\xxx` sous forme de fichier GDX, par exemple `…\MANAGE-WB\res\GHA\GHA_BaU.gdx`.
 
-#### Simulation (task)
+#### Simulation (tâche)
 
-The baseline results stored in `xxx_BaU.gdx` can now be used for various counterfactual simulations. Choosing **Simulation** under Manage tasks shows the following:
+Les résultats de référence stockés dans `xxx_BaU.gdx` peuvent maintenant servir à diverses simulations contrefactuelles. Choisir **Simulation** sous Manage tasks affiche l'écran suivant :
 
-![Simulation task screen](images/19-simulation-task-screen.png)
-*Figure 18: The Simulation task screen.*
+![Écran de la tâche Simulation](images/19-simulation-task-screen.png)
+*Figure 18 : L'écran de la tâche Simulation.*
 
-- `GHA_BaU.gdx` is selected as the BaU file (gdx).
-- Shock file (inc) defaults to `none.inc`, which is included in the package and found in `…\MANAGE-WB\reg\xxx\sim`, along with several other ready-made shock files in the same location.
-- You can select a different shock file from the dropdown menu, or alter any existing shock file for your own purposes.
-- `none.inc` and `empty.inc` are both provided as starting points for creating your own shock file.
-- The counterfactual simulation results are stored in the `res` folder under the country name as GDX files.
-- For more information about shock files, refer to *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
+- `GHA_BaU.gdx` est sélectionné comme fichier BaU (gdx).
+- Le fichier de choc (Shock file (inc)) est par défaut `none.inc`, inclus dans le paquet et situé dans `…\MANAGE-WB\reg\xxx\sim`, avec plusieurs autres fichiers de choc prêts à l'emploi au même endroit.
+- Vous pouvez choisir un autre fichier de choc dans le menu déroulant, ou modifier un fichier de choc existant selon vos besoins.
+- `none.inc` et `empty.inc` sont tous deux fournis comme points de départ pour créer votre propre fichier de choc.
+- Les résultats des simulations contrefactuelles sont stockés dans le dossier `res`, sous le nom du pays, sous forme de fichiers GDX.
+- Pour plus d'informations sur les fichiers de choc, reportez-vous à *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
 
-#### Exploit results
+#### Exploiter les résultats (Exploit results)
 
-You can see and compare your simulation results by selecting the **Exploit results** button. More information is given in *MANAGE-WB Model Documentation* by Beyene, Britz, Christensen, Dudu, and Galindev (2025).
+Vous pouvez consulter et comparer les résultats de vos simulations en cliquant sur le bouton **Exploit results**. Plus d'informations sont données dans *MANAGE-WB Model Documentation* de Beyene, Britz, Christensen, Dudu et Galindev (2025).
 
 ## Contact
 
-For questions or feedback, please reach out to [manage_wb@worldbank.org](mailto:manage_wb@worldbank.org).
+Pour toute question ou remarque, écrivez à [manage_wb@worldbank.org](mailto:manage_wb@worldbank.org).
 
-## License
+## Licence
 
-This project is licensed under the MIT License together with the [World Bank IGO Rider](https://github.com/worldbank/MANAGE-WB/blob/main/WB-IGO-RIDER.md). The Rider is purely procedural: it reserves all privileges and immunities enjoyed by the World Bank, without adding restrictions to the MIT permissions. Please review both files before using, distributing, or contributing.
+Ce projet est distribué sous la licence MIT, accompagnée de l'avenant [World Bank IGO Rider](https://github.com/worldbank/MANAGE-WB/blob/main/WB-IGO-RIDER.md). Cet avenant est purement procédural : il réserve l'ensemble des privilèges et immunités dont jouit la Banque mondiale, sans ajouter de restrictions aux droits accordés par la licence MIT. Veuillez lire ces deux fichiers avant toute utilisation, distribution ou contribution.
+
+*Les textes juridiques `LICENSE` et `WB-IGO-RIDER.md` sont conservés dans leur version anglaise d'origine, qui seule fait foi.*

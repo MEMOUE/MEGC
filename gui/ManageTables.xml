@@ -2,8 +2,8 @@
 
 <tables  xmlns:xi="http://www.w3.org/2001/XInclude">
 <table>
-   <theme>Summary tables</theme>
-   <name>Overview</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Vue d'ensemble</name>
    <activitySel>tot_REGEX</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>Q</dim5Sel>
@@ -13,22 +13,22 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
    <item>
       <key>gdpMp</key>
-      <itemName>Real GDP at market prices</itemName>
+      <itemName>PIB réel aux prix du marché</itemName>
    </item>
    <item>
    <!-- region,activity,product,year,scen,d5,d6 -->
       <key>gdpMp</key>
-      <itemName>Real GDP, p.a. change</itemName>
+      <itemName>PIB réel, variation annuelle</itemName>
       <eval>((VAL/VAL[*,*,*,--1,*,*])^(1/(VAL[*,tot,years,*,*,V]-VAL[*,tot,years,--1,*,V]))-1)*100</eval>
    </item>
    <item>
       <key>gdpMp</key>
-      <itemName>Real GDP at market prices, per capita</itemName>
+      <itemName>PIB réel aux prix du marché, par habitant</itemName>
       <eval>VAL/VAL[*,tot,pop,*,*,V]*1000</eval>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Real Household consumption, per capita</itemName>
+      <itemName>Consommation réelle des ménages, par habitant</itemName>
       <eval>VAL/VAL[*,tot,pop,*,*,V]*1000</eval>
    </item>
 
@@ -36,173 +36,173 @@
 
    <item>
       <key>yf</key>
-      <itemName>Private consumption, real on real GDP</itemName>
+      <itemName>Consommation privée réelle, part du PIB réel</itemName>
       <eval>VAL/VAL[*,*,gdpMP,*,*,*]*100</eval>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Government consumption, real, share on real GDP</itemName>
+      <itemName>Consommation publique réelle, part du PIB réel</itemName>
       <eval>VAL/VAL[*,*,gdpMP,*,*,*]*100</eval>
    </item>
    <item>
       <key>pinv</key>
-      <itemName>Private investments, real share on real GDP</itemName>
+      <itemName>Investissements privés réels, part du PIB réel</itemName>
       <eval>VAL/VAL[*,*,gdpMP,*,*,*]*100</eval>
    </item>
    <item>
       <key>stb</key>
-      <itemName>Stock Changes, real share on real GDP</itemName>
+      <itemName>Variations de stocks réelles, part du PIB réel</itemName>
       <eval>VAL/VAL[*,*,gdpMP,*,*,*]*100</eval>
    </item>
    <item>
       <key>ginv</key>
-      <itemName>Government investments, real, share on real GDP</itemName>
+      <itemName>Investissements publics réels, part du PIB réel</itemName>
       <eval>VAL/VAL[*,*,gdpMP,*,*,*]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Net exports, real, share on real GDP</itemName>
+      <itemName>Exportations nettes réelles, part du PIB réel</itemName>
       <eval>VAL/VAL[*,*,gdpMP,*,*,*]*100</eval>
    </item>
 
    <!-- sectoral shares -->
    <item>
       <key>bot</key>
-      <itemName>Agriculture, GDP contribution</itemName>
+      <itemName>Agriculture, contribution au PIB</itemName>
       <eval>VAL[*,a-agr,gdp-cont,*,*,Q]/VAL[*,a-sum,gdp-cont,*,*,Q]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Industry, GDP contribution</itemName>
+      <itemName>Industrie, contribution au PIB</itemName>
       <eval>VAL[*,a-man,gdp-cont,*,*,Q]/VAL[*,a-sum,gdp-cont,*,*,Q]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Services, GDP contribution</itemName>
+      <itemName>Services, contribution au PIB</itemName>
       <eval>VAL[*,a-srv,gdp-cont,*,*,Q]/VAL[*,a-sum,gdp-cont,*,*,Q]*100</eval>
    </item>
    <!-- sectoral shares -->
    <item>
       <key>bot</key>
-      <itemName>Agriculture, share on VA</itemName>
+      <itemName>Agriculture, part de la VA</itemName>
       <eval>VAL[*,a-agr,VA-agg,*,*,V]/VAL[*,a-sum,VA-agg,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Industry, share on VA</itemName>
+      <itemName>Industrie, part de la VA</itemName>
       <eval>VAL[*,a-man,VA-agg,*,*,V]/VAL[*,a-sum,VA-agg,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Services, share on VA</itemName>
+      <itemName>Services, part de la VA</itemName>
       <eval>VAL[*,a-srv,VA-agg,*,*,V]/VAL[*,a-sum,VA-agg,*,*,V]*100</eval>
    </item>
    <!-- sectoral shares -->
    <item>
       <key>bot</key>
-      <itemName>Agriculture, share on GDP</itemName>
+      <itemName>Agriculture, part du PIB</itemName>
       <eval>VAL[*,gdpMp,c-agr,*,*,V]/VAL[*,gdpMp,c-sum,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Industry, share on GDP</itemName>
+      <itemName>Industrie, part du PIB</itemName>
       <eval>VAL[*,gdpMp,c-man,*,*,V]/VAL[*,gdpMp,c-sum,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Services, share on GDP</itemName>
+      <itemName>Services, part du PIB</itemName>
       <eval>VAL[*,gdpMp,c-srv,*,*,V]/VAL[*,gdpMp,c-sum,*,*,V]*100</eval>
    </item>
 
    <!-- external balance and fiscal aggregates  -->
    <item>
       <key>bot</key>
-      <itemName>Net exports, share on GDP</itemName>
+      <itemName>Exportations nettes, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>Savf</key>
-      <itemName>Foreign investments, share on GDP</itemName>
+      <itemName>Investissements étrangers, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>fundf</key>
-      <itemName>Foreign new debt, share on GDP</itemName>
+      <itemName>Nouvelle dette extérieure, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>fNetTrans</key>
-      <itemName>Net transfers from ROW, share on GDP</itemName>
+      <itemName>Transferts nets du reste du monde, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>fDebtPay</key>
-      <itemName>Debt payments to ROW, share on GDP</itemName>
+      <itemName>Service de la dette envers le reste du monde, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ygov</key>
-      <itemName>Tax revenues, share on GDP</itemName>
+      <itemName>Recettes fiscales, part du PIB</itemName>
       <eval>VAL[*,govAcc,taxRev,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ygov</key>
-      <itemName>Non-tax revenues, share on GDP</itemName>
+      <itemName>Recettes non fiscales, part du PIB</itemName>
       <eval>(VAL[*,*,*,*,*,V] - VAL[*,govAcc,taxRev,*,*,V])/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ygov</key>
-      <itemName>Total Government revenues, share on GDP</itemName>
+      <itemName>Recettes publiques totales, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ygov</key>
-      <itemName>Government Capital Expenditure, share on GDP</itemName>
+      <itemName>Dépenses publiques en capital, part du PIB</itemName>
       <eval>VAL[*,govAcc,invest,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ygov</key>
-      <itemName>Government Current Expenditure, share on GDP</itemName>
+      <itemName>Dépenses publiques courantes, part du PIB</itemName>
       <eval>(VAL[*,govAcc,consum,*,*,V] + VAL[*,govAcc,transS,*,*,V])/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ygov</key>
-      <itemName>Government Total Expenditure, share on GDP</itemName>
+      <itemName>Dépenses publiques totales, part du PIB</itemName>
       <eval>(VAL[*,govAcc,invest,*,*,V]+VAL[*,govAcc,consum,*,*,V] + VAL[*,govAcc,transS,*,*,V])/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>PrimaryBal</key>
-      <itemName>Primary Balance, share on GDP</itemName>
+      <itemName>Solde primaire, part du PIB</itemName>
       <eval>VAL[*,govAcc,PrimaryBal,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>intPay</key>
-      <itemName>Interest Payments, share on GDP</itemName>
+      <itemName>Paiements d'intérêts, part du PIB</itemName>
       <eval>VAL[*,govAcc,intPay,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>FiscalBal</key>
-      <itemName>Fiscal balance, share on GDP</itemName>
+      <itemName>Solde budgétaire, part du PIB</itemName>
       <eval>VAL[*,govAcc,FiscalBal,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>princPay</key>
-      <itemName>Principal Payments, share on GDP</itemName>
+      <itemName>Remboursements du principal, part du PIB</itemName>
       <eval>VAL[*,govAcc,princPay,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>GovBal</key>
-      <itemName>Goverment balance (borrowing requirement), share on GDP</itemName>
+      <itemName>Solde public (besoin de financement), part du PIB</itemName>
       <eval>VAL[*,govAcc,GovBal,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>debtStkT</key>
-      <itemName>Public debt, share on GDP</itemName>
+      <itemName>Dette publique, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>debtStkF</key>
-      <itemName>Foreign public debt, share on GDP</itemName>
+      <itemName>Dette publique extérieure, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
 
@@ -210,12 +210,12 @@
 
    <item>
       <key>GHGs</key>
-      <itemName>GHG Emissions</itemName>
-      <unit>mill t CO2 equ. per annum</unit>
+      <itemName>Émissions de GES</itemName>
+      <unit>Mt éq. CO2 par an</unit>
    </item>
    <item>
       <key>GHGs</key>
-      <itemName>GHG Emissions per real GDP</itemName>
+      <itemName>Émissions de GES par unité de PIB réel</itemName>
       <eval>VAL[*,*,*,*,*,Q]/VAL[*,*,gdpMP,*,*,Q]</eval>
    </item>
 
@@ -224,19 +224,19 @@
       <key>Pop</key>
       <itemName>Population</itemName>
       <eval>VAL[*,tot,pop,*,*,V]</eval>
-      <unit>milion</unit>
+      <unit>million</unit>
    </item>
    <item>
        <key>GHGs</key>
-       <itemName>GHG Emissions per capita</itemName>
-       <unit>kg CO2 equ. per annum</unit>
+       <itemName>Émissions de GES par habitant</itemName>
+       <unit>kg éq. CO2 par an</unit>
        <eval>VAL[*,*,*,*,*,Q]/VAL[*,tot,pop,*,*,V]*1000</eval>
    </item>
 
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Key indicators, scenario comparison, line chart</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs clés, comparaison des scénarios, graphique linéaire</name>
    <defpivot>rows=scenarios;columns=years;columnGroup=items;</defpivot>
    <compareMode>VALUE</compareMode>
    <activitySel>tot_REGEX</activitySel>
@@ -247,26 +247,26 @@
    <defView>Line chart</defView>
    <item>
       <key>gdpMp</key>
-      <itemName>Real GDP at market prices</itemName>
+      <itemName>PIB réel aux prix du marché</itemName>
    </item>
    <item>
       <key>mmUh</key>
-      <itemName>Money metric</itemName>
+      <itemName>Mesure monétaire du bien-être</itemName>
       <eval>VAL[*,htot,*,*,*,V]</eval>
    </item>
    <item>
       <key>debtStkT</key>
-      <itemName>Public debt, share on GDP</itemName>
+      <itemName>Dette publique, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>GHGs</key>
-      <itemName>GHG Emissions</itemName>
+      <itemName>Émissions de GES</itemName>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>SDG indicators</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs ODD</name>
    <defpivot>rows=items;columns=years;columnGroup=scenarios;</defpivot>
    <compareMode>VALUE</compareMode>
    <activitySel>tot_REGEX</activitySel>
@@ -276,198 +276,198 @@
    <itemDim>product</itemDim>
    <item>
       <key>SDG1</key>
-      <itemName>SDG1 No poverty: Income of poorest household (S)</itemName>
+      <itemName>ODD1 Pas de pauvreté : revenu du ménage le plus pauvre (S)</itemName>
    </item>
    <item>
       <key>SDG2.1</key>
-      <itemName>SDG2 Zero hunger: Minimum calories supply to any household (S)</itemName>
-       <unit>Calories per cap and day</unit>
+      <itemName>ODD2 Faim « zéro » : apport calorique minimal parmi les ménages (S)</itemName>
+       <unit>Calories par habitant et par jour</unit>
    </item>
    <item>
       <key>SDG2.2</key>
-      <itemName>SDG2 Zero hunger: Minimum protein supply to any household (S)</itemName>
-       <unit>gr Protein per cap and day</unit>
+      <itemName>ODD2 Faim « zéro » : apport protéique minimal parmi les ménages (S)</itemName>
+       <unit>g de protéines par habitant et par jour</unit>
    </item>
    <item>
       <key>SDG3.1</key>
-      <itemName>SDG3 Good health and well being: exposed air emissions (S)</itemName>
-       <unit>PMFT emitted, cululative over five years</unit>
+      <itemName>ODD3 Bonne santé et bien-être : exposition aux émissions atmosphériques (S)</itemName>
+       <unit>PMFT émises, cumul sur cinq ans</unit>
    </item>
    <item>
       <key>SDG3.2</key>
-      <itemName>SDG3 Good health and well being: domestic consumption of health and social services (S)</itemName>
-      <unit>Cnst Mio USD per cap</unit>
+      <itemName>ODD3 Bonne santé et bien-être : consommation intérieure de services de santé et sociaux (S)</itemName>
+      <unit>Mio USD constants par habitant</unit>
    </item>
    <item>
       <key>SDG3.3</key>
-      <itemName>SDG3 Good health and well being: share of domestic consumption of health and social services (S)</itemName>
+      <itemName>ODD3 Bonne santé et bien-être : part de la consommation intérieure de services de santé et sociaux (S)</itemName>
       <unit>%</unit>
    </item>
    <item>
       <key>SDG4.1</key>
-      <itemName>SDG4 Quality education: domestic consumption of educational services (S)</itemName>
-       <unit>Cnst Mio USD per cap</unit>
+      <itemName>ODD4 Éducation de qualité : consommation intérieure de services d'éducation (S)</itemName>
+       <unit>Mio USD constants par habitant</unit>
    </item>
    <item>
       <key>SDG4.2</key>
-      <itemName>SDG4 Quality education: share of domestic consumption of educational services (S)</itemName>
+      <itemName>ODD4 Éducation de qualité : part de la consommation intérieure de services d'éducation (S)</itemName>
       <unit>%</unit>
    </item>
    <item>
       <key>SDG5.1</key>
-      <itemName>SDG5 Gender equality: Wage gap (S)</itemName>
+      <itemName>ODD5 Égalité entre les sexes : écart de salaire (S)</itemName>
       <unit>%</unit>
    </item>
    <item>
       <key>SDG5.2</key>
-      <itemName>SDG5 Gender equality: Sahre of female wages on total (S)</itemName>
+      <itemName>ODD5 Égalité entre les sexes : part des salaires féminins dans le total (S)</itemName>
       <unit>%</unit>
    </item>
    <item>
       <key>SDG6</key>
-      <itemName>SDG6: Clean water and sanitation: Household per capital consumption of water services (B)</itemName>
-       <unit>Cnst USD per cap</unit>
+      <itemName>ODD6 Eau propre et assainissement : consommation de services d'eau des ménages par habitant (B)</itemName>
+       <unit>USD constants par habitant</unit>
    </item>
    <item>
       <key>SDG7.1</key>
-      <itemName>SDG7 Affordable and clean energy: Household energy price index (S)</itemName>
+      <itemName>ODD7 Énergie propre et d'un coût abordable : indice des prix de l'énergie des ménages (S)</itemName>
    </item>
    <item>
       <key>SDG7.2</key>
-      <itemName>SDG7 Affordable and clean energy: GHG emission intensity of power generation (S)</itemName>
+      <itemName>ODD7 Énergie propre et d'un coût abordable : intensité en GES de la production d'électricité (S)</itemName>
    </item>
    <item>
       <key>SDG8</key>
-      <itemName>SDG8 Decent work and economic growth: Real GDP per capita (E)</itemName>
-       <unit>Cnst USD per cap</unit>
+      <itemName>ODD8 Travail décent et croissance économique : PIB réel par habitant (E)</itemName>
+       <unit>USD constants par habitant</unit>
    </item>
    <item>
       <key>SDG9.1</key>
-      <itemName>SDG9 Industry, innovation and infrastructure: Construction demand by government per capita (E)</itemName>
-       <unit>Cnst USD per cap</unit>
+      <itemName>ODD9 Industrie, innovation et infrastructure : demande publique de construction par habitant (E)</itemName>
+       <unit>USD constants par habitant</unit>
    </item>
    <item>
       <key>SDG9.2</key>
-      <itemName>SDG9 Industry, innovation and infrastructure: Economy wide demand for information and communication per capita (E)</itemName>
-       <unit>Cnst USD per cap</unit>
+      <itemName>ODD9 Industrie, innovation et infrastructure : demande totale d'information et communication par habitant (E)</itemName>
+       <unit>USD constants par habitant</unit>
    </item>
    <item>
       <key>SDG9.3</key>
-      <itemName>SDG9 Industry, innovation and infrastructure: Contribution of industry to Value Added (E)</itemName>
+      <itemName>ODD9 Industrie, innovation et infrastructure : contribution de l'industrie à la valeur ajoutée (E)</itemName>
        <unit>%</unit>
    </item>
    <item>
       <key>SDG10.1</key>
-      <itemName>SDG10 Reduced inequality: Gini Index (E)</itemName>
+      <itemName>ODD10 Inégalités réduites : indice de Gini (E)</itemName>
    </item>
    <item>
       <key>SDG10.2</key>
-      <itemName>SDG10 Reduced inequality: Contribution of labor to Value Added (E)</itemName>
+      <itemName>ODD10 Inégalités réduites : contribution du travail à la valeur ajoutée (E)</itemName>
    </item>
    <item>
       <key>SDG11.1</key>
-      <itemName>SDG11 Sustainable cities and communities: GHG emissions per capita (S)</itemName>
+      <itemName>ODD11 Villes et communautés durables : émissions de GES par habitant (S)</itemName>
    </item>
    <item>
       <key>SDG11.2</key>
-      <itemName>SDG11 Sustainable cities and communities: Built-up land per capita (S)</itemName>
+      <itemName>ODD11 Villes et communautés durables : surface bâtie par habitant (S)</itemName>
    </item>
    <item>
       <key>SDG12.1</key>
-      <itemName>SDG12 Responsible consumption and production: GHG emission intensity of GDP (S)</itemName>
+      <itemName>ODD12 Consommation et production responsables : intensité en GES du PIB (S)</itemName>
    </item>
    <item>
       <key>SDG12.2</key>
-      <itemName>SDG12 Economy-wide consumption of fossil energy per capita (S)</itemName>
+      <itemName>ODD12 Consommation totale d'énergie fossile par habitant (S)</itemName>
    </item>
    <item>
       <key>SDG12.3</key>
-      <itemName>SDG12 Irrigation water use per unit of output of irrigated activities (S)</itemName>
+      <itemName>ODD12 Eau d'irrigation par unité de production des activités irriguées (S)</itemName>
    </item>
    <item>
       <key>SDG13</key>
-      <itemName>SDG13 Climate action: GHG emissions (B)</itemName>
+      <itemName>ODD13 Mesures relatives au climat : émissions de GES (B)</itemName>
    </item>
    <item>
       <key>SDG14</key>
-      <itemName>SDG14 Life below water: Natural resource use in fisheries (B)</itemName>
+      <itemName>ODD14 Vie aquatique : utilisation des ressources naturelles dans la pêche (B)</itemName>
    </item>
    <item>
       <key>SDG15</key>
-      <itemName>SDG15 Life on land: Loss of natural vegetation (B)</itemName>
+      <itemName>ODD15 Vie terrestre : perte de végétation naturelle (B)</itemName>
        <unit>Mio ha</unit>
    </item>
    <item>
       <key>SDG16.1</key>
-      <itemName>SDG16 Peace, Justice and Strong institutions: Government debt over GDP (S)</itemName>
+      <itemName>ODD16 Paix, justice et institutions efficaces : dette publique rapportée au PIB (S)</itemName>
    </item>
    <item>
       <key>SDG16.2</key>
-      <itemName>SDG16 Peace, Justice and Strong institutions: Public administration supply per cap (S)</itemName>
+      <itemName>ODD16 Paix, justice et institutions efficaces : offre d'administration publique par habitant (S)</itemName>
    </item>
    <item>
       <key>SDG17</key>
-      <itemName>SDG17 Partnership for the goals</itemName>
+      <itemName>ODD17 Partenariats pour la réalisation des objectifs</itemName>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <clone>Key indicators, scenario comparison, line chart</clone>
-   <name>Key indicators, scenario comparison, spider chart</name>
+   <theme>Tableaux de synthèse</theme>
+   <clone>Indicateurs clés, comparaison des scénarios, graphique linéaire</clone>
+   <name>Indicateurs clés, comparaison des scénarios, graphique radar</name>
    <defpivot>rows=dim5;columns=items;columnGroup=scenarios;</defpivot>
    <defView>Spider chart</defView>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Overview, nomimal share</name>
-   <clone>Overview</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Vue d'ensemble, parts nominales</name>
+   <clone>Vue d'ensemble</clone>
    <item>
       <key>gdpMp</key>
-      <itemName>Nominal GDP</itemName>
+      <itemName>PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]</eval>
    </item>
    <item>
    <!-- region,activity,product,year,scen,d5,d6 -->
       <key>gdpMp</key>
-      <itemName>Nominal GDP, p.a. change</itemName>
+      <itemName>PIB nominal, variation annuelle</itemName>
       <eval>((VAL[*,*,*,*,*,V]/VAL[*,*,*,--1,*,V])^(1/(VAL[*,tot,years,*,*,V]-VAL[*,tot,years,--1,*,V]))-1)*100</eval>
    </item>
    <!-- expenditure shares in nominal GDP -->
    <item>
       <key>yf</key>
-      <itemName>Private consumption, share on nominal GDP</itemName>
+      <itemName>Consommation privée, part du PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Government consumption, share on nomimal GDP</itemName>
+      <itemName>Consommation publique, part du PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>pinv</key>
-      <itemName>Private investments, share on nomimal GDP</itemName>
+      <itemName>Investissements privés, part du PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>stb</key>
-      <itemName>Stock Changes, share on nomial GDP</itemName>
+      <itemName>Variations de stocks, part du PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>ginv</key>
-      <itemName>Government investments, share on nominal GDP</itemName>
+      <itemName>Investissements publics, part du PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Net exports, share on nomial GDP</itemName>
+      <itemName>Exportations nettes, part du PIB nominal</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Overview, in USD</name>
-   <clone>Overview</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Vue d'ensemble, en USD</name>
+   <clone>Vue d'ensemble</clone>
    <evalAll>%VAL%/VAL[*,tot,usd,*,*,V]</evalAll>
    <drop>Population</drop>
    <item>
@@ -477,15 +477,15 @@
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Overview, line chart, scenario comparison</name>
-   <clone>Overview</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Vue d'ensemble, graphique linéaire, comparaison des scénarios</name>
+   <clone>Vue d'ensemble</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>Summary tables</theme>
+   <theme>Tableaux de synthèse</theme>
    <name>Node view, in nominal terms</name>
    <defpivot>rows=items;columns=scenarios;</defpivot>
    <activitySel>tot_REGEX</activitySel>
@@ -497,224 +497,224 @@
    <!-- GDP at market prices by final demander -->
    <item>
       <key>gdpmp</key>
-      <itemName>GDP at market prices</itemName>
+      <itemName>PIB aux prix du marché</itemName>
       <node>GDP</node>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Government consumption</itemName>
+      <itemName>Consommation publique</itemName>
       <fromEdge>Gov inc</fromEdge><node>Gov cons</node><edge>GDP</edge>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Household consumption</itemName>
+      <itemName>Consommation des ménages</itemName>
       <fromEdge>Housh inc</fromEdge><node>Housh cons</node><edge>GDP</edge>
    </item>
    <item>
       <key>yInv</key>
-      <itemName>Investments</itemName>
+      <itemName>Investissements</itemName>
       <node>Investments</node><edge>GDP</edge>
    </item>
    <item>
       <key>bot</key>
-      <itemName>B.O.T.</itemName>
+      <itemName>Balance commerciale</itemName>
       <node>BOT</node><edge>GDP</edge>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfers to Gov</itemName>
+      <itemName>Transferts à l'État</itemName>
       <eval>VAL[*,GovAcc,transy,*,*,V]</eval>
       <node>Transfers to Gov</node><edge>Gov inc</edge>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfer to ROW</itemName>
+      <itemName>Transferts au reste du monde</itemName>
       <eval>VAL[*,rowAcc,transY,*,*,V]</eval>
       <node>Transfers to Row</node><edge>Row</edge>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfers to Households</itemName>
+      <itemName>Transferts aux ménages</itemName>
       <eval>VAL[*,htot,transY,*,*,V]</eval>
       <node>Transfers to Hous</node><edge>Housh inc</edge>
    </item>
    <!-- Expenditures Row  -->
    <item>
       <key>transs</key>
-      <itemName>Transfers by Row</itemName>
+      <itemName>Transferts du reste du monde</itemName>
       <eval>VAL[*,RowAcc,transs,*,*,V]</eval>
       <edge>val_Row transfers</edge><node>Row</node>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Row to Households</itemName>
+      <itemName>Transferts du reste du monde aux ménages</itemName>
       <eval>VAL[*,rowAcc,hTot,*,*,V]</eval>
       <fromEdge>Row transfers</fromEdge><node>Row transfers to Hous</node><edge>Transfers to Hous</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Row to Government</itemName>
+      <itemName>Transferts du reste du monde à l'État</itemName>
       <eval>VAL[*,rowAcc,GovAcc,*,*,V]</eval>
       <fromEdge>Row transfers</fromEdge><node>Row transfers to Gov</node><edge>Transfers to Gov</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Row to Enterprises</itemName>
+      <itemName>Transferts du reste du monde aux entreprises</itemName>
       <eval>VAL[*,rowAcc,EntAcc,*,*,V]</eval>
       <fromEdge>Row transfers</fromEdge><node>Row transfers to Entr</node><edge>Transfers to Entr</edge>
    </item>
    <!-- Expenditures Government  -->
    <item>
       <key>transs</key>
-      <itemName>Transfers by Government</itemName>
+      <itemName>Transferts de l'État</itemName>
       <eval>VAL[*,GovAcc,transs,*,*,V]</eval>
       <edge>val_Gov transfers</edge><node>Gov inc</node>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Government to Enterprices</itemName>
+      <itemName>Transferts de l'État aux entreprises</itemName>
       <eval>VAL[*,GovAcc,entAcc,*,*,V]</eval>
       <node>Gov transfers</node><edge>val_Transfers to Entr</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Government to Households</itemName>
+      <itemName>Transferts de l'État aux ménages</itemName>
       <eval>VAL[*,GovAcc,htot,*,*,V]</eval>
       <node>Gov transfers</node><edge>val_Transfers to Hous</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Government to ROW</itemName>
+      <itemName>Transferts de l'État au reste du monde</itemName>
       <eval>VAL[*,GovAcc,rowAcc,*,*,V]</eval>
       <node>Gov transfers</node><edge>Transfers to Row</edge>
    </item>
    <item>
       <key>debpay</key>
-      <itemName>Debt payments by Gov</itemName>
+      <itemName>Service de la dette de l'État</itemName>
       <eval>VAL[*,GovAcc,debpay,*,*,V]</eval>
       <edge>val_Debt pay Gov</edge><node>Gov inc</node>
    </item>
    <item>
       <key>debtpay</key>
-      <itemName>Debt payments by Gov to Enterprises</itemName>
+      <itemName>Service de la dette de l'État aux entreprises</itemName>
       <eval>VAL[*,entAcc,debtpay,*,*,V]</eval>
       <node>Debt pay Gov</node><edge>Debt inc Entr</edge>
    </item>
    <item>
       <key>debtpay</key>
-      <itemName>Debt payments by Gov to Households</itemName>
+      <itemName>Service de la dette de l'État aux ménages</itemName>
       <eval>VAL[*,htot,debtpay,*,*,V]</eval>
       <node>Debt pay Gov</node><edge>Debt inc Hous</edge>
    </item>
    <item>
       <key>debtpay</key>
-      <itemName>Foreign debt payments by Gov</itemName>
+      <itemName>Service de la dette extérieure de l'État</itemName>
       <eval>VAL[*,rowAcc,debtpay,*,*,V]</eval>
       <node>Debt pay Gov</node><edge>Debt inc foreign</edge>
    </item>
    <!-- Government account revenues  -->
    <item>
       <key>GovExp</key>
-      <itemName>Government income</itemName>
+      <itemName>Revenu de l'État</itemName>
       <eval>VAL[*,tot,GovExp,*,*,V]+VAL[*,tot,Savg,*,*,V]</eval>
       <node>Gov inc</node><edge>Income</edge>
    </item>
    <item>
       <key>taxRev</key>
-      <itemName>Tax revenues</itemName>
+      <itemName>Recettes fiscales</itemName>
       <eval>VAL[*,GovAcc,taxRev,*,*,V]</eval>
       <node>Tax income</node><edge>Gov inc</edge>
    </item>
    <item>
       <key>facty</key>
-      <itemName>Factor income Government</itemName>
+      <itemName>Revenu des facteurs de l'État</itemName>
       <eval>VAL[*,GovAcc,facty,*,*,V]</eval>
       <fromEdge>Fact inc</fromEdge><node>Fact inc Gov</node><edge>Gov inc</edge>
    </item>
    <item>
       <key>Borrow</key>
-      <itemName>New Government debt</itemName>
+      <itemName>Nouvelle dette publique</itemName>
       <eval>VAL[*,GovAcc,Borrow,*,*,V]</eval>
       <node>Borrow Gov</node><edge>Gov inc</edge>
    </item>
    <!-- Household account revenues  -->
    <item>
       <key>income</key>
-      <itemName>Household income</itemName>
+      <itemName>Revenu des ménages</itemName>
       <eval>VAL[*,htot,income,*,*,V]</eval>
       <node>Housh inc</node>
    </item>
    <item>
       <key>facty</key>
-      <itemName>Factor income of Households</itemName>
+      <itemName>Revenu des facteurs des ménages</itemName>
       <eval>VAL[*,facty,htot,*,*,V]</eval>
       <fromEdge>Fact inc</fromEdge><node>Fact inc Hous</node><edge>Housh inc</edge>
    </item>
    <item>
       <key>debtpay</key>
-      <itemName>Debt payments to Households</itemName>
+      <itemName>Service de la dette versé aux ménages</itemName>
       <eval>VAL[*,htot,debtpay,*,*,V]</eval>
       <node>Debt inc Hous</node><edge>Housh inc</edge>
    </item>
    <!-- Enterprice income account  -->
    <item>
       <key>income</key>
-      <itemName>Enterprise income</itemName>
+      <itemName>Revenu des entreprises</itemName>
       <eval>VAL[*,entAcc,Entry,*,*,V]</eval>
       <node>Entr inc</node>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfers to Enterprises</itemName>
+      <itemName>Transferts aux entreprises</itemName>
       <eval>VAL[*,entAcc,transY,*,*,V]</eval>
       <node>Transfers to Entr</node><edge>Entr inc</edge>
    </item>
    <item>
       <key>facty</key>
-      <itemName>Factor income of Enterprises</itemName>
+      <itemName>Revenu des facteurs des entreprises</itemName>
       <eval>VAL[*,entAcc,facty,*,*,V]</eval>
       <fromEdge>Fact inc</fromEdge><node>Fact inc Entr</node><edge>Entr inc</edge>
    </item>
    <item>
       <key>debtpay</key>
-      <itemName>Debt payments to Enterprises</itemName>
+      <itemName>Service de la dette versé aux entreprises</itemName>
       <eval>VAL[*,entAcc,debtpay,*,*,V]</eval>
       <node>Debt inc Entr</node><edge>Entr inc</edge>
    </item>
    <!-- Expenditures Households  -->
    <item>
       <key>transs</key>
-      <itemName>Transfers by Households</itemName>
+      <itemName>Transferts des ménages</itemName>
       <eval>VAL[*,htot,transs,*,*,V]</eval>
       <edge>val_Housh transfers</edge><node>Housh inc</node>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Households to ROW</itemName>
+      <itemName>Transferts des ménages au reste du monde</itemName>
       <eval>VAL[*,htot,rowAcc,*,*,V]</eval>
       <node>Housh transfers</node><edge>Transfers to Row</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Households to Enterprices</itemName>
+      <itemName>Transferts des ménages aux entreprises</itemName>
       <eval>VAL[*,htot,entAcc,*,*,V]</eval>
       <node>Housh transfers</node><edge>Transfers to Entr</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Households to Gov</itemName>
+      <itemName>Transferts des ménages à l'État</itemName>
       <eval>VAL[*,htot,GovAcc,*,*,V]</eval>
       <node>Housh transfers</node><edge>Transfers to Gov</edge>
    </item>
    <item>
       <key>tax</key>
-      <itemName>Household income tax</itemName>
+      <itemName>Impôt sur le revenu des ménages</itemName>
       <eval>VAL[*,htot,tax,*,*,V]</eval>
       <fromEdge>Housh inc</fromEdge><node>Housh inc tax</node><edge>Tax income</edge>
    </item>
    <item>
       <key>Borrow</key>
-      <itemName>Borrowing by Households</itemName>
+      <itemName>Emprunts des ménages</itemName>
       <eval>VAL[*,htot,Borrow,*,*,V]</eval>
       <fromedge>Housh Sav+Borr</fromedge>
       <node>Housh Borrow to Gov</node><edge>Borrow Gov</edge>
@@ -722,124 +722,124 @@
    <!-- Expenditures Enterprices  -->
    <item>
       <key>transs</key>
-      <itemName>Transfers by Enterprices</itemName>
+      <itemName>Transferts des entreprises</itemName>
       <eval>VAL[*,entAcc,transs,*,*,V]</eval>
       <edge>val_Entr transfers</edge><node>Entr inc</node>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Enterprices to Households</itemName>
+      <itemName>Transferts des entreprises aux ménages</itemName>
       <eval>VAL[*,entacc,htot,*,*,V]</eval>
       <fromEdge>Entr transfers</fromEdge><node>Entr transfers to Hous</node><edge>Transfers to Hous</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Enterprices to ROW</itemName>
+      <itemName>Transferts des entreprises au reste du monde</itemName>
       <eval>VAL[*,entAcc,rowAcc,*,*,V]</eval>
       <fromEdge>Entr transfers</fromEdge><node>Entr transfers to Row</node><edge>Transfers to Row</edge>
    </item>
    <item>
       <key>transs</key>
-      <itemName>Transfers by Enterprices to Gov</itemName>
+      <itemName>Transferts des entreprises à l'État</itemName>
       <eval>VAL[*,entAcc,GovAcc,*,*,V]</eval>
       <fromEdge>Entr transfers</fromEdge><node>Entr transfers to Gov</node><edge>Transfers to Gov</edge>
    </item>
    <item>
       <key>Borrow</key>
-      <itemName>Borrowing by Enterprises</itemName>
+      <itemName>Emprunts des entreprises</itemName>
       <eval>VAL[*,entAcc,Borrow,*,*,V]</eval>
       <fromEdge>Entr Sav+Borr</fromEdge><node>Entr Borrow to Gov</node><edge>Borrow Gov</edge>
    </item>
    <item>
       <key>tax</key>
-      <itemName>Enterprise income tax</itemName>
+      <itemName>Impôt sur le revenu des entreprises</itemName>
       <eval>VAL[*,entacc,tax,*,*,V]</eval>
       <fromEdge>Entr inc</fromEdge><node>Entr inc tax</node><edge>Tax income</edge>
    </item>
    <!-- Investment account  -->
    <item>
       <key>yinv</key>
-      <itemName>Investments</itemName>
+      <itemName>Investissements</itemName>
       <eval>VAL[*,tot,yInv,*,*,V]</eval>
       <node>Investments</node>
    </item>
    <item>
       <key>ginv</key>
-      <itemName>Gov investments</itemName>
+      <itemName>Investissements publics</itemName>
       <fromEdge>Gov inc</fromEdge><node>Gov Inv</node><edge>Investments</edge>
    </item>
    <item>
       <key>pinv</key>
-      <itemName>Priv investments</itemName>
+      <itemName>Investissements privés</itemName>
       <node>Priv Inv</node><edge>Investments</edge>
    </item>
    <!-- Savings account  -->
    <item>
       <key>Sav</key>
-      <itemName>Private Savings</itemName>
+      <itemName>Épargne privée</itemName>
       <eval>VAL[*,tot,pinv,*,*,V]</eval>
       <node>Private Savings</node><edge>Priv Inv</edge>
    </item>
    <item>
       <key>Savh</key>
-      <itemName>Household Savings + Borr</itemName>
+      <itemName>Épargne des ménages + emprunts</itemName>
       <eval>VAL[*,tot,Savh,*,*,V]</eval>
       <node>Housh Sav+Borr</node><fromEdge>Housh inc</fromEdge>
    </item>
    <item>
       <key>Savh</key>
-      <itemName>Household Savings</itemName>
+      <itemName>Épargne des ménages</itemName>
       <eval>VAL[*,tot,Savh,*,*,V]-VAL[*,toth,borrow]</eval>
       <fromedge>Housh Sav+Borr</fromedge><node>Housh Sav</node><edge>Private Savings</edge>
    </item>
    <item>
       <key>Save</key>
-      <itemName>Enterprise Savings + Borrow</itemName>
+      <itemName>Épargne des entreprises + emprunts</itemName>
       <eval>VAL[*,tot,Save,*,*,V]</eval>
       <node>Entr Sav+Borr</node><fromEdge>Entr inc</fromEdge>
    </item>
    <item>
       <key>Save</key>
-      <itemName>Enterprise Savings</itemName>
+      <itemName>Épargne des entreprises</itemName>
       <eval>VAL[*,tot,Save,*,*,V]-VAL[*,entAcc,Borrow,*,*,V]</eval>
       <fromEdge>Entr Sav+Borr</fromEdge><node>Entr Sav</node><edge>Private Savings</edge>
    </item>
    <item>
       <key>Savf</key>
-      <itemName>Foreign Savings + Borr</itemName>
+      <itemName>Épargne étrangère + emprunts</itemName>
       <fromEdge>Row</fromEdge><node>Foreign Sav+Borr</node>
    </item>
    <item>
       <key>Savf</key>
-      <itemName>Foreign Savings</itemName>
+      <itemName>Épargne étrangère</itemName>
       <eval>VAL[*,tot,Savf,*,*,V]-VAL[*,rowAcc,Borrow,*,*,V]</eval>
       <fromEdge>Foreign Sav+Borr</fromEdge><node>Foreign Sav</node><edge>Private Savings</edge>
    </item>
    <!-- Row account  -->
    <item>
       <key>bot</key>
-      <itemName>Row account</itemName>
+      <itemName>Compte du reste du monde</itemName>
       <node>Row</node>
    </item>
    <item>
       <key>exp</key>
-      <itemName>Exports</itemName>
+      <itemName>Exportations</itemName>
       <fromEdge>BOT</fromEdge><node>Exports</node><edge>Row</edge>
    </item>
    <item>
       <key>imp</key>
-      <itemName>Imports</itemName>
+      <itemName>Importations</itemName>
       <fromEdge>Row</fromEdge><node>Imports</node><edge>BOT</edge>
    </item>
    <item>
       <key>debtpay</key>
-      <itemName>Foreign debt income</itemName>
+      <itemName>Revenu de la dette extérieure</itemName>
       <eval>VAL[*,rowAcc,debtPay,*,*,V]</eval>
       <node>Debt inc foreign</node><edge>Row</edge>
    </item>
    <item>
       <key>Borrow</key>
-      <itemName>Foreign Borrowing</itemName>
+      <itemName>Emprunts extérieurs</itemName>
       <eval>VAL[*,rowAcc,Borrow,*,*,V]</eval>
       <fromedge>Foreign Sav+Borr</fromedge><node>Foreign Borrow to Gov</node><edge>Borrow Gov</edge>
    </item>
@@ -847,59 +847,59 @@
    <!-- factor income distribution -->
    <item>
       <key>facty</key>
-      <itemName>Factor income</itemName>
+      <itemName>Revenu des facteurs</itemName>
       <eval>(VAL[*,facty,htot,*,*,V]+VAL[*,entAcc,facty,*,*,V]+VAL[*,GovAcc,facty,*,*,V]+VAL[*,tot,ftax,*,*,V])</eval>
       <node>Fact inc</node>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Factor income from land</itemName>
+      <itemName>Revenu des facteurs : terre</itemName>
       <eval>VAL[*,lnd,facty,*,*,V]</eval>
       <fromEdge>GDP</fromEdge><node>Fact inc Land</node><edge>Fact inc</edge>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Factor income from labor</itemName>
+      <itemName>Revenu des facteurs : travail</itemName>
       <eval>VAL[*,lab,facty,*,*,V]</eval>
       <fromEdge>GDP</fromEdge><node>Fact inc lab</node><edge>Fact inc</edge>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Factor income from capital</itemName>
+      <itemName>Revenu des facteurs : capital</itemName>
       <eval>VAL[*,cap,facty,*,*,V]</eval>
       <fromEdge>GDP</fromEdge><node>Fact inc cap</node><edge>Fact inc</edge>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Factor income from natural resources</itemName>
+      <itemName>Revenu des facteurs : ressources naturelles</itemName>
       <eval>VAL[*,nr,facty,*,*,V]</eval>
       <fromEdge>GDP</fromEdge><node>Fact inc nr</node><edge>Fact inc</edge>
    </item>
    <!-- tax income composition -->
    <item>
       <key>ftax</key>
-      <itemName>Factor tax</itemName>
+      <itemName>Taxes sur les facteurs</itemName>
       <fromEdge>Fact inc</fromEdge><node>Factor taxes</node><edge>Tax income</edge>
    </item>
    <item>
       <key>tax</key>
-      <itemName>Other indirect taxes</itemName>
+      <itemName>Autres impôts indirects</itemName>
       <eval>VAL[*,govAcc,taxrev,*,*,V] - VAL[*,tot,ftax,*,*,V]
            -VAL[*,htot,tax,*,*,V] - VAL[*,entAcc,tax,*,*,V]</eval>
       <fromEdge>GDP</fromEdge><node>Other taxes</node><edge>Tax income</edge>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
+   <theme>Tableaux de synthèse</theme>
    <clone>Node view, in nominal terms</clone>
-   <name>Node view, in real terms</name>
+   <name>Vue en réseau, en termes réels</name>
    <evalAll>%VAL%/VAL[*,tot,gdpmp,*,*,P]</evalAll>
 </table>
 
 
 <table>
-   <theme>Summary tables</theme>
-   <name>Real GDP components, normalized, line chart</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Composantes du PIB réel, normalisées, graphique linéaire</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -914,59 +914,59 @@
    <itemDim>product</itemDim>
    <item>
       <key>gdpMp</key>
-      <itemName>Real GDP at market prices</itemName>
+      <itemName>PIB réel aux prix du marché</itemName>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Total consumption</itemName>
+      <itemName>Consommation totale</itemName>
       <eval>VAL[*,*,yf,*,*,*]+VAL[*,*,govExp,*,*,*]</eval>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Household consumption</itemName>
+      <itemName>Consommation des ménages</itemName>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Government consumption</itemName>
+      <itemName>Consommation publique</itemName>
    </item>
    <item>
       <key>pinv</key>
-      <itemName>Private investments</itemName>
+      <itemName>Investissements privés</itemName>
    </item>
    <item>
       <key>stb</key>
-      <itemName>Stock Changes</itemName>
+      <itemName>Variations de stocks</itemName>
    </item>
    <item>
       <key>ginv</key>
-      <itemName>Government investments</itemName>
+      <itemName>Investissements publics</itemName>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Net exports</itemName>
+      <itemName>Exportations nettes</itemName>
    </item>
    <item>
       <key>exp</key>
-      <itemName>Exports</itemName>
+      <itemName>Exportations</itemName>
    </item>
    <item>
       <key>imp</key>
-      <itemName>Imports</itemName>
+      <itemName>Importations</itemName>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Real GDP components, area chart</name>
-   <clone>Real GDP components, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Composantes du PIB réel, graphique en aires</name>
+   <clone>Composantes du PIB réel, normalisées, graphique linéaire</clone>
    <defpivot>rows=products;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Area chart</defView>
    <drop>Real GDP at market prices</drop>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Real GDP components, line chart, scenario comparison</name>
-   <clone>Real GDP components, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Composantes du PIB réel, graphique linéaire, comparaison des scénarios</name>
+   <clone>Composantes du PIB réel, normalisées, graphique linéaire</clone>
    <compareMode>VALUE</compareMode>
    <defpivot>rows=scenarios;columns=years;columnGroup=items;</defpivot>
    <defView>Line chart</defView>
@@ -974,18 +974,18 @@
    <drop>Real GDP at market prices</drop>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Real GDP components, scenario comparison, bar chart</name>
-   <clone>Real GDP components, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Composantes du PIB réel, comparaison des scénarios, histogramme</name>
+   <clone>Composantes du PIB réel, normalisées, graphique linéaire</clone>
    <defpivot>rows=years;columns=product;columnGroup=scenarios;</defpivot>
    <compareMode>ONLY_PERCENT</compareMode>
    <compareDim>Scenarios</compareDim>
    <defView>Bar chart</defView>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>GDP components, scenario comparison, bar chart, one year</name>
-   <clone>Real GDP components, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Composantes du PIB, comparaison des scénarios, histogramme, une année</name>
+   <clone>Composantes du PIB réel, normalisées, graphique linéaire</clone>
    <defpivot>rows=items;columns=activity;columnGroup=scenarios;</defpivot>
    <compareMode>ONLY_PERCENT</compareMode>
    <compareDim>Scenarios</compareDim>
@@ -998,8 +998,8 @@
    <barChartDrawOutline>true</barChartDrawOutline>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Fiscal indicators, normalized, line chart</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs budgétaires, normalisés, graphique linéaire</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -1013,34 +1013,34 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>govExp</key>
-      <itemName>Fiscal expenditures</itemName>
+      <itemName>Dépenses budgétaires</itemName>
       <eval>VAL[*,*,*,*,*,V]</eval>
    </item>
    <item>
       <key>debtPay</key>
-      <itemName>Interest and principal</itemName>
+      <itemName>Intérêts et principal</itemName>
       <eval>VAL[*,*,*,*,*,V]</eval>
    </item>
    <item>
       <key>taxRev</key>
-      <itemName>Tax revenues</itemName>
+      <itemName>Recettes fiscales</itemName>
       <eval>VAL[*,govAcc,taxRev,*,*,V]</eval>
    </item>
    <item>
       <key>taxRev</key>
-      <itemName>Factor revenues, non-tax contributions</itemName>
+      <itemName>Revenus des facteurs, recettes non fiscales</itemName>
       <eval>VAL[*,govAcc,facRev,*,*,V]+VAL[*,govAcc,transY,*,*,V]</eval>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Budget deficit</itemName>
+      <itemName>Déficit budgétaire</itemName>
       <eval>(VAL[*,*,*,*,*,V]-VAL[*,govAcc,taxRev,*,*,V]-VAL[*,govAcc,facRev,*,*,V]-VAL[*,govAcc,transY,*,*,V])</eval>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Fiscal indicators</name>
-   <clone>Fiscal indicators, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs budgétaires</name>
+   <clone>Indicateurs budgétaires, normalisés, graphique linéaire</clone>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Table</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -1048,8 +1048,8 @@
    <compareMode>VALUE</compareMode>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Fiscal indicators, share on GDP, normalized, line chart</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs budgétaires, part du PIB, normalisés, graphique linéaire</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -1063,48 +1063,48 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>govExp</key>
-      <itemName>Fiscal expenditures, share on GDP</itemName>
+      <itemName>Dépenses budgétaires, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>debtPay</key>
-      <itemName>Interest and principal, share on GDP</itemName>
+      <itemName>Intérêts et principal, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>taxRev</key>
-      <itemName>Tax and factor revenues, non-tax contributions, share on GDP</itemName>
+      <itemName>Recettes fiscales et revenus des facteurs, recettes non fiscales, part du PIB</itemName>
       <eval>(VAL[*,govAcc,taxRev,*,*,V]+VAL[*,govAcc,facRev,*,*,V]+VAL[*,govAcc,transY,*,*,V])/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Budget deficit, share on GDP</itemName>
+      <itemName>Déficit budgétaire, part du PIB</itemName>
       <eval>(VAL[*,*,*,*,*,V]-VAL[*,govAcc,taxRev,*,*,V]-VAL[*,govAcc,facRev,*,*,V]-VAL[*,govAcc,transY,*,*,V])/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>debtStkT</key>
-      <itemName>Public debt, share on GDP</itemName>
+      <itemName>Dette publique, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
    <item>
       <key>debtStkF</key>
-      <itemName>Foreign public debt, share on GDP</itemName>
+      <itemName>Dette publique extérieure, part du PIB</itemName>
       <eval>VAL[*,*,*,*,*,V]/VAL[*,*,gdpMP,*,*,V]*100</eval>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Fiscal indicators, line chart, scenario comparison</name>
-   <clone>Fiscal indicators, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs budgétaires, graphique linéaire, comparaison des scénarios</name>
+   <clone>Indicateurs budgétaires, normalisés, graphique linéaire</clone>
    <showAxisTitles>true</showAxisTitles>
    <defpivot>rows=scenarios;columns=years;columnGroup=items;</defpivot>
    <defView>Line chart</defView>
    <compareMode>Value</compareMode>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Fiscal indicators, bar chart, one year</name>
-   <clone>Fiscal indicators, normalized, line chart</clone>
+   <theme>Tableaux de synthèse</theme>
+   <name>Indicateurs budgétaires, histogramme, une année</name>
+   <clone>Indicateurs budgétaires, normalisés, graphique linéaire</clone>
    <defpivot>rows=scenarios;columns=activity;columnGroup=items;</defpivot>
    <compareMode>ONLY_PERCENT</compareMode>
    <compareDim>Scenarios</compareDim>
@@ -1119,8 +1119,8 @@
    <blueishColors>true</blueishColors>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Sector shares, line chart, scenario comparison</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Parts sectorielles, graphique linéaire, comparaison des scénarios</name>
    <activitySel>tot_REGEX</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>Q</dim5Sel>
@@ -1131,23 +1131,23 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>bot</key>
-      <itemName>Agriculture, share on VA</itemName>
+      <itemName>Agriculture, part de la VA</itemName>
       <eval>VAL[*,a-agr,VA,*,*,V]/VAL[*,a-sum,VA,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Industry, share on VA</itemName>
+      <itemName>Industrie, part de la VA</itemName>
       <eval>VAL[*,a-man,VA,*,*,V]/VAL[*,a-sum,VA,*,*,V]*100</eval>
    </item>
    <item>
       <key>bot</key>
-      <itemName>Services, share on VA</itemName>
+      <itemName>Services, part de la VA</itemName>
       <eval>VAL[*,a-srv,VA,*,*,V]/VAL[*,a-sum,VA,*,*,V]*100</eval>
    </item>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Demography</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Démographie</name>
    <productSel>cohorts</productSel>
    <productText>Cohorts</productText>
    <activitySel>tot</activitySel>
@@ -1161,8 +1161,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Summary tables</theme>
-   <name>Decomposition of GDP change</name>
+   <theme>Tableaux de synthèse</theme>
+   <name>Décomposition de la variation du PIB</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <itemDim>Dim5</itemDim>
    <dim5Sel>V</dim5Sel>
@@ -1170,43 +1170,43 @@
    <activitySel>inst</activitySel>
    <item>
       <key>V</key>
-      <itemName>% contribution to nominal GDP change</itemName>
+      <itemName>Contribution (%) à la variation du PIB nominal</itemName>
       <eval>(VAL-VAL[*,*,*,--1,*,*])/(VAL[*,tot,gdpMP,*,*,*]-VAL[*,tot,gdpMP,--1,*,*])*100</eval>
    </item>
    <item>
       <key>V</key>
-      <itemName>change in nominal GDP</itemName>
+      <itemName>variation du PIB nominal</itemName>
       <eval>(VAL-VAL[*,*,*,--1,*,*])</eval>
    </item>
    <item>
       <key>V</key>
-      <itemName>Nominal GDP</itemName>
+      <itemName>PIB nominal</itemName>
       <eval>VAL</eval>
    </item>
    <item>
       <key>Q</key>
-      <itemName>% contribution to real GDP change</itemName>
+      <itemName>Contribution (%) à la variation du PIB réel</itemName>
       <eval>(VAL*VAL[*,*,*,--1,*,P]-VAL[*,*,*,--1,*,Q]*VAL[*,*,*,--1,*,P])/(VAL[*,tot,gdpMP,*,*,*]-VAL[*,tot,gdpMP,--1,*,*])*100</eval>
    </item>
    <item>
       <key>Q</key>
-      <itemName>change in real GDP</itemName>
+      <itemName>variation du PIB réel</itemName>
       <eval>(VAL*VAL[*,*,*,--1,*,P]-VAL[*,*,*,--1,*,Q]*VAL[*,*,*,--1,*,P])</eval>
    </item>
    <item>
       <key>Q</key>
-      <itemName>Real GDP</itemName>
+      <itemName>PIB réel</itemName>
       <eval>VAL*VAL[*,*,*,--1,*,P]</eval>
    </item>
    <item>
       <key>P</key>
-      <itemName>Price</itemName>
+      <itemName>Prix</itemName>
       <eval>VAL[*,*,*,--1,*,P]</eval>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Economy wide totals</name>
+   <theme>Comptes nationaux</theme>
+   <name>Totaux de l'ensemble de l'économie</name>
    <activitySel>tot_REGEX</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>VQP</dim5Sel>
@@ -1216,52 +1216,52 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
    <item>
       <key>gdpMp</key>
-      <itemName>GDP at market prices</itemName>
+      <itemName>PIB aux prix du marché</itemName>
    </item>
    <item>
       <key>gdpFc</key>
-      <itemName>GDP at factor cost</itemName>
+      <itemName>PIB au coût des facteurs</itemName>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Household consumption</itemName>
+      <itemName>Consommation des ménages</itemName>
    </item>
    <item>
       <key>govExp</key>
-      <itemName>Government consumption</itemName>
+      <itemName>Consommation publique</itemName>
    </item>
    <item>
       <key>yinv</key>
-      <itemName>Investments</itemName>
+      <itemName>Investissements</itemName>
    </item>
    <item>
       <key>tDelst</key>
-      <itemName>Stock changes</itemName>
+      <itemName>Variations de stocks</itemName>
    </item>
    <item>
       <key>exp</key>
-      <itemName>Total exports</itemName>
+      <itemName>Exportations totales</itemName>
    </item>
    <item>
       <key>imp</key>
-      <itemName>Total imports</itemName>
+      <itemName>Importations totales</itemName>
    </item>
    <item>
       <key>bot</key>
-      <itemName>B.O.T.</itemName>
+      <itemName>Balance commerciale</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Economy wide total, per capita</name>
-   <clone>Economy wide totals</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Totaux de l'ensemble de l'économie, par habitant</name>
+   <clone>Totaux de l'ensemble de l'économie</clone>
    <dim5Sel>V</dim5Sel>
    <!-- region,activity,product,year,scen,d5,d6 -->
    <evalAll>VAL/VAL[*,tot,pop,*,*,V]*1000</evalAll>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Household indicators</name>
+   <theme>Comptes nationaux</theme>
+   <name>Indicateurs des ménages</name>
    <activitySel>h</activitySel>
    <activityText>Households</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1271,53 +1271,53 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>Pop</key>
-      <itemName>Population size</itemName>
+      <itemName>Taille de la population</itemName>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Consumption, nominal</itemName>
+      <itemName>Consommation nominale</itemName>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Consumption, nominal, per capita</itemName>
+      <itemName>Consommation nominale, par habitant</itemName>
       <eval>VAL/VAL[*,*,pop,*,*,V]*1000</eval>
    </item>
    <item>
       <key>yf</key>
-      <itemName>CPI</itemName>
+      <itemName>IPC</itemName>
       <eval>VAL[*,*,*,*,*,P]</eval>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Consumption, real (by CPI)</itemName>
+      <itemName>Consommation réelle (déflatée par l'IPC)</itemName>
       <eval>VAL/VAL[*,*,*,*,*,P]</eval>
    </item>
    <item>
       <key>yf</key>
-      <itemName>Consumption, real (by CPI), per capita</itemName>
+      <itemName>Consommation réelle (déflatée par l'IPC), par habitant</itemName>
       <eval>VAL/(VAL[*,*,*,*,*,P]*VAL[*,*,pop,*,*,V])*1000</eval>
    </item>
    <item>
       <key>mmuh</key>
-      <itemName>Money metric</itemName>
+      <itemName>Mesure monétaire du bien-être</itemName>
    </item>
    <item>
       <key>mmuh</key>
-      <itemName>Money metric, per capita</itemName>
+      <itemName>Mesure monétaire du bien-être, par habitant</itemName>
       <eval>VAL/VAL[*,tot,pop,*,*,V]*1000</eval>
    </item>
    <item>
       <key>uh</key>
-      <itemName>Utility</itemName>
+      <itemName>Utilité</itemName>
    </item>
    <item>
       <key>Gini</key>
-      <itemName>Gini coefficiEnt</itemName>
+      <itemName>Coefficient de Gini</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Government account</name>
+   <theme>Comptes nationaux</theme>
+   <name>Compte de l'État</name>
    <activitySel>(?i)GovAcc_REGEX</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>VQP</dim5Sel>
@@ -1327,95 +1327,95 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>Consum</key>
-      <itemName>Consumption</itemName>
+      <itemName>Consommation</itemName>
    </item>
    <item>
       <key>Invest</key>
-      <itemName>Investments, productive</itemName>
+      <itemName>Investissements productifs</itemName>
    </item>
    <item>
       <key>adpInv</key>
-      <itemName>Investments, adaptive</itemName>
+      <itemName>Investissements d'adaptation</itemName>
    </item>
    <item>
       <key>transS</key>
-      <itemName>Transfers</itemName>
+      <itemName>Transferts</itemName>
    </item>
    <item>
       <key>Saving</key>
-      <itemName>Savings</itemName>
+      <itemName>Épargne</itemName>
    </item>
    <item>
       <key>debPay</key>
-      <itemName>Debt payments</itemName>
+      <itemName>Service de la dette</itemName>
    </item>
    <item>
       <key>intPay</key>
-      <itemName>of which interest</itemName>
+      <itemName>dont intérêts</itemName>
    </item>
    <item>
       <key>princPay</key>
-      <itemName>of which principal</itemName>
+      <itemName>dont principal</itemName>
    </item>
    <item>
       <key>transS</key>
-      <itemName>Total expenditures</itemName>
+      <itemName>Dépenses totales</itemName>
       <eval>VAL[*,govAcc,consum,*,*,V]+VAL[*,govAcc,Invest,*,*,V]+VAL[*,govAcc,adpInv,*,*,V]
            +VAL[*,govAcc,transS,*,*,V]+VAL[*,govAcc,Saving,*,*,V]+VAL[*,govAcc,debpay,*,*,V]</eval>
    </item>
    <item>
       <key>taxRev</key>
-      <itemName>Tax income</itemName>
+      <itemName>Recettes fiscales</itemName>
    </item>
    <item>
       <key>facRev</key>
-      <itemName>Factor income</itemName>
+      <itemName>Revenu des facteurs</itemName>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Non-Tax contributions</itemName>
+      <itemName>Recettes non fiscales</itemName>
    </item>
    <item>
       <key>Borrow</key>
-      <itemName>New debt</itemName>
+      <itemName>Nouvelle dette</itemName>
    </item>
    <item>
       <key>PrimaryBal</key>
-      <itemName>Primary balance</itemName>
+      <itemName>Solde primaire</itemName>
    </item>
    <item>
       <key>FiscalBal</key>
-      <itemName>Fiscal balance</itemName>
+      <itemName>Solde budgétaire</itemName>
    </item>
    <item>
       <key>govBal</key>
-      <itemName>Government balance</itemName>
+      <itemName>Solde public</itemName>
    </item>
    <item>
       <key>Borrow</key>
-      <itemName>Additional debt</itemName>
+      <itemName>Dette supplémentaire</itemName>
       <eval>-VAL[*,govAcc,FiscalBal,*,*,V]</eval>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Government account, per capita</name>
-   <clone>Government account</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Compte de l'État, par habitant</name>
+   <clone>Compte de l'État</clone>
    <dim5Sel>V</dim5Sel>
    <!-- region,activity,product,year,scen,d5,d6 -->
    <evalAll>%VAL%/VAL[*,tot,pop,*,*,V]*1000</evalAll>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Government account, line chart, scenarios</name>
-   <clone>Government account</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Compte de l'État, graphique linéaire, scénarios</name>
+   <clone>Compte de l'État</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Enterprise account</name>
+   <theme>Comptes nationaux</theme>
+   <name>Compte des entreprises</name>
    <activitySel>(?i)EntAcc_REGEX</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1426,55 +1426,55 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>Entry</key>
-      <itemName>Enterprise income</itemName>
+      <itemName>Revenu des entreprises</itemName>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfers received</itemName>
+      <itemName>Transferts reçus</itemName>
    </item>
    <item>
       <key>facty</key>
-      <itemName>Factor income</itemName>
+      <itemName>Revenu des facteurs</itemName>
    </item>
    <item>
       <key>debtPay</key>
-      <itemName>Interest on loans received</itemName>
+      <itemName>Intérêts reçus sur prêts</itemName>
    </item>
    <item>
       <key>borrow</key>
-      <itemName>New loans</itemName>
+      <itemName>Nouveaux prêts</itemName>
    </item>
    <item>
       <key>save</key>
-      <itemName>Enterprise savings</itemName>
+      <itemName>Épargne des entreprises</itemName>
    </item>
    <item>
       <key>transS</key>
-      <itemName>Transfer expenditures</itemName>
+      <itemName>Dépenses de transferts</itemName>
    </item>
    <item>
       <key>tax</key>
-      <itemName>Cooperate tax</itemName>
+      <itemName>Impôt sur les sociétés</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Enterprise account, per capita</name>
-   <clone>Enterprise account</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Compte des entreprises, par habitant</name>
+   <clone>Compte des entreprises</clone>
    <!-- region,activity,product,year,scen,d5,d6 -->
    <evalAll>VAL/VAL[*,tot,pop,*,*,V]*1000</evalAll>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Enterprise account, line chart, scenarios</name>
-   <clone>Enterprise account</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Compte des entreprises, graphique linéaire, scénarios</name>
+   <clone>Compte des entreprises</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Household accounts</name>
+   <theme>Comptes nationaux</theme>
+   <name>Comptes des ménages</name>
    <activitySel>h</activitySel>
    <activityText>households</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1485,44 +1485,44 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>income</key>
-      <itemName>Household income</itemName>
+      <itemName>Revenu des ménages</itemName>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfers received</itemName>
+      <itemName>Transferts reçus</itemName>
    </item>
    <item>
       <key>facty</key>
-      <itemName>Factor income</itemName>
+      <itemName>Revenu des facteurs</itemName>
    </item>
    <item>
       <key>debtPay</key>
-      <itemName>Interest on loans</itemName>
+      <itemName>Intérêts sur prêts</itemName>
    </item>
    <item>
       <key>savh</key>
-      <itemName>Savings</itemName>
+      <itemName>Épargne</itemName>
    </item>
    <item>
       <key>consum</key>
-      <itemName>Consumption</itemName>
+      <itemName>Consommation</itemName>
    </item>
    <item>
       <key>transS</key>
-      <itemName>Transfer expenditures</itemName>
+      <itemName>Dépenses de transferts</itemName>
    </item>
    <item>
       <key>tax</key>
-      <itemName>Personal income tax</itemName>
+      <itemName>Impôt sur le revenu des personnes</itemName>
    </item>
    <item>
       <key>New loans</key>
-      <itemName>Borrow</itemName>
+      <itemName>Emprunts</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Row account</name>
+   <theme>Comptes nationaux</theme>
+   <name>Compte du reste du monde</name>
    <activitySel>(?i)RowAcc_REGEX</activitySel>
    <activityText>Rest of the World</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1533,51 +1533,51 @@
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <item>
       <key>bot</key>
-      <itemName>-B.o.T.</itemName>
+      <itemName>-Balance commerciale</itemName>
    </item>
    <item>
       <key>debtPay</key>
-      <itemName>Interest and principal on R.o.W. loans</itemName>
+      <itemName>Intérêts et principal des prêts du reste du monde</itemName>
    </item>
    <item>
       <key>transY</key>
-      <itemName>Transfers to R.o.W.</itemName>
+      <itemName>Transferts au reste du monde</itemName>
    </item>
    <item>
       <key>facty</key>
-      <itemName>Factor income by R.o.W.</itemName>
+      <itemName>Revenu des facteurs du reste du monde</itemName>
    </item>
    <item>
       <key>savf</key>
-      <itemName>R.o.W. contributions to investments</itemName>
+      <itemName>Contribution du reste du monde aux investissements</itemName>
    </item>
    <item>
       <key>transS</key>
-      <itemName>Transfer fom R.o.W.</itemName>
+      <itemName>Transferts du reste du monde</itemName>
    </item>
    <item>
       <key>borrow</key>
-      <itemName>New loans by R.o.W.</itemName>
+      <itemName>Nouveaux prêts du reste du monde</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Household accounts, per capita</name>
-   <clone>Household accounts</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Comptes des ménages, par habitant</name>
+   <clone>Comptes des ménages</clone>
    <!-- region,activity,product,year,scen,d5,d6 -->
    <evalAll>VAL/VAL[*,*,pop,*,*,V]*1000</evalAll>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Household accounts, line chart, scenarios</name>
-   <clone>Household accounts</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Comptes des ménages, graphique linéaire, scénarios</name>
+   <clone>Comptes des ménages</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Tax income</name>
+   <theme>Comptes nationaux</theme>
+   <name>Recettes fiscales</name>
    <activitySel>(?i)GovAcc_REGEX</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1588,42 +1588,42 @@
 
    <item>
       <key>TaxRev</key>
-      <itemName>Tax income</itemName>
+      <itemName>Recettes fiscales</itemName>
    </item>
-      <item><key>emixp</key><itemName>Emisison taxes on production</itemName></item>
-      <item><key>FacLand</key><itemName>Land Factor Tax</itemName></item>
-      <item><key>FacLab</key><itemName>Labor Factor Tax</itemName></item>
-      <item><key>FacCap</key><itemName>Capital Factor Tax</itemName></item>
-      <item><key>psb</key><itemName>Production Subsidies</itemName></item>
-      <item><key>Prd</key><itemName>Production Taxes</itemName></item>
-      <item><key>Phn</key><itemName>Phantom Tax to calibrate activity shares</itemName></item>
-      <item><key>Exp</key><itemName>Export Taxes</itemName></item>
-      <item><key>Imp</key><itemName>Import Taxes</itemName></item>
-      <item><key>Emi</key><itemName>Emission Taxes on commodity use</itemName></item>
-      <item><key>Pit</key><itemName>Personal income tax</itemName></item>
-      <item><key>Cit</key><itemName>Corporate income tax</itemName></item>
-      <item><key>VatDom</key><itemName>VAT on domestic goods</itemName></item>
-      <item><key>VatImp</key><itemName>VAT on imported goods</itemName></item>
-      <item><key>Paf</key><itemName>Agent specific sales tax</itemName></item>
+      <item><key>emixp</key><itemName>Taxes sur les émissions de la production</itemName></item>
+      <item><key>FacLand</key><itemName>Taxe sur le facteur terre</itemName></item>
+      <item><key>FacLab</key><itemName>Taxe sur le facteur travail</itemName></item>
+      <item><key>FacCap</key><itemName>Taxe sur le facteur capital</itemName></item>
+      <item><key>psb</key><itemName>Subventions à la production</itemName></item>
+      <item><key>Prd</key><itemName>Taxes sur la production</itemName></item>
+      <item><key>Phn</key><itemName>Taxe fictive de calibrage des parts d'activité</itemName></item>
+      <item><key>Exp</key><itemName>Taxes à l'exportation</itemName></item>
+      <item><key>Imp</key><itemName>Taxes à l'importation</itemName></item>
+      <item><key>Emi</key><itemName>Taxes sur les émissions liées à l'utilisation des produits</itemName></item>
+      <item><key>Pit</key><itemName>Impôt sur le revenu des personnes</itemName></item>
+      <item><key>Cit</key><itemName>Impôt sur les sociétés</itemName></item>
+      <item><key>VatDom</key><itemName>TVA sur les biens nationaux</itemName></item>
+      <item><key>VatImp</key><itemName>TVA sur les biens importés</itemName></item>
+      <item><key>Paf</key><itemName>Taxe sur les ventes propre à chaque agent</itemName></item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Tax income, per capita</name>
-   <clone>Tax income</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Recettes fiscales, par habitant</name>
+   <clone>Recettes fiscales</clone>
    <!-- region,activity,product,year,scen,d5,d6 -->
     <evalAll>VAL/VAL[*,tot,pop,*,*,V]*1000</evalAll>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Tax income, line chart, scenarios</name>
-   <clone>Tax income</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Recettes fiscales, graphique linéaire, scénarios</name>
+   <clone>Recettes fiscales</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Capital stock and depreciation</name>
+   <theme>Comptes nationaux</theme>
+   <name>Stock de capital et amortissement</name>
    <activitySel>tot</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1636,32 +1636,32 @@
 
    <item>
       <key>kStock</key>
-      <itemName>Capital stock</itemName>
+      <itemName>Stock de capital</itemName>
    </item>
    <item>
       <key>depr</key>
-      <itemName>Depreciation</itemName>
+      <itemName>Amortissement</itemName>
    </item>
    <item>
       <key>deprRate</key>
-      <itemName>Depreciation rate</itemName>
+      <itemName>Taux d'amortissement</itemName>
    </item>
    <item>
       <key>trEntAvg</key>
-      <itemName>Return to capital rate</itemName>
+      <itemName>Taux de rendement du capital</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Capital stock and depreciation, line chart, scenarios</name>
-   <clone>Capital stock and depreciation</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Stock de capital et amortissement, graphique linéaire, scénarios</name>
+   <clone>Stock de capital et amortissement</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <compareMode>VALUE</compareMode>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Savings</name>
+   <theme>Comptes nationaux</theme>
+   <name>Épargne</name>
    <activitySel>tot</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1674,38 +1674,38 @@
 
    <item>
       <key>sav</key>
-      <itemName>Total savings</itemName>
+      <itemName>Épargne totale</itemName>
    </item>
    <item>
       <key>savh</key>
-      <itemName>Household savings</itemName>
+      <itemName>Épargne des ménages</itemName>
    </item>
    <item>
       <key>savg</key>
-      <itemName>Government savings</itemName>
+      <itemName>Épargne publique</itemName>
       <longtext>Model variable: savg</longtext>
    </item>
    <item>
       <key>save</key>
-      <itemName>Enterprise savings</itemName>
+      <itemName>Épargne des entreprises</itemName>
    </item>
    <item>
       <key>savf</key>
-      <itemName>Foreign savings</itemName>
+      <itemName>Épargne étrangère</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Savings, comparison across scenario</name>
-   <clone>Savings</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Épargne, comparaison des scénarios</name>
+   <clone>Épargne</clone>
    <defpivot>rows=scenarios;columns=years;columnGroup=items;</defpivot>
    <compareMode>ONLY_PERCENT</compareMode>
    <compareDim>Scenarios</compareDim>
    <defView>Line chart</defView>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Debt</name>
+   <theme>Comptes nationaux</theme>
+   <name>Dette</name>
    <activitySel>tot</activitySel>
    <activityText>hide</activityText>
    <dim5Sel>V</dim5Sel>
@@ -1718,66 +1718,66 @@
 
    <item>
       <key>debtStkD</key>
-      <itemName>Domestic debt stock</itemName>
+      <itemName>Encours de la dette intérieure</itemName>
    </item>
    <item>
       <key>DebtStkF</key>
-      <itemName>Foreign debt stock</itemName>
+      <itemName>Encours de la dette extérieure</itemName>
    </item>
    <item>
       <key>DebtStkT</key>
-      <itemName>Total debt stock</itemName>
+      <itemName>Encours total de la dette</itemName>
    </item>
    <item>
       <key>debtGDP</key>
-      <itemName>Debt over GDP</itemName>
+      <itemName>Dette rapportée au PIB</itemName>
    </item>
    <item>
       <key>debtPay</key>
-      <itemName>Payments to lenders</itemName>
+      <itemName>Paiements aux prêteurs</itemName>
    </item>
    <item>
       <key>debtNewT</key>
-      <itemName>New debt</itemName>
+      <itemName>Nouvelle dette</itemName>
    </item>
    <item>
       <key>fundPricP</key>
-      <itemName>Average returns to savings (1=benchmark)</itemName>
+      <itemName>Rendement moyen de l'épargne (1 = année de base)</itemName>
    </item>
    <item>
       <key>Rorc</key>
-      <itemName>Returns to investments</itemName>
+      <itemName>Rendement des investissements</itemName>
       <longtext>Returns to capital, normalized with price index of investments, minus depreciation rate</longtext>
       <unit>%</unit>
    </item>
    <item>
       <key>debtIntF</key>
-      <itemName>Interest rate on foreign debt (%)</itemName>
+      <itemName>Taux d'intérêt de la dette extérieure (%)</itemName>
    </item>
    <item>
       <key>debtIntD</key>
-      <itemName>Interest rate on domestic debt (%)</itemName>
+      <itemName>Taux d'intérêt de la dette intérieure (%)</itemName>
    </item>
    <item>
       <key>rdebtStkD</key>
-      <itemName>Repayment rate on domestic debt (%)</itemName>
+      <itemName>Taux de remboursement de la dette intérieure (%)</itemName>
    </item>
    <item>
       <key>rdebtStkF</key>
-      <itemName>Repayment rate on foreign debt (%)</itemName>
+      <itemName>Taux de remboursement de la dette extérieure (%)</itemName>
    </item>
 </table>
 <table>
-   <theme>National accounts</theme>
-   <name>Debt, line chart, scenario comparison</name>
-   <clone>Debt</clone>
+   <theme>Comptes nationaux</theme>
+   <name>Dette, graphique linéaire, comparaison des scénarios</name>
+   <clone>Dette</clone>
    <defpivot>rows=scenarios;columns=years;</defpivot>
    <defView>Line chart</defView>
 </table>
 
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, cost</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, coûts</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>prod,sumTx,fp,ftx,ptx,psb,tot</productSel>
    <productText>Cost and taxes</productText>
@@ -1789,8 +1789,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, GDP contribution</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, contribution au PIB</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>gdp-cont_REGEX</productSel>
    <productText>Cost and taxes</productText>
@@ -1806,8 +1806,8 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, VA shares</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, parts de la VA</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>va-agg_REGEX</productSel>
    <productText>Cost and taxes</productText>
@@ -1822,8 +1822,8 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, depreciation</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, amortissement</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>depr_regex</productSel>
    <activitySel>act</activitySel>
@@ -1833,17 +1833,17 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=years;</defpivot>
    <item>
          <key>Q</key>
-         <itemName>Depreciated capital</itemName>
+         <itemName>Capital amorti</itemName>
    </item>
    <item>
          <key>V</key>
-         <itemName>Value of depreciation</itemName>
+         <itemName>Valeur de l'amortissement</itemName>
    </item>
 
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, output per unit of land</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, production par unité de terre</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>yieldLnd_REGEX</productSel>
    <productText>hide</productText>
@@ -1857,29 +1857,29 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, cost, deflated</name>
-   <clone>Sectors, cost</clone>
+   <theme>Secteurs</theme>
+   <name>Secteurs, coûts, déflatés</name>
+   <clone>Secteurs, coûts</clone>
    <itemDim>Dim5</itemDim>
    <item>
          <key>P</key>
-         <itemName>GDP price index</itemName>
+         <itemName>Indice des prix du PIB</itemName>
          <eval>VAL[*,tot,gdpMP,*,*,P]</eval>
    </item>
    <item>
          <key>P</key>
-         <itemName>Real wages</itemName>
+         <itemName>Salaires réels</itemName>
          <eval>VAL/VAL[*,tot,gdpMP,*,*,P]</eval>
    </item>
    <item>
          <key>P</key>
-         <itemName>Nominal wages</itemName>
+         <itemName>Salaires nominaux</itemName>
    </item>
 </table>
 <table>
-   <theme>Sectors</theme>
+   <theme>Secteurs</theme>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
-   <name>Sectors, cost, by sector aggregate</name>
+   <name>Secteurs, coûts, par agrégat sectoriel</name>
    <productSel>prod,sumTx,fp,ftx,ptx,psb,tot</productSel>
    <productText>Cost and taxes</productText>
    <activitySel>aagr</activitySel>
@@ -1890,8 +1890,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sector aggregates: output,va, line chart, scenario comparison</name>
+   <theme>Secteurs</theme>
+   <name>Agrégats sectoriels : production, VA, graphique linéaire, comparaison des scénarios</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productText>hide</productText>
    <activitySel>aagr</activitySel>
@@ -1907,12 +1907,12 @@
    </item>
    <item>
        <key>va</key>
-       <itemName>Value added</itemName>
+       <itemName>Valeur ajoutée</itemName>
    </item>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sector aggregates: output,va, line chart, scenario comparison</name>
+   <theme>Secteurs</theme>
+   <name>Agrégats sectoriels : production, VA, graphique linéaire, comparaison des scénarios</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productText>hide</productText>
    <activitySel>aagr</activitySel>
@@ -1928,13 +1928,13 @@
    </item>
    <item>
        <key>va</key>
-       <itemName>Value added</itemName>
+       <itemName>Valeur ajoutée</itemName>
    </item>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sector aggregates: output,va, bar chart, one year</name>
-   <clone>Sector aggregates: output,va, line chart, scenario comparison</clone>
+   <theme>Secteurs</theme>
+   <name>Agrégats sectoriels : production, VA, histogramme, une année</name>
+   <clone>Agrégats sectoriels : production, VA, graphique linéaire, comparaison des scénarios</clone>
    <defpivot>rows=scenarios;columns=product;columnGroup=activity;</defpivot>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <compareMode>ONLY_PERCENT</compareMode>
@@ -1949,8 +1949,8 @@
    <barChartDrawOutline>true</barChartDrawOutline>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sector aggregates: factor use, line chart, scenario comparison</name>
+   <theme>Secteurs</theme>
+   <name>Agrégats sectoriels : utilisation des facteurs, graphique linéaire, comparaison des scénarios</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productText>Factors</productText>
    <productSel>fp</productSel>
@@ -1964,9 +1964,9 @@
    <autoRangeIncludesZero>false</autoRangeIncludesZero>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sector aggregates: factor use, bar chart, one year</name>
-   <clone>Sector aggregates: factor use, line chart, scenario comparison</clone>
+   <theme>Secteurs</theme>
+   <name>Agrégats sectoriels : utilisation des facteurs, histogramme, une année</name>
+   <clone>Agrégats sectoriels : utilisation des facteurs, graphique linéaire, comparaison des scénarios</clone>
    <defpivot>rows=scenarios;columns=product;columnGroup=activity;</defpivot>
    <compareMode>ONLY_PERCENT</compareMode>
    <compareDim>Scenarios</compareDim>
@@ -1981,39 +1981,39 @@
    <barChartmaxPlots>10</barChartmaxPlots>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Broad sector aggregates: output,va, line chart, scenario comparison</name>
-   <clone>Sector aggregates: output,va, line chart, scenario comparison</clone>
+   <theme>Secteurs</theme>
+   <name>Grands agrégats sectoriels : production, VA, graphique linéaire, comparaison des scénarios</name>
+   <clone>Agrégats sectoriels : production, VA, graphique linéaire, comparaison des scénarios</clone>
    <activitySel>actAgg</activitySel>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Broad sector aggregate: output,va, bar chart, one year</name>
-   <clone>Sector aggregates: output,va, bar chart, one year</clone>
+   <theme>Secteurs</theme>
+   <name>Grands agrégats sectoriels : production, VA, histogramme, une année</name>
+   <clone>Agrégats sectoriels : production, VA, histogramme, une année</clone>
    <activitySel>actAgg</activitySel>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Broad sector aggregates: factor use, line chart, scenario comparison</name>
-   <clone>Sector aggregates: factor use, line chart, scenario comparison</clone>
+   <theme>Secteurs</theme>
+   <name>Grands agrégats sectoriels : utilisation des facteurs, graphique linéaire, comparaison des scénarios</name>
+   <clone>Agrégats sectoriels : utilisation des facteurs, graphique linéaire, comparaison des scénarios</clone>
    <activitySel>actAgg</activitySel>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Broad sector aggregates: factor use, bar chart, one year</name>
-   <clone>Sector aggregates: factor use, bar chart, one year</clone>
+   <theme>Secteurs</theme>
+   <name>Grands agrégats sectoriels : utilisation des facteurs, histogramme, une année</name>
+   <clone>Agrégats sectoriels : utilisation des facteurs, histogramme, une année</clone>
    <activitySel>actAgg</activitySel>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, cost, time series</name>
-   <clone>Sectors, cost</clone>
+   <theme>Secteurs</theme>
+   <name>Secteurs, coûts, séries temporelles</name>
+   <clone>Secteurs, coûts</clone>
    <defpivot>rows=products;columnGroups=scenario;columns=Years;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, cost shares</name>
-   <clone>Sectors, cost</clone>
+   <theme>Secteurs</theme>
+   <name>Secteurs, parts des coûts</name>
+   <clone>Secteurs, coûts</clone>
    <itemDim>Dim5</itemDim>
    <item>
       <key>V</key>
@@ -2021,14 +2021,14 @@
    </item>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, cost shares, time series</name>
-   <clone>Sectors, cost shares</clone>
+   <theme>Secteurs</theme>
+   <name>Secteurs, parts des coûts, séries temporelles</name>
+   <clone>Secteurs, parts des coûts</clone>
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, tech nests</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, emboîtements technologiques</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>fppar</productSel>
    <productText>Tech nests</productText>
@@ -2041,9 +2041,9 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, tech nests as cost shares</name>
-   <clone>Sectors, tech nests</clone>
+   <theme>Secteurs</theme>
+   <name>Secteurs, emboîtements technologiques en parts des coûts</name>
+   <clone>Secteurs, emboîtements technologiques</clone>
    <itemDim>Dim5</itemDim>
    <item>
       <key>V</key>
@@ -2051,8 +2051,8 @@
    </item>
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, make matrix</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, matrice de production (make)</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>act</productSel>
    <productText>Activities</productText>
@@ -2065,8 +2065,8 @@
 
 </table>
 <table>
-   <theme>Sectors</theme>
-   <name>Sectors, endoTech</name>
+   <theme>Secteurs</theme>
+   <name>Secteurs, progrès technique endogène</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <activitySel>act</activitySel>
    <activityText>Activities</activityText>
@@ -2076,23 +2076,23 @@
    <defpivot>rows=product;columnGroups=scenario;</defpivot>
    <item>
          <key>inn</key>
-         <itemName>Number of new innovations</itemName>
+         <itemName>Nombre de nouvelles innovations</itemName>
    </item>
    <item>
          <key>obsol</key>
-         <itemName>Number of obsolete innovations</itemName>
+         <itemName>Nombre d'innovations obsolètes</itemName>
    </item>
    <item>
          <key>xrd</key>
-         <itemName>R and D effort</itemName>
+         <itemName>Effort de R&amp;D</itemName>
    </item>
    <item>
          <key>nVar</key>
-         <itemName># of varieties</itemName>
+         <itemName>Nombre de variétés</itemName>
    </item>
    <item>
          <key>tpRd</key>
-         <itemName>R and D triggered t.p.</itemName>
+         <itemName>Progrès technique induit par la R&amp;D</itemName>
    </item>
    <item>
          <key>xp</key>
@@ -2114,19 +2114,19 @@
 </table>
 
 <table>
-   <clone>Household accounts</clone>
-   <theme>Household</theme>
-   <name>Household account</name>
+   <clone>Comptes des ménages</clone>
+   <theme>Ménages</theme>
+   <name>Compte des ménages</name>
 </table>
 <table>
-   <clone>Household accounts, per capita</clone>
-   <theme>Household</theme>
-   <name>Household account, per capita</name>
+   <clone>Comptes des ménages, par habitant</clone>
+   <theme>Ménages</theme>
+   <name>Compte des ménages, par habitant</name>
 </table>
 <table>
-   <clone>Household accounts</clone>
-   <theme>Household</theme>
-   <name>Household account, normalized, line chart</name>
+   <clone>Comptes des ménages</clone>
+   <theme>Ménages</theme>
+   <name>Compte des ménages, normalisé, graphique linéaire</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -2134,16 +2134,16 @@
    <compareDim>Years</compareDim>
 </table>
 <table>
-   <clone>Household accounts</clone>
-   <theme>Household</theme>
-   <name>Household account, line chart, scenario comparison</name>
+   <clone>Comptes des ménages</clone>
+   <theme>Ménages</theme>
+   <name>Compte des ménages, graphique linéaire, comparaison des scénarios</name>
    <defpivot>rows=sceanarios;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household expenditures</name>
+   <theme>Ménages</theme>
+   <name>Dépenses des ménages</name>
    <productSel>prod,inv,dtx,row,tot</productSel>
    <productText>Expenditures</productText>
    <activitySel>h</activitySel>
@@ -2155,8 +2155,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household consumption</name>
+   <theme>Ménages</theme>
+   <name>Consommation des ménages</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>prod</productSel>
    <productText>Products and taxes</productText>
@@ -2168,8 +2168,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household nutrients</name>
+   <theme>Ménages</theme>
+   <name>Nutriments des ménages</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>nutr</productSel>
    <productText>nutrients</productText>
@@ -2183,9 +2183,9 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Household</theme>
+   <theme>Ménages</theme>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
-   <name>Household consumption of k-bundles</name>
+   <name>Consommation des ménages par agrégat (k-bundles)</name>
    <productSel>k</productSel>
    <productText>Product bundles</productText>
    <activitySel>h</activitySel>
@@ -2197,10 +2197,10 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household consumption, per capita</name>
+   <theme>Ménages</theme>
+   <name>Consommation des ménages, par habitant</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
-   <clone>Household consumption</clone>
+   <clone>Consommation des ménages</clone>
    <itemDim>Dim5</itemDim>
    <item>
        <key>V</key>
@@ -2209,8 +2209,8 @@
    </item>
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household budget shares</name>
+   <theme>Ménages</theme>
+   <name>Coefficients budgétaires des ménages</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>prod</productSel>
    <productText>Products</productText>
@@ -2228,14 +2228,14 @@
 
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household expenditures, time series</name>
-   <clone>Household expenditures</clone>
+   <theme>Ménages</theme>
+   <name>Dépenses des ménages, séries temporelles</name>
+   <clone>Dépenses des ménages</clone>
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household income</name>
+   <theme>Ménages</theme>
+   <name>Revenu des ménages</name>
    <productSel>h</productSel>
    <productText>Households</productText>
    <activitySel>^(f-|e-|g-|w-|tot).*_REGEX</activitySel>
@@ -2248,20 +2248,20 @@
 
 </table>
 <table>
-   <theme>Household</theme>
-   <name>Household income, time series</name>
-   <clone>Household income</clone>
+   <theme>Ménages</theme>
+   <name>Revenu des ménages, séries temporelles</name>
+   <clone>Revenu des ménages</clone>
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <clone>Government account</clone>
-   <theme>Government</theme>
-   <name>Government account</name>
+   <clone>Compte de l'État</clone>
+   <theme>État</theme>
+   <name>Compte de l'État</name>
 </table>
 <table>
-   <clone>Government account</clone>
-   <theme>Government</theme>
-   <name>Government account, normalized, line chart</name>
+   <clone>Compte de l'État</clone>
+   <theme>État</theme>
+   <name>Compte de l'État, normalisé, graphique linéaire</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -2269,16 +2269,16 @@
    <compareDim>Years</compareDim>
 </table>
 <table>
-   <clone>Government account</clone>
-   <theme>Government</theme>
-   <name>Government account, line chart, scenario comparison</name>
+   <clone>Compte de l'État</clone>
+   <theme>État</theme>
+   <name>Compte de l'État, graphique linéaire, comparaison des scénarios</name>
    <defpivot>rows=sceanarios;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
 </table>
 <table>
-   <theme>Government</theme>
-   <name>Government consumption</name>
+   <theme>État</theme>
+   <name>Consommation publique</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>prod</productSel>
    <productText>Products</productText>
@@ -2289,8 +2289,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Government</theme>
-   <name>Government income</name>
+   <theme>État</theme>
+   <name>Revenu de l'État</name>
    <productSel>gov</productSel>
    <productText>hide</productText>
    <activitySel>^(t-|e-|i-|w-|tot).*_REGEX</activitySel>
@@ -2303,20 +2303,20 @@
 
 </table>
 <table>
-   <clone>Tax income</clone>
-   <theme>Taxes</theme>
-   <name>Taxes, overview</name>
+   <clone>Recettes fiscales</clone>
+   <theme>Impôts et taxes</theme>
+   <name>Impôts et taxes, vue d'ensemble</name>
 </table>
 <table>
-   <clone>Tax income</clone>
-   <theme>Taxes</theme>
-   <name>Taxes, overview, line chart</name>
+   <clone>Recettes fiscales</clone>
+   <theme>Impôts et taxes</theme>
+   <name>Impôts et taxes, vue d'ensemble, graphique linéaire</name>
    <defview>Line chart</defview>
    <defpivot>rows=scenarios;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Taxes</theme>
-   <name>Product related taxes</name>
+   <theme>Impôts et taxes</theme>
+   <name>Taxes sur les produits</name>
    <productSel>stx,mtx,etx,ctx</productSel>
    <productText>Tax type</productText>
    <activitySel>prod</activitySel>
@@ -2327,8 +2327,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
 </table>
 <table>
-   <theme>Taxes</theme>
-   <name>Factor related taxes</name>
+   <theme>Impôts et taxes</theme>
+   <name>Taxes sur les facteurs</name>
    <productSel>ftx</productSel>
    <productText>Tax types</productText>
    <activitySel>act</activitySel>
@@ -2342,8 +2342,8 @@
 
 </table>
 <table>
-   <theme>Taxes</theme>
-   <name>Production related taxes and subsidies</name>
+   <theme>Impôts et taxes</theme>
+   <name>Taxes et subventions sur la production</name>
    <productSel>ptx,psb,phn</productSel>
    <productText>Tax type</productText>
    <activitySel>act</activitySel>
@@ -2357,8 +2357,8 @@
 </table>
 
 <table>
-   <theme>Factor markets</theme>
-   <name>Economy wide factor markets</name>
+   <theme>Marchés des facteurs</theme>
+   <name>Marchés des facteurs de l'ensemble de l'économie</name>
    <activitySel>tot</activitySel>
    <activityText>hide</activityText>
    <productSel>fp</productSel>
@@ -2370,9 +2370,9 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Factor markets</theme>
-   <clone>Economy wide factor markets</clone>
-   <name>Economy wide factor markets, normalized, line chart</name>
+   <theme>Marchés des facteurs</theme>
+   <clone>Marchés des facteurs de l'ensemble de l'économie</clone>
+   <name>Marchés des facteurs de l'ensemble de l'économie, normalisés, graphique linéaire</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -2380,17 +2380,17 @@
    <compareDim>Years</compareDim>
 </table>
 <table>
-   <theme>Factor markets</theme>
-   <clone>Economy wide factor markets</clone>
-   <name>Economy wide factor markets, line chart, scenario comparison</name>
+   <theme>Marchés des facteurs</theme>
+   <clone>Marchés des facteurs de l'ensemble de l'économie</clone>
+   <name>Marchés des facteurs de l'ensemble de l'économie, graphique linéaire, comparaison des scénarios</name>
    <defpivot>rows=scenarios;columns=years;columnGroup=dim5;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>true</showAxisTitles>
    <autoRangeIncludesZero>false</autoRangeIncludesZero>
 </table>
 <table>
-   <theme>Markets</theme>
-   <name>Output, Domestic sales, Imports, Exports</name>
+   <theme>Marchés</theme>
+   <name>Production, ventes intérieures, importations, exportations</name>
    <productSel>prod</productSel>
    <productText>Products</productText>
    <itemDim>activity</itemDim>
@@ -2400,30 +2400,30 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activities;</defpivot>
    <item>
        <key>Output</key>
-       <itemName>Domestic output</itemName>
+       <itemName>Production nationale</itemName>
        <longText>Domestic sales and exports</longText>
    </item>
    <item>
        <key>exp</key>
-       <itemName>Exports</itemName>
+       <itemName>Exportations</itemName>
    </item>
    <item>
        <key>dms</key>
-       <itemName>Domestic sales</itemName>
+       <itemName>Ventes intérieures</itemName>
    </item>
    <item>
        <key>imp</key>
-       <itemName>Imports</itemName>
+       <itemName>Importations</itemName>
    </item>
    <item>
        <key>mrkApp</key>
-       <itemName>Market appearances</itemName>
+       <itemName>Emplois sur le marché</itemName>
        <longText>Domestic sales and imports</longText>
    </item>
 </table>
 <table>
-   <theme>Markets</theme>
-   <name>GDP by product</name>
+   <theme>Marchés</theme>
+   <name>PIB par produit</name>
    <productSel>prod</productSel>
    <productText>Products</productText>
    <itemDim>activity</itemDim>
@@ -2433,12 +2433,12 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
    <item>
        <key>gdpmp</key>
-       <itemName>GDP</itemName>
+       <itemName>PIB</itemName>
    </item>
 </table>
 <table>
-   <theme>Markets</theme>
-   <name>Armington decomposition, margin inclusive, VAT tax</name>
+   <theme>Marchés</theme>
+   <name>Décomposition d'Armington, marges et TVA comprises</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>prod</productSel>
    <productText>Products</productText>
@@ -2448,20 +2448,20 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activity,dim5;</defpivot>
    <item>
        <key>impM</key>
-       <itemName>Imports</itemName>
+       <itemName>Importations</itemName>
    </item>
    <item>
        <key>domM</key>
-       <itemName>Domestic origin</itemName>
+       <itemName>Origine nationale</itemName>
    </item>
    <item>
        <key>arm</key>
-       <itemName>Sum</itemName>
+       <itemName>Total</itemName>
    </item>
 </table>
 <table>
-   <theme>Markets</theme>
-   <name>Domestic and import demand, margin exclusive and margins</name>
+   <theme>Marchés</theme>
+   <name>Demande nationale et importée, hors marges et marges</name>
    <productSel>prod</productSel>
    <productText>Products</productText>
    <itemDim>activity</itemDim>
@@ -2471,24 +2471,24 @@
    <defpivot>rows=products;columnGroups=scenario;columns=activity,dim5;</defpivot>
    <item>
        <key>imp</key>
-       <itemName>Imports</itemName>
+       <itemName>Importations</itemName>
    </item>
    <item>
        <key>impMrg</key>
-       <itemName>Import margin</itemName>
+       <itemName>Marge sur importations</itemName>
    </item>
    <item>
        <key>domM</key>
-       <itemName>Domestic origin</itemName>
+       <itemName>Origine nationale</itemName>
    </item>
    <item>
        <key>domMrg</key>
-       <itemName>Domestic margin</itemName>
+       <itemName>Marge intérieure</itemName>
    </item>
 </table>
 <table>
-   <theme>Markets</theme>
-   <name>Demand at Agent prices</name>
+   <theme>Marchés</theme>
+   <name>Demande aux prix des agents</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>prod</productSel>
    <productText>Product</productText>
@@ -2500,8 +2500,8 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=products;</defpivot>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <name>Air emissions</name>
+   <theme>Émissions</theme>
+   <name>Émissions atmosphériques</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <activitySel>tot,aa</activitySel>
    <activityText>Emittors</activityText>
@@ -2515,8 +2515,8 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=products;</defpivot>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <name>Land use and carbon stock changes</name>
+   <theme>Émissions</theme>
+   <name>Utilisation des terres et variations du stock de carbone</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>lCov,tot</productSel>
    <productText>Land cover</productText>
@@ -2526,32 +2526,32 @@
    <defpivot>columns=Years;columnGroups=scenario;rows=products;</defpivot>
    <item>
        <key>ha</key>
-       <itemName>Area</itemName>
+       <itemName>Superficie</itemName>
        <unit>Mio ha</unit>
    </item>
    <item>
        <key>dc</key>
-       <itemName>Carbon stock change</itemName>
-       <unit>Mio t Carbon</unit>
+       <itemName>Variation du stock de carbone</itemName>
+       <unit>Mio t de carbone</unit>
    </item>
    <item>
        <key>c</key>
-       <itemName>Carbon stock</itemName>
-       <unit>Mio t Carbon</unit>
+       <itemName>Stock de carbone</itemName>
+       <unit>Mio t de carbone</unit>
    </item>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <clone>Land use and carbon stock changes</clone>
-   <name>Land use and carbon stock changes, map</name>
+   <theme>Émissions</theme>
+   <clone>Utilisation des terres et variations du stock de carbone</clone>
+   <name>Utilisation des terres et variations du stock de carbone, carte</name>
    <regionSel>raez</regionSel>
    <defview>map</defview>
    <coo>aez.zip</coo>
    <defpivot>columns=scenarios;rows=regions;</defpivot>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <name>Emissions by agents</name>
+   <theme>Émissions</theme>
+   <name>Émissions par agent</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <activitySel>aa</activitySel>
    <activityText>agents</activityText>
@@ -2564,8 +2564,8 @@
    <defpivot>rows=activities;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <name>Emissions by inventory</name>
+   <theme>Émissions</theme>
+   <name>Émissions par inventaire</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <activitySel>tot</activitySel>
    <activityText>hide</activityText>
@@ -2578,8 +2578,8 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <name>Emissions overview</name>
+   <theme>Émissions</theme>
+   <name>Émissions, vue d'ensemble</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <productSel>pollType</productSel>
    <productText>Emission sources</productText>
@@ -2592,31 +2592,31 @@
    <defpivot>rows=products;columnGroups=scenario;columns=years;</defpivot>
    <item>
        <key>tot</key>
-       <itemName>Emissions</itemName>
+       <itemName>Émissions</itemName>
        <unit>Mio t</unit>
    </item>
    <item>
        <key>int</key>
-       <itemName>Intensity per GDP</itemName>
+       <itemName>Intensité par unité de PIB</itemName>
        <eval>VAL*1000</eval>
-       <unit>t per Mio USD</unit>
+       <unit>t par Mio USD</unit>
    </item>
    <item>
        <key>tax</key>
-       <itemName>Carbon tax</itemName>
-       <unit>USD per ton</unit>
+       <itemName>Taxe carbone</itemName>
+       <unit>USD par tonne</unit>
        <eval>VAL/VAL[*,tot,usd,*,*,V]</eval>
    </item>
    <item>
        <key>tot</key>
-       <itemName>Per capita</itemName>
+       <itemName>Par habitant</itemName>
        <eval>VAL/VAL[*,tot,pop,*,*,V]*1000</eval>
    </item>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <clone>Emissions overview</clone>
-   <name>Emissions overview, line chart, normalized</name>
+   <theme>Émissions</theme>
+   <clone>Émissions, vue d'ensemble</clone>
+   <name>Émissions, vue d'ensemble, graphique linéaire, normalisées</name>
    <defpivot>rows=products;columns=years;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>false</showAxisTitles>
@@ -2625,18 +2625,18 @@
    <compareDim>Years</compareDim>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <clone>Emissions overview</clone>
-   <name>Emissions overview, line chart, scenario comparison</name>
+   <theme>Émissions</theme>
+   <clone>Émissions, vue d'ensemble</clone>
+   <name>Émissions, vue d'ensemble, graphique linéaire, comparaison des scénarios</name>
    <defpivot>rows=scenarios;columns=years;columnGroup=product;</defpivot>
    <defView>Line chart</defView>
    <showAxisTitles>true</showAxisTitles>
    <compareMode>VALUE</compareMode>
 </table>
 <table>
-   <theme>Emissions</theme>
-   <clone>Emissions overview</clone>
-   <name>Emissions overview, bar chart, scenario comparison, one year</name>
+   <theme>Émissions</theme>
+   <clone>Émissions, vue d'ensemble</clone>
+   <name>Émissions, vue d'ensemble, histogramme, comparaison des scénarios, une année</name>
    <defpivot>rows=items;columns=activity;columnGroup=scenarios;</defpivot>
    <defView>Bar chart</defView>
    <showAxisTitles>true</showAxisTitles>
@@ -2644,8 +2644,8 @@
    <compareDim>Scenarios</compareDim>
 </table>
 <table>
-   <theme>Model</theme>
-   <name>Solve diagnostics</name>
+   <theme>Modèle</theme>
+   <name>Diagnostics de résolution</name>
    <weights>VAL[*,tot,prob,*,*,V]</weights>
    <activitySel>mod_REGEX</activitySel>
    <activityText>hide</activityText>
@@ -2656,49 +2656,49 @@
    <defpivot>rows=scenarios;columnGroups=product;columns=dim5;</defpivot>
    <item>
        <key>nSolves</key>
-       <itemName>Repeated Solves</itemName>
+       <itemName>Résolutions répétées</itemName>
    </item>
    <item>
        <key>Resusd</key>
-       <itemName>Seconds used</itemName>
+       <itemName>Secondes utilisées</itemName>
    </item>
    <item>
        <key>Iterusd</key>
-       <itemName>Iteration used</itemName>
+       <itemName>Itérations utilisées</itemName>
    </item>
    <item>
        <key>ModStatus</key>
-       <itemName>Model status</itemName>
+       <itemName>Statut du modèle</itemName>
    </item>
    <item>
        <key>SolStatus</key>
-       <itemName>Solve status</itemName>
+       <itemName>Statut de la résolution</itemName>
    </item>
    <item>
        <key>Walras % of GDP</key>
-       <itemName>Walras check as % of GDP</itemName>
+       <itemName>Contrôle de Walras en % du PIB</itemName>
    </item>
    <item>
        <key>numInfes</key>
-       <itemName>Infeasibility count</itemName>
+       <itemName>Nombre d'infaisabilités</itemName>
    </item>
    <item>
        <key>sumInfes</key>
-       <itemName>Infeasibility sum</itemName>
+       <itemName>Somme des infaisabilités</itemName>
    </item>
    <item>
        <key>numequ</key>
-       <itemName>Equation count</itemName>
+       <itemName>Nombre d'équations</itemName>
    </item>
    <item>
        <key>numredef</key>
-       <itemName>Redefinition count</itemName>
+       <itemName>Nombre de redéfinitions</itemName>
    </item>
 
 </table>
 <table>
-   <theme>Build</theme>
-   <name>Column and row sums</name>
+   <theme>Construction</theme>
+   <name>Sommes des colonnes et des lignes</name>
    <dim5Sel>Sums_REGEX</dim5Sel>
    <dim5Text>hide</dim5Text>
    <productSel>FromDataCube</productSel>
@@ -2710,7 +2710,7 @@
    <hideEmptyRows>yes</hideEmptyRows>
 
    <item>
-       <itemName>target</itemName>
+       <itemName>cible</itemName>
        <key>target</key>
    </item>
    <item>
@@ -2718,20 +2718,20 @@
        <key>ce</key>
    </item>
    <item>
-       <itemName>% diff</itemName>
+       <itemName>écart en %</itemName>
        <key>target</key>
        <eval>(VAL[ce]-VAL[target])/VAL[target]*100</eval>
    </item>
    <item>
-       <itemName>Abs diff</itemName>
+       <itemName>écart absolu</itemName>
        <key>fixes</key>
        <eval>abs(VAL[ce]-VAL[target])</eval>
    </item>
 
 </table>
 <table>
-   <theme>Build</theme>
-   <name>SAM, before split</name>
+   <theme>Construction</theme>
+   <name>MCS, avant désagrégation</name>
    <dim5Sel>sam_REGEX</dim5Sel>
    <dim5Text>hide</dim5Text>
    <productSel>FromDataCube</productSel>
@@ -2743,11 +2743,11 @@
    <hideEmptyRows>yes</hideEmptyRows>
 
    <item>
-       <itemName>target</itemName>
+       <itemName>cible</itemName>
        <key>target</key>
    </item>
    <item>
-       <itemName>fixes</itemName>
+       <itemName>corrections</itemName>
        <key>fixes</key>
    </item>
    <item>
@@ -2755,20 +2755,20 @@
        <key>ce</key>
    </item>
    <item>
-       <itemName>% diff</itemName>
+       <itemName>écart en %</itemName>
        <key>target</key>
        <eval>(VAL[ce]-VAL[target])/VAL[target]*100</eval>
    </item>
    <item>
-       <itemName>Abs diff</itemName>
+       <itemName>écart absolu</itemName>
        <key>fixes</key>
        <eval>abs(VAL[ce]-VAL[target])</eval>
    </item>
 
 </table>
 <table>
-   <theme>Build</theme>
-   <name>SAM, split</name>
+   <theme>Construction</theme>
+   <name>MCS, désagrégée</name>
    <dim5Sel>sam_REGEX</dim5Sel>
    <dim5Text>hide</dim5Text>
    <productSel>FromDataCube</productSel>
@@ -2780,7 +2780,7 @@
    <hideEmptyRows>yes</hideEmptyRows>
 
    <item>
-       <itemName>target</itemName>
+       <itemName>cible</itemName>
        <key>dis</key>
    </item>
    <item>
@@ -2788,20 +2788,20 @@
        <key>fin</key>
    </item>
    <item>
-       <itemName>% diff</itemName>
+       <itemName>écart en %</itemName>
        <key>dis</key>
        <eval>(VAL[fin]-VAL[dis])/VAL[dis]*100</eval>
    </item>
    <item>
-       <itemName>Abs diff</itemName>
+       <itemName>écart absolu</itemName>
        <key>dis</key>
        <eval>abs(VAL[fin]-VAL[dis])</eval>
    </item>
 
 </table>
 <table>
-   <theme>Build</theme>
-   <name>SAM, split split cells, only</name>
+   <theme>Construction</theme>
+   <name>MCS, cellules désagrégées uniquement</name>
    <dim5Sel>sam_REGEX</dim5Sel>
    <dim5Text>hide</dim5Text>
    <productSel>FromDataCube</productSel>
@@ -2813,7 +2813,7 @@
    <hideEmptyRows>yes</hideEmptyRows>
 
    <item>
-       <itemName>target</itemName>
+       <itemName>cible</itemName>
        <key>disOnly</key>
    </item>
    <item>
@@ -2821,20 +2821,20 @@
        <key>finOnly</key>
    </item>
    <item>
-       <itemName>% diff</itemName>
+       <itemName>écart en %</itemName>
        <key>dis</key>
        <eval>(VAL[finOnly]-VAL[disOnly])/VAL[disOnly]*100</eval>
    </item>
    <item>
-       <itemName>Abs diff</itemName>
+       <itemName>écart absolu</itemName>
        <key>dis</key>
        <eval>abs(VAL[finOnly]-VAL[disOnly])</eval>
    </item>
 
 </table>
 <table>
-   <theme>Build</theme>
-   <name>Macro SAM</name>
+   <theme>Construction</theme>
+   <name>MCS macroéconomique</name>
    <dim5Sel>macSam_REGEX</dim5Sel>
    <dim5Text>hide</dim5Text>
    <productSel>FromDataCube</productSel>
@@ -2846,7 +2846,7 @@
    <hideEmptyRows>yes</hideEmptyRows>
 
    <item>
-       <itemName>Proto</itemName>
+       <itemName>Prototype</itemName>
        <key>proto</key>
    </item>
    <item>
@@ -2854,20 +2854,20 @@
        <key>ce</key>
    </item>
    <item>
-       <itemName>% diff</itemName>
+       <itemName>écart en %</itemName>
        <key>target</key>
        <eval>(VAL[ce]-VAL[proto])/VAL[ce]*100</eval>
    </item>
    <item>
-       <itemName>Abs diff</itemName>
+       <itemName>écart absolu</itemName>
        <key>fixes</key>
        <eval>abs(VAL[proto]-VAL[ce])</eval>
    </item>
 
 </table>
 <table>
-   <theme>Build</theme>
-   <name>SAM Statistics</name>
+   <theme>Construction</theme>
+   <name>Statistiques de la MCS</name>
    <dim5Sel>samStat_REGEX</dim5Sel>
    <dim5Text>hide</dim5Text>
    <activitySel>stat_regex</activitySel>
@@ -2879,7 +2879,7 @@
    <hideEmptyRows>yes</hideEmptyRows>
 
    <item>
-       <itemName>target</itemName>
+       <itemName>cible</itemName>
        <key>target</key>
    </item>
    <item>
