@@ -43,10 +43,11 @@
 
 
 
-         <icon><attr>manage.gif</attr></icon>
-         <systemlogo><attr>manage.jpg</attr></systemlogo>
+         <icon><attr>MEGC-ICON.GIF</attr></icon>
+         <systemlogo><attr>MEGC-LOGO.PNG</attr></systemlogo>
+         <logo><attr>PONT-COCODY.JPG</attr></logo>
 
-         <backgroundColor><attr>180,180,200</attr></backgroundColor>
+         <backgroundColor><attr>140,205,170</attr></backgroundColor>
 
          <callingFileForScenarioEditor><attr>run.gms</attr></callingFileForScenarioEditor>
          <builddoc.refDir><attr>../expRefDir</attr></builddoc.refDir>
